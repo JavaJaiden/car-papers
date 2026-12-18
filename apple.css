@@ -112,6 +112,11 @@ b { font-weight: 600; }
 .lineup-left { margin-right: calc(var(--wc) * -.1); translate: calc(var(--p, 0) * -36px) 0; }
 .lineup-right { margin-left: calc(var(--wc) * -.1); translate: calc(var(--p, 0) * 36px) 0; }
 .hero-note { margin-top: 44px; font-size: 17px; color: var(--text-2); }
+/* Apple's "Download on the App Store" badge, the file as Apple supplies it: 50px tall, never recoloured, with a quarter of its height clear on every side. */
+.store { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: 44px; }
+.store .hero-note { margin-top: 0; }
+.store-badge { display: inline-block; line-height: 0; border-radius: 9px; }
+.store-badge img { display: block; width: auto; height: 50px; }
 
 /* ---------- Intro ---------- */
 

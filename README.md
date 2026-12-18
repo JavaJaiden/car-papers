@@ -37,9 +37,9 @@ Looping animations pause while they are off screen. Without the script every sec
 - The app is free for now. Say "Free", but never that it will always be free.
 - The Android version is only ever "in development" or a "preview": no store badge, no date.
 
-## When the app is on the App Store
+## The App Store link
 
-The page says "Coming soon to the App Store" in two places (search for `At launch`): under the phones at the top, and in the "Free" section. Replace each with Apple's official "Download on the App Store" badge, linked to https://apps.apple.com/app/id6838867229, and keep "Android version in development." next to the top one. Get the badge from Apple's marketing resources; don't redraw it.
+The app is on the App Store. The page links to https://apps.apple.com/app/id6838867229 in three places: the "Get the app" button in the bar at the top, the badge under the phones, and the badge in the "Private" section. The badge is `assets/app-store-badge.svg`, Apple's own "Download on the App Store" file as supplied (black, US English). Keep it at least 40 pixels tall with a quarter of its height clear around it, never recolour or redraw it, and keep Apple's credit line in the footer. To count downloads that come from the site, swap the address for a campaign link made in App Store Connect.
 
 If the app stops being free, change the "Free. No sign-in." line at the top, the "Free." point in the setup section, the "Free" section, the first question, the page and share descriptions, and the JSON-LD `price` in `index.html`. The film says it is free too, in its voiceover and its captions.
 
