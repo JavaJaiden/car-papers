@@ -8,6 +8,10 @@ The public site for the Car Papers iPhone app: landing page, privacy policy and 
 - `apple.css`: everything visual, including every animation.
 - `apple.js`: the scroll effects, the devices sequence, the sticky "How it works" phone, the highlights gallery and the film player. Nothing is sent anywhere.
 
+## Version 1.2
+
+The "Shopping for a car?" section (`#vehicle`), the Roadside line in the widgets tile, the "Can Car Papers check a used car?" question and the VIN wording in the page descriptions all describe version 1.2. Put them live only once 1.2 is on the App Store. Vehicle tools do not look up owners, search plates nationwide or sell history reports, and the page says so; keep that sentence.
+
 ## Design
 
 The page follows the conventions of Apple's product pages (system font, white and light grey sections with one black section, centred headlines, a frosted bar at the top, pill buttons, footnotes) in Car Papers' own colours, with its own "Seal" logo and no Apple logos, artwork or slogans. Colours are the app's design tokens (`docs/BRIEF.md`, section 5, in the app's repository).
@@ -25,6 +29,7 @@ Looping animations pause while they are off screen. Without the script every sec
 ## Assets
 
 - `assets/screens/`: real screens of the app in demo mode with the made-up sample documents (from `docs/screenshots/raw/` in the app's repository), at 450 and 900 pixels wide.
+- `assets/screens/vin-*.webp`: three screens of Vehicle tools from version 1.2 (the VIN breakdown, the NHTSA model estimate and the fuel budget), showing the public sample VIN, with the same 9:41 status bar as the other screens.
 - `assets/gallery/`: the seven pictures in the highlights gallery, the same as the App Store screenshots.
 - `assets/devices/`: the two halves of the iPhone Duo's inner screen (the home screen and a registration, cropped from screenshots of the app), and three screens of the Android version in development. The Duo's folded Lock Screen with its widgets, and the status bars on the Duo and the Android phone, are drawn on the page (9:41, 14 days, matching the screens).
 - `assets/video/`: the 38-second film, made from this site by `_film/` (its README says how), with the app's voiceover and a music bed of Apple Loops; its poster frame; and captions of the voiceover. It downloads only when someone presses play.

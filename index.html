@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Car Papers: your registration and insurance card on your iPhone</title>
-<meta name="description" content="Keep your vehicle registration and insurance card on your iPhone. Show them in one tap, and get a reminder before they expire. No account required.">
+<meta name="description" content="Keep your vehicle registration and insurance card on your iPhone. Show them in one tap, get a reminder before they expire, and check a VIN before you buy a car. No account required.">
 <link rel="canonical" href="https://carpapers.org/">
 <meta name="theme-color" content="#ffffff">
 <meta name="color-scheme" content="light">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Car Papers">
 <meta property="og:url" content="https://carpapers.org/">
 <meta property="og:title" content="Car Papers: your car papers, ready when you need them">
-<meta property="og:description" content="Your registration and insurance card on your iPhone. Show them in one tap. Get a reminder before they expire. No account required.">
+<meta property="og:description" content="Your registration and insurance card on your iPhone. Show them in one tap. Get a reminder before they expire. Check a VIN before you buy. No account required.">
 <meta property="og:image" content="https://carpapers.org/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -35,7 +35,7 @@
   "name": "Car Papers",
   "operatingSystem": "iOS 17 or later",
   "applicationCategory": "UtilitiesApplication",
-  "description": "Keep your vehicle registration and insurance card on your iPhone, show them in one tap, and get a reminder before they expire.",
+  "description": "Keep your vehicle registration and insurance card on your iPhone, show them in one tap, and get a reminder before they expire. Scan a VIN to see model details, recall campaigns and crash ratings from NHTSA.",
   "url": "https://carpapers.org/",
   "downloadUrl": "https://apps.apple.com/app/id6838867229",
   "installUrl": "https://apps.apple.com/app/id6838867229",
@@ -94,6 +94,7 @@
     <a class="localnav-title" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>Car Papers</a>
     <div class="localnav-menu">
       <a class="hide-sm" href="#how">How it works</a>
+      <a class="hide-sm" href="#vehicle">Car checks</a>
       <a class="hide-sm" href="#privacy">Privacy</a>
       <a class="hide-sm" href="#questions">Questions</a>
       <a class="hide-sm" href="support.html">Support</a>
@@ -314,6 +315,42 @@
   </div>
 </section>
 
+<!-- Vehicle tools, new in version 1.2 -->
+<section class="vehicle" id="vehicle" aria-labelledby="vehicle-title">
+  <div class="section-head">
+    <p class="vehicle-eyebrow" data-reveal>New in version 1.2</p>
+    <h2 id="vehicle-title" class="headline" data-reveal>Shopping for a car?<br><span class="soft">Check it before you&nbsp;buy.</span></h2>
+    <p class="vehicle-sub" data-reveal>Vehicle tools sit right under your papers. There is still no account to make.</p>
+  </div>
+  <div class="bento">
+    <article class="tile tile-vin" data-reveal>
+      <div class="tile-copy">
+        <p class="tile-eyebrow">VIN</p>
+        <h3>Scan the&nbsp;VIN.</h3>
+        <p>Point the camera at it or type it in. Car Papers checks the 17 characters and shows what each part means, even offline.</p>
+      </div>
+      <figure class="phone tile-phone"><img src="assets/screens/vin-breakdown-900.webp" srcset="assets/screens/vin-breakdown-450.webp 450w, assets/screens/vin-breakdown-900.webp 900w" sizes="240px" width="900" height="1955" loading="lazy" alt="The VIN breakdown for a sample VIN: maker prefix, vehicle attributes, check digit, year code, plant code and serial number."></figure>
+    </article>
+    <article class="tile tile-vin" data-reveal>
+      <div class="tile-copy">
+        <p class="tile-eyebrow">Recalls and ratings</p>
+        <h3>See recalls and&nbsp;ratings.</h3>
+        <p>Model details, recall campaigns and crash ratings from the U.S. safety agency. For open repairs on one car, check its full VIN with NHTSA.</p>
+      </div>
+      <figure class="phone tile-phone"><img src="assets/screens/vin-model-900.webp" srcset="assets/screens/vin-model-450.webp 450w, assets/screens/vin-model-900.webp 900w" sizes="240px" width="900" height="1955" loading="lazy" alt="A new inspection with a sample VIN: an NHTSA model estimate for a 2003 Honda Accord, with recall campaigns and crash ratings below it."></figure>
+    </article>
+    <article class="tile tile-vin" data-reveal>
+      <div class="tile-copy">
+        <p class="tile-eyebrow">Your notes</p>
+        <h3>Compare the cars you&nbsp;see.</h3>
+        <p>Mark damage on a diagram, add photos, and compare mileage, asking prices and what the fuel will cost each month.</p>
+      </div>
+      <figure class="phone tile-phone"><img src="assets/screens/vin-notes-900.webp" srcset="assets/screens/vin-notes-450.webp 450w, assets/screens/vin-notes-900.webp 900w" sizes="240px" width="900" height="1955" loading="lazy" alt="An inspection’s fuel budget: 12,000 miles a year at 25 miles per gallon and $3.75 a gallon comes to $150 a month."></figure>
+    </article>
+  </div>
+  <p class="vehicle-note" data-reveal>Asking for model details sends part of the VIN to NHTSA, never the last six characters. Your plate, notes and photos stay on your iPhone. Car Papers does not look up owners, search plates nationwide or sell history reports.</p>
+</section>
+
 <!-- Devices -->
 <section class="devices" id="devices" aria-labelledby="devices-title">
   <div class="device-scroll" data-device-scroll>
@@ -410,7 +447,7 @@
       <div class="tile-copy">
         <p class="tile-eyebrow">Widgets</p>
         <h3>One tap from your Home&nbsp;Screen.</h3>
-        <p>Widgets for the Home Screen and Lock Screen, and a button in Control Center.</p>
+        <p>Widgets for the Home Screen and Lock Screen, and a button in Control Center. New in version 1.2: a Roadside widget with separate buttons for your registration and your insurance card.</p>
       </div>
       <figure class="phone tile-phone"><img src="assets/screens/widgets-900.webp" srcset="assets/screens/widgets-450.webp 450w, assets/screens/widgets-900.webp 900w" sizes="240px" width="900" height="1955" loading="lazy" alt="Car Papers widgets on an iPhone Home Screen."></figure>
     </article>
@@ -498,6 +535,10 @@
     <details>
       <summary>How do I get started?<span class="pm" aria-hidden="true"></span></summary>
       <p>Download it and open it. There is no account to make. Name your car, add a photo of your registration or insurance card, and choose whether you want reminders. You can skip any of it and come back later.</p>
+    </details>
+    <details>
+      <summary>Can Car Papers check a used car?<span class="pm" aria-hidden="true"></span></summary>
+      <p>From version 1.2, yes. Open Vehicle tools and scan or type the VIN. Car Papers shows what each part of it means, and you can ask NHTSA for model details, recall campaigns and crash ratings. You can also save your own notes, photos and costs for each car. It does not look up owners, search plates nationwide or sell history reports.</p>
     </details>
     <details>
       <summary>Can you see my documents?<span class="pm" aria-hidden="true"></span></summary>

@@ -188,6 +188,15 @@ b { font-weight: 600; }
 
 /* ---------- Even more ---------- */
 
+/* Vehicle tools (version 1.2): three grey tiles on white, each with a real screen. */
+.vehicle { padding: 110px 0 120px; }
+.vehicle-eyebrow { margin-bottom: 12px; font-size: 19px; font-weight: 600; color: var(--blue); }
+.vehicle-sub { max-width: 620px; margin: 20px auto 0; font-size: 21px; line-height: 1.38; color: var(--text-2); text-wrap: balance; }
+.vehicle .tile { background: var(--bg-2); }
+.tile-vin .tile-copy { padding-bottom: 32px; }
+.tile-vin .tile-phone { --w: 236px; margin: auto auto calc(var(--w) * -.42); }
+.vehicle-note { max-width: 700px; margin: 36px auto 0; padding: 0 22px; text-align: center; font-size: 14px; line-height: 1.43; color: var(--text-2); text-wrap: pretty; }
+
 .more { padding: 120px 0; background: var(--bg-2); }
 .bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; max-width: 1068px; margin: 48px auto 0; padding: 0 22px; }
 .tile { position: relative; display: flex; flex-direction: column; min-height: 500px; padding: 40px 36px 0; border-radius: 28px; background: #fff; overflow: hidden; }
@@ -372,6 +381,7 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tile-ask { grid-column: 1 / -1; }
   .tile-siri { grid-column: 1 / -1; min-height: 0; }
+  .vehicle .tile-vin:last-child { grid-column: 1 / -1; }
   .privacy-grid { gap: 56px; }
   .points { grid-template-columns: minmax(0, 1fr); gap: 36px; }
 }
@@ -415,6 +425,9 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
   .tile-ask { gap: 0; }
   .tile-ask .tile-copy { padding-bottom: 0; }
   .tile-ask .tile-phone, .tile-widgets .tile-phone { --w: 236px; align-self: center; margin: 32px auto calc(var(--w) * -.8); }
+  .tile-vin .tile-phone { align-self: center; margin: 0 auto calc(var(--w) * -.42); }
+  .vehicle { padding: 80px 0 90px; }
+  .vehicle-sub { font-size: 19px; padding: 0 22px; }
   .tile h3 { font-size: 28px; }
   .hero-icon { width: 76px; height: 76px; margin-bottom: 18px; }
   .doc { padding-top: 48px; }
