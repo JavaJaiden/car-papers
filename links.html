@@ -101,7 +101,7 @@ a:focus-visible { outline: 3px solid rgba(40, 86, 198, .45); outline-offset: 3px
 // When PROVIDER holds the App Store Connect provider ID, the App Store button becomes an Apple campaign link,
 // so App Store Connect reports downloads for each platform. Nothing is stored and nothing is sent anywhere else.
 (function () {
-  var PROVIDER = '';
+  var PROVIDER = '128819172';
   var KNOWN = ['instagram', 'tiktok', 'facebook', 'youtube', 'threads', 'x', 'pinterest', 'reddit', 'qr'];
   var from = new URLSearchParams(location.search).get('from');
   if (!PROVIDER || KNOWN.indexOf(from) < 0) return;
