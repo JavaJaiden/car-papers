@@ -10,6 +10,10 @@ The public site for the Car Papers iPhone app: landing page, privacy policy and 
 - `apple.css`: everything visual, including every animation.
 - `apple.js`: the scroll effects, the devices sequence, the sticky "How it works" phone, the highlights gallery and the film player. Nothing is sent anywhere.
 
+## Version 1.3
+
+This branch (`site/version-1.3`) goes live on the day version 1.3 is on the App Store, not before: the VIN section, the support steps, the renewal notices and two privacy sentences (when recalls and ratings are asked for, and what sharing a VIN check sends) describe 1.3. Set the date at the top of `privacy.html` to that day.
+
 ## Version 1.2
 
 The "Shopping for a car?" section (`#vehicle`), the Roadside line in the widgets tile, the "Can Car Papers check a used car?" question and the VIN wording in the page descriptions all describe version 1.2. Put them live only once 1.2 is on the App Store. Vehicle tools do not look up owners, search plates nationwide or sell history reports, and the page says so; keep that sentence.
