@@ -260,6 +260,8 @@ b { font-weight: 600; }
 .doc-body { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--line); }
 .doc-body h2 { margin: 40px 0 8px; font-size: 24px; line-height: 1.17; font-weight: 600; letter-spacing: .009em; }
 .doc-body p { color: #333336; }
+.doc-body ul { margin: 0 0 .7em; padding-left: 1.25em; list-style: disc; }
+.doc-body li { margin: .25em 0; }
 .doc-body p + p { margin-top: 12px; }
 .doc-body a { color: var(--link); text-decoration: none; }
 .doc-body a:hover { text-decoration: underline; }
