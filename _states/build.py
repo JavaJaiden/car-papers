@@ -72,6 +72,7 @@ free = [s['code'] for s in STATES if s['registration']['answer'] == 'notneeded']
 rest = DATA['rest_of_the_phone']
 missing = [x for x in ALL if x not in NAME.values()]
 assert set(NAME.values()) <= set(ALL)
+assert sorted(DATA['renew_missing']) == sorted(missing), 'a renewal link for every state that is still missing'
 assert sorted(sum(rest.values(), [])) == sorted(NAME), 'every state needs its place in rest_of_the_phone'
 # These sentences are written out by hand below. If one of these fails, read the new state's law and change the text with it.
 assert photo == ['MI', 'UT'] and own == ['ND', 'WV'] and free == ['IL', 'NC', 'WI']
@@ -122,6 +123,7 @@ main = f'''<main id="main" class="doc states">
     </ul>
     <h2 id="missing">Why is my state missing?</h2>
     <p>We add a state only after reading its rules twice on official pages. For {series(missing)} we’re still missing an answer. Until yours is here, keep both papers in the car.</p>
+    <p>To renew your registration in one of them, start here: {series([f'<a href="{e(u)}">{e(s)}</a>' for s, u in sorted(DATA['renew_missing'].items())])}.</p>
 
     <aside class="states-app">
       <svg aria-hidden="true"><use href="#logo"/></svg>

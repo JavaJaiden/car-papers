@@ -1501,5 +1501,12 @@
   "warrant_or_cause": [
    "AR"
   ]
+ },
+ "renew_missing": {
+  "Hawaii": "https://mvr.ehawaii.gov/",
+  "Massachusetts": "https://www.mass.gov/how-to/renew-your-vehicle-or-trailer-registration",
+  "Minnesota": "https://onlineservices.dps.mn.gov/EServices/?Link=TabRenewal",
+  "New Hampshire": "https://www.dmv.nh.gov/vehicles-boats-and-titles/vehicle-registrations",
+  "New Mexico": "https://www.mvd.newmexico.gov/vehicles/vehicle-registration/renew-a-vehicle-registration/"
  }
 }
