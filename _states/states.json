@@ -32,6 +32,37 @@
    "read": "2026-12-22"
   },
   {
+   "code": "AK",
+   "name": "Alaska",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "You may display the proof on a phone. Proof means the policy, or a card or verification from your insurer or agent."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The law asks for the certificate, or a photocopy if the original is on file at the address it shows. It does not mention phones."
+   },
+   "moving": "Register within 10 days of starting work or showing you intend to live there.",
+   "sources": [
+    [
+     "AS 28.22.019",
+     "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.22.019&secEnd=28.22.019"
+    ],
+    [
+     "AS 28.10.081",
+     "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.10.081&secEnd=28.10.081"
+    ],
+    [
+     "AS 28.10.121",
+     "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28.10.108&secEnd=28.10.121"
+    ]
+   ],
+   "renew": "https://dmv.alaska.gov/vehicle-services/renew-vehicle-registration/",
+   "read": "2026-12-22"
+  },
+  {
    "code": "AZ",
    "name": "Arizona",
    "insurance": {
@@ -57,6 +88,33 @@
    ],
    "renew": "https://azmvdnow.gov/",
    "read": "2026-12-21"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show your insurer’s card as an image on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The certificate has to be in the car or with the driver, and shown to police. The law does not mention phones."
+   },
+   "moving": null,
+   "sources": [
+    [
+     "Ark. Code 27-22-104 (Act 175 of 2013)",
+     "https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2013/Public/ACT175.pdf#page=3"
+    ],
+    [
+     "Ark. Code 27-14-714 (Act 926 of 2025)",
+     "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT926.pdf#page=4"
+    ]
+   ],
+   "renew": "https://www.dfa.arkansas.gov/office/motor-vehicle/vehicle-tag-renewal/",
+   "read": "2026-12-22"
   },
   {
    "code": "CA",
@@ -90,6 +148,130 @@
    "read": "2026-12-21"
   },
   {
+   "code": "CO",
+   "name": "Colorado",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show the policy or certificate on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The card has to be with the driver or in the car. The law does not mention phones."
+   },
+   "moving": "Register within 90 days of becoming a resident.",
+   "sources": [
+    [
+     "C.R.S. 42-4-1409",
+     "https://olls.info/crs/crs2026-title-42.pdf#page=976"
+    ],
+    [
+     "C.R.S. 42-3-113",
+     "https://olls.info/crs/crs2026-title-42.pdf#page=357"
+    ],
+    [
+     "C.R.S. 42-3-103",
+     "https://olls.info/crs/crs2026-title-42.pdf#page=314"
+    ]
+   ],
+   "renew": "https://mydmv.colorado.gov/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "insurance": {
+    "answer": "yes",
+    "note": "an image of the card counts",
+    "text": "You may show an electronic image of the card on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The certificate has to be carried in the car. The law does not mention phones; copies are allowed for some leased, rental and school bus vehicles."
+   },
+   "moving": "Register within 90 days of establishing residence.",
+   "sources": [
+    [
+     "C.G.S. 14-12b",
+     "https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-12b"
+    ],
+    [
+     "C.G.S. 14-13",
+     "https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-13"
+    ],
+    [
+     "C.G.S. 14-12",
+     "https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-12"
+    ]
+   ],
+   "renew": "https://portal.ct.gov/dmv/vehicle-services/renew-vehicle-registration",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "An electronic card on a phone counts if you and your insurer both agree to it. The officer may ask you to forward it."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The card has to be with the driver or in the car. The law does not mention phones."
+   },
+   "moving": "Register within 60 days after taking up residence in Delaware.",
+   "sources": [
+    [
+     "21 Del. C. 2118",
+     "https://delcode.delaware.gov/title21/c021/sc01/index.html"
+    ],
+    [
+     "21 Del. C. 2108",
+     "https://delcode.delaware.gov/title21/c021/sc01/index.html"
+    ],
+    [
+     "21 Del. C. 2102",
+     "https://delcode.delaware.gov/title21/c021/sc01/index.html"
+    ]
+   ],
+   "renew": "https://dmv.de.gov/VehicleServices/registration/index.shtml",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "insurance": {
+    "answer": "yes",
+    "note": "an image of the card counts",
+    "text": "An electronic image of your insurance card on a phone counts."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "an image of it counts",
+    "text": "An electronic image of the registration certificate on a phone counts."
+   },
+   "moving": "Register within 60 days of the date you begin to live in DC.",
+   "sources": [
+    [
+     "D.C. Code 31-2413",
+     "https://code.dccouncil.gov/us/dc/council/code/sections/31-2413"
+    ],
+    [
+     "D.C. Code 50-1501.04",
+     "https://code.dccouncil.gov/us/dc/council/code/sections/50-1501.04"
+    ],
+    [
+     "DC DMV",
+     "https://dmv.dc.gov/service/registration-new-or-used-vehicle"
+    ]
+   ],
+   "renew": "https://dmv.dc.gov/service/vehicle-registration-renewals",
+   "read": "2026-12-22"
+  },
+  {
    "code": "FL",
    "name": "Florida",
    "insurance": {
@@ -121,6 +303,223 @@
    "read": "2026-12-21"
   },
   {
+   "code": "GA",
+   "name": "Georgia",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Paper or an image on a phone. For personal policies, a card alone is not sufficient proof; the state’s records count."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The state’s driver manual says an officer may ask for it. We found nothing about phones."
+   },
+   "moving": "Register within 30 days of moving to Georgia.",
+   "sources": [
+    [
+     "O.C.G.A. 40-6-10",
+     "https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t40-ch6-16-(v29)-pdf.pdf#page=9"
+    ],
+    [
+     "Georgia driver manual",
+     "https://dds.georgia.gov/drivers-manual"
+    ],
+    [
+     "New residents",
+     "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/new-georgia"
+    ]
+   ],
+   "renew": "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/renew-vehicle-registration",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show it on paper or as an image on a phone."
+   },
+   "registration": {
+    "answer": "no",
+    "note": "",
+    "text": "The card has to be with the car. One issued electronically must be printed; only commercial drivers may use an electronic format."
+   },
+   "moving": "Title and register within 30 days of moving to Idaho.",
+   "sources": [
+    [
+     "Idaho Code 49-1232",
+     "https://legislature.idaho.gov/statutesrules/idstat/title49/T49CH12/SECT49-1232/"
+    ],
+    [
+     "Idaho Code 49-427",
+     "https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH4/SECT49-427/"
+    ],
+    [
+     "Idaho Transportation Department",
+     "https://itd.idaho.gov/guide/new-to-idaho/"
+    ]
+   ],
+   "renew": "https://itd.idaho.gov/dmv/registrations-plates-titles/vehicle-registrations/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show it on a phone. Under this law, showing it means handing it to the officer."
+   },
+   "registration": {
+    "answer": "notneeded",
+    "note": "",
+    "text": "The rule to carry it covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer."
+   },
+   "moving": "Register within 30 days of establishing residency, if the car is properly registered elsewhere.",
+   "sources": [
+    [
+     "625 ILCS 5/7-602",
+     "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K7-602.htm"
+    ],
+    [
+     "625 ILCS 5/3-411",
+     "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-411.htm"
+    ],
+    [
+     "625 ILCS 5/3-801",
+     "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-801.htm"
+    ]
+   ],
+   "renew": "https://www.ilsos.gov/departments/vehicles/onlinerenewals.html",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Paper or electronic, including an image on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The certificate or a readable copy has to be carried. The BMV may issue it electronically, but the law does not say a phone counts."
+   },
+   "moving": "Your old state’s registration covers you for no more than 60 days after you become an Indiana resident.",
+   "sources": [
+    [
+     "Ind. Code 9-25-4-7",
+     "https://iga.in.gov/ic/2026/Title_9/Article_25/Chapter_4.pdf#page=3"
+    ],
+    [
+     "Ind. Code 9-18.1-4-2",
+     "https://iga.in.gov/ic/2026/Title_9/Article_18.1/Chapter_4.pdf#page=1"
+    ],
+    [
+     "Ind. Code 9-18.1-2-6",
+     "https://iga.in.gov/ic/2025/Title_9/Article_18.1/Chapter_2.pdf#page=2"
+    ]
+   ],
+   "renew": "https://www.in.gov/bmv/registration-plates/vehicle-registrations/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "The card may be paper or electronic, including an image on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The card has to be kept in the car and shown on request. The law does not mention phones."
+   },
+   "moving": "Title and register within 30 days of establishing residency.",
+   "sources": [
+    [
+     "Iowa Code 321.20B",
+     "https://www.legis.iowa.gov/docs/code/321.20B.pdf#page=1"
+    ],
+    [
+     "Iowa Code 321.32",
+     "https://www.legis.iowa.gov/docs/code/321.32.pdf#page=1"
+    ],
+    [
+     "Iowa DOT",
+     "https://iowadot.gov/registration-plates/vehicle-registration-titles"
+    ]
+   ],
+   "renew": "https://www.iowatreasurers.org/tagsearch.php",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "You may show your insurer’s proof on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The state’s driving handbook says to provide it when an officer asks. We found nothing about phones."
+   },
+   "moving": null,
+   "sources": [
+    [
+     "K.S.A. 40-3104",
+     "https://ksrevisor.gov/statutes/chapters/ch40/040_031_0004.html"
+    ],
+    [
+     "Kansas Driving Handbook",
+     "https://www.ksrevenue.gov/pdf/dlhb.pdf#page=85"
+    ]
+   ],
+   "renew": "https://ikan.ks.gov/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "An electronic card sent by your insurer or agent. A photo of the paper card does not count."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The registration receipt or a reproduced copy has to be kept in the vehicle, except on motorcycles. The law does not mention phones."
+   },
+   "moving": "Apply within 15 days of bringing the car into Kentucky.",
+   "sources": [
+    [
+     "KRS 304.39-117",
+     "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42996#page=1"
+    ],
+    [
+     "806 KAR 39:070",
+     "https://apps.legislature.ky.gov/law/kar/titles/806/039/070/"
+    ],
+    [
+     "KRS 186.170",
+     "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57814#page=1"
+    ],
+    [
+     "KRS 186.020",
+     "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57804#page=1"
+    ]
+   ],
+   "renew": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
+   "read": "2026-12-22"
+  },
+  {
    "code": "LA",
    "name": "Louisiana",
    "insurance": {
@@ -149,6 +548,37 @@
     ]
    ],
    "renew": "https://expresslane.la.gov/omv/vehicles/title-and-registration/registration-renewal/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Proof may be electronic, including an image on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The certificate has to be on the driver or a passenger, or easy to reach in the car. The law does not mention phones."
+   },
+   "moving": "Register within 30 days of establishing residency.",
+   "sources": [
+    [
+     "29-A M.R.S. 1601",
+     "https://legislature.maine.gov/statutes/29-A/title29-Asec1601.html"
+    ],
+    [
+     "29-A M.R.S. 404",
+     "https://legislature.maine.gov/legis/statutes/29-A/title29-Asec404.html"
+    ],
+    [
+     "29-A M.R.S. 351",
+     "https://legislature.maine.gov/statutes/29-A/title29-Asec351.html"
+    ]
+   ],
+   "renew": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
    "read": "2026-12-22"
   },
   {
@@ -210,6 +640,33 @@
    "read": "2026-12-21"
   },
   {
+   "code": "MS",
+   "name": "Mississippi",
+   "insurance": {
+    "answer": "yes",
+    "note": "an image of the card counts",
+    "text": "You may show an electronic image of the insurance card on a phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The state’s driver manual says an officer will typically ask for it. We found nothing about phones."
+   },
+   "moving": null,
+   "sources": [
+    [
+     "Miss. Code 63-15-4 (2018 act)",
+     "https://billstatus.ls.state.ms.us/documents/2018/html/HB/0300-0399/HB0325SG.htm"
+    ],
+    [
+     "Mississippi driver manual",
+     "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver's%20Manual.pdf#page=76"
+    ]
+   ],
+   "renew": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-registration-and-renewal",
+   "read": "2026-12-22"
+  },
+  {
    "code": "MO",
    "name": "Missouri",
    "insurance": {
@@ -238,6 +695,68 @@
     ]
    ],
    "renew": "https://dor.mo.gov/motor-vehicle/renewing-missouri-license-plates.html",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "You may carry a device that displays the electronic proof your insurer issued."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The receipt has to be in the car or with the driver and shown on demand. The law does not mention phones."
+   },
+   "moving": "Title and register once you have lived in Montana for more than 60 days in a row.",
+   "sources": [
+    [
+     "MCA 61-6-302",
+     "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0030/section_0020/0610-0060-0030-0020.html"
+    ],
+    [
+     "MCA 61-3-322",
+     "https://mca.legmt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0220/0610-0030-0030-0220.html"
+    ],
+    [
+     "MCA 61-3-302",
+     "https://mca.legmt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0020/0610-0030-0030-0020.html"
+    ]
+   ],
+   "renew": "https://mvdmt.gov/vehicle-registration/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show it as an electronic image on a phone or other device."
+   },
+   "registration": {
+    "answer": "no",
+    "note": "",
+    "text": "The certificate has to be carried with the car. The law allows electronic display only for apportioned (interstate fleet) vehicles."
+   },
+   "moving": "Title and register within 30 days of arriving in Nebraska.",
+   "sources": [
+    [
+     "Neb. Rev. Stat. 60-387.01",
+     "https://nebraskalegislature.gov/laws/statutes.php?statute=60-387.01"
+    ],
+    [
+     "Neb. Rev. Stat. 60-363",
+     "https://nebraskalegislature.gov/laws/statutes.php?statute=60-363"
+    ],
+    [
+     "Nebraska DMV",
+     "https://dmv.nebraska.gov/dvr/new-nebraska"
+    ]
+   ],
+   "renew": "https://edmv.nebraska.gov/TAP/?link=RegRenew",
    "read": "2026-12-22"
   },
   {
@@ -330,6 +849,104 @@
    "read": "2026-12-21"
   },
   {
+   "code": "NC",
+   "name": "North Carolina",
+   "insurance": {
+    "answer": "yes",
+    "note": "when the DMV asks",
+    "text": "Images on a phone from your insurer’s app or website count. The law says so for proof the DMV asks you to produce.",
+    "from_insurer": true
+   },
+   "registration": {
+    "answer": "notneeded",
+    "note": "if renewed since October 2026",
+    "text": "You don’t have to carry a card for a registration applied for since October 1, 2026. If yours is older, keep the card in the car."
+   },
+   "moving": null,
+   "sources": [
+    [
+     "N.C.G.S. 20-309",
+     "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-309.html"
+    ],
+    [
+     "NCDMV digital registration",
+     "https://www.ncdot.gov/dmv/title-registration/registration/pages/digital-vehicle-registration.aspx"
+    ],
+    [
+     "N.C.G.S. 20-57",
+     "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-57.html"
+    ]
+   ],
+   "renew": "https://www.ncdot.gov/dmv/title-registration/registration/Pages/default.aspx",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Written or electronic proof of insurance counts."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "the DMV’s version",
+    "text": "You may carry the registration on a device, as the electronic registration the department provides."
+   },
+   "moving": "Register once you count as a resident, for example by working and living there, or staying 90 days.",
+   "sources": [
+    [
+     "N.D.C.C. 39-08-20",
+     "https://ndlegis.gov/cencode/t39c08.pdf#page=11"
+    ],
+    [
+     "N.D.C.C. 39-04-55",
+     "https://ndlegis.gov/cencode/t39c04.pdf#page=26"
+    ],
+    [
+     "N.D.C.C. 39-04-18",
+     "https://ndlegis.gov/cencode/t39c04.pdf#page=14"
+    ]
+   ],
+   "renew": "https://apps.nd.gov/dot/mv/mvrenewal/renewal.htm",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "You may show the proof your insurer sends to your phone."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The state’s driver guide says to present it when asked. We found nothing about phones."
+   },
+   "moving": "Register within 30 days of becoming a resident.",
+   "sources": [
+    [
+     "Ohio Rev. Code 4509.101",
+     "https://codes.ohio.gov/ohio-revised-code/section-4509.101"
+    ],
+    [
+     "Ohio Rev. Code 4509.103",
+     "https://codes.ohio.gov/ohio-revised-code/section-4509.103"
+    ],
+    [
+     "Ohio driver guide",
+     "https://publicsafety.ohio.gov/who-we-are/resources/digest-of-motor-vehicle-laws/section-7-special-driving-situations"
+    ],
+    [
+     "Ohio Rev. Code 4503.111",
+     "https://codes.ohio.gov/ohio-revised-code/section-4503.111"
+    ]
+   ],
+   "renew": "https://bmv.ohio.gov/vr-renewaldates.aspx",
+   "read": "2026-12-22"
+  },
+  {
    "code": "OK",
    "name": "Oklahoma",
    "insurance": {
@@ -354,6 +971,45 @@
     ]
    ],
    "renew": "https://oklahoma.gov/service/popular-services/vehicle-renewal.html",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "Proof your insurer sends electronically, if you agree to that, may be shown on a device."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The card has to be kept in or on the car; the law does not mention phones. After renewing online, DMV says an image of the receipt is proof for up to 30 days."
+   },
+   "moving": "Your old state’s registration stops covering the car once you have been an Oregon resident for 30 days.",
+   "sources": [
+    [
+     "ORS 742.447",
+     "https://www.oregonlegislature.gov/bills_laws/ors/ors742.html"
+    ],
+    [
+     "ORS 806.011",
+     "https://www.oregonlegislature.gov/bills_laws/ors/ors806.html"
+    ],
+    [
+     "ORS 803.505",
+     "https://www.oregonlegislature.gov/bills_laws/ors/ors803.html"
+    ],
+    [
+     "Oregon DMV",
+     "https://www.oregon.gov/odot/dmv/pages/vehicle/registration.aspx"
+    ],
+    [
+     "ORS 803.305",
+     "https://www.oregonlegislature.gov/bills_laws/ors/ors803.html"
+    ]
+   ],
+   "renew": "https://www.oregon.gov/odot/dmv/pages/vehicle/registration.aspx",
    "read": "2026-12-22"
   },
   {
@@ -388,6 +1044,41 @@
    "read": "2026-12-21"
   },
   {
+   "code": "RI",
+   "name": "Rhode Island",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "You may use a phone to show your insurer’s ID card."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The card has to be in the car or with the driver. The law does not mention phones."
+   },
+   "moving": "Register once the car has been parked overnight in Rhode Island for more than 30 days in a year.",
+   "sources": [
+    [
+     "R.I. Gen. Laws 31-47-12",
+     "https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-12.htm"
+    ],
+    [
+     "280-RICR-30-10-2 (DMV rule)",
+     "https://rules.sos.ri.gov/Regulations/part/280-30-10-2"
+    ],
+    [
+     "R.I. Gen. Laws 31-3-9",
+     "https://webserver.rilegislature.gov/Statutes/TITLE31/31-3/31-3-9.htm"
+    ],
+    [
+     "R.I. Gen. Laws 31-7-1",
+     "https://webserver.rilegislature.gov/Statutes/TITLE31/31-7/31-7-1.htm"
+    ]
+   ],
+   "renew": "https://www.ri.gov/DMV/registration_renewal/",
+   "read": "2026-12-22"
+  },
+  {
    "code": "SC",
    "name": "South Carolina",
    "insurance": {
@@ -416,6 +1107,68 @@
     ]
    ],
    "renew": "https://dmv.sc.gov/vehicle-owners/registration/renew-my-registration",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "If cited or in a crash, an electronic copy counts if your insurer issued it as an official electronic document."
+   },
+   "registration": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The registration has to be in the driver’s possession. The law does not mention phones."
+   },
+   "moving": "Title and license the vehicle within 90 days of arriving in South Dakota.",
+   "sources": [
+    [
+     "SDCL 32-35-116",
+     "https://sdlegislature.gov/api/Statutes/32-35-116.html"
+    ],
+    [
+     "SDCL 32-5-91",
+     "https://sdlegislature.gov/api/Statutes/32-5-91.html"
+    ],
+    [
+     "South Dakota DOR",
+     "https://dor.sd.gov/individuals/motor-vehicle/"
+    ]
+   ],
+   "renew": "https://my605drive.sd.gov/TAP/eServices/_/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Proof such as your insurance card may be on paper or in electronic format."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may show an image on a phone that says the car is registered and a certificate was issued."
+   },
+   "moving": null,
+   "sources": [
+    [
+     "2015 Public Chapter 511",
+     "https://sharetngov.tnsosfiles.com/sos/acts/109/pub/pc0511.pdf#page=8"
+    ],
+    [
+     "2018 registration act (HB 1263)",
+     "https://www.capitol.tn.gov/Bills/110/Bill/HB1263.pdf#page=1"
+    ],
+    [
+     "HB 1263 history",
+     "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1263&GA=110"
+    ]
+   ],
+   "renew": "https://www.tn.gov/revenue/title-and-registration/renewals.html",
    "read": "2026-12-22"
   },
   {
@@ -448,6 +1201,99 @@
    ],
    "renew": "https://www.txdmv.gov/motorists/register-your-vehicle",
    "read": "2026-12-21"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "On paper or on a phone: a copy of your policy, its declarations page or your insurance card."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "a photo of it counts",
+    "text": "You may show a photo of the card on a phone."
+   },
+   "moving": "Register within 60 days of establishing residency.",
+   "sources": [
+    [
+     "Utah Code 41-12a-302",
+     "https://le.utah.gov/xcode/Title41/Chapter12a/C41-12a_1800010118000101.pdf#page=4"
+    ],
+    [
+     "Utah Code 41-1a-214",
+     "https://le.utah.gov/xcode/Title41/Chapter1A/C41-1a-S214_2022050420220504.html"
+    ],
+    [
+     "Utah Code 41-1a-202",
+     "https://le.utah.gov/xcode/Title41/Chapter1a/C41-1a_1800010118000101.pdf#page=25"
+    ]
+   ],
+   "renew": "https://renewalexpress.utah.gov/",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "You may prove insurance with a phone."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "",
+    "text": "The certificate may be carried in the car or electronically on a phone."
+   },
+   "moving": "Register within 60 days after moving into Vermont.",
+   "sources": [
+    [
+     "23 V.S.A. 800",
+     "https://legislature.vermont.gov/statutes/section/23/011/00800"
+    ],
+    [
+     "23 V.S.A. 307",
+     "https://legislature.vermont.gov/statutes/section/23/007/00307"
+    ],
+    [
+     "23 V.S.A. 301",
+     "https://legislature.vermont.gov/statutes/section/23/007/00301"
+    ]
+   ],
+   "renew": "https://dmv.vermont.gov/registrations/renew",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "insurance": {
+    "answer": "unsaid",
+    "note": "",
+    "text": "The DMV says to keep proof of insurance in the vehicle. It does not mention phones."
+   },
+   "registration": {
+    "answer": "no",
+    "note": "",
+    "text": "The law requires the physical registration card, so keep the card with you."
+   },
+   "moving": "A car registered elsewhere may be driven on that registration for the first 30 days of residency.",
+   "sources": [
+    [
+     "Virginia DMV insurance",
+     "https://www.dmv.virginia.gov/vehicles/insurance-requirements"
+    ],
+    [
+     "Va. Code 46.2-104",
+     "https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-104/"
+    ],
+    [
+     "Va. Code 46.2-662",
+     "https://law.lis.virginia.gov/vacode/title46.2/chapter6/section46.2-662/"
+    ]
+   ],
+   "renew": "https://transactions.dmv.virginia.gov/apps/webtrans/Vehicle_Registration/intro.aspx",
+   "read": "2026-12-22"
   },
   {
    "code": "WA",
@@ -514,33 +1360,130 @@
    ],
    "renew": "https://apps.wv.gov/DMV/SelfService/VehicleRenewal/VerifyEligibility",
    "read": "2026-12-22"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "insurance": {
+    "answer": "yes",
+    "note": "",
+    "text": "Paper or electronic, including images on a phone."
+   },
+   "registration": {
+    "answer": "notneeded",
+    "note": "",
+    "text": "Cars don’t need to carry it, though the state recommends it. Vehicles registered by weight, such as some trucks, must."
+   },
+   "moving": "Apply for a Wisconsin title and plates when you become a resident.",
+   "sources": [
+    [
+     "Wis. Stat. 344.62",
+     "https://docs.legis.wisconsin.gov/statutes/statutes/344/vi/62"
+    ],
+    [
+     "WisDOT glossary",
+     "https://wisconsindot.gov/Pages/online-srvcs/title-vehicle/glossary.aspx"
+    ],
+    [
+     "New residents",
+     "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/new-res-default.aspx"
+    ]
+   ],
+   "renew": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/registration.aspx",
+   "read": "2026-12-22"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "insurance": {
+    "answer": "yes",
+    "note": "your insurer’s version",
+    "text": "The insurance card may be electronic if you and your insurer both agree to it."
+   },
+   "registration": {
+    "answer": "yes",
+    "note": "",
+    "text": "A paper or electronic copy of the certificate must be carried in the car and shown on demand."
+   },
+   "moving": "Register when you become a resident, for example by working and living there or staying 120 days. A car used for work there has to be registered at once.",
+   "sources": [
+    [
+     "Wyo. Stat. 31-8-201",
+     "https://wyoleg.gov/statutes/compress/title31.pdf#page=351"
+    ],
+    [
+     "Wyo. Stat. 31-2-204",
+     "https://wyoleg.gov/statutes/compress/title31.pdf#page=56"
+    ],
+    [
+     "Wyo. Stat. 31-2-201",
+     "https://wyoleg.gov/statutes/compress/title31.pdf#page=52"
+    ],
+    [
+     "Wyo. Stat. 31-1-101",
+     "https://wyoleg.gov/statutes/compress/title31.pdf#page=6"
+    ]
+   ],
+   "renew": "https://www.dot.state.wy.us/home/titles_plates_registration.html",
+   "read": "2026-12-22"
   }
  ],
  "rest_of_the_phone": {
   "only_the_card": [
    "CA",
+   "CO",
+   "CT",
+   "KS",
+   "KY",
    "MI",
+   "MS",
+   "OH",
    "PA",
-   "WA"
+   "RI",
+   "UT",
+   "WA",
+   "WI"
   ],
   "no_consent": [
+   "AK",
    "AL",
    "AZ",
+   "DC",
+   "DE",
    "FL",
+   "GA",
+   "IL",
+   "ME",
    "MO",
-   "NV",
+   "NE",
    "NJ",
-   "TX"
+   "NV",
+   "OR",
+   "TX",
+   "VT"
   ],
   "warrant_or_consent": [
    "SC"
   ],
   "nothing_found": [
+   "IA",
+   "ID",
+   "IN",
    "LA",
    "MD",
+   "MT",
+   "NC",
+   "ND",
    "NY",
    "OK",
-   "WV"
+   "SD",
+   "TN",
+   "VA",
+   "WV",
+   "WY"
+  ],
+  "warrant_or_cause": [
+   "AR"
   ]
  }
 }
