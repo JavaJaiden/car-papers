@@ -63,14 +63,15 @@ reg = [s for s in STATES if s['registration']['answer'] == 'yes']
 image = [s['code'] for s in ins if 'image' in s['insurance']['note']]
 insurer = [s['code'] for s in ins if 'insurer' in s['insurance']['note']]
 photo = [s['code'] for s in reg if 'photo' in s['registration']['note']]
-only = DATA['only_the_card']
+rest = DATA['rest_of_the_phone']
+assert sorted(sum(rest.values(), [])) == sorted(NAME), 'every state needs its place in rest_of_the_phone'
 assert len(ins) == n, 'the text says every state on the page allows the insurance card'
 last = max(s['read'] for s in STATES)
 
 main = f'''<main id="main" class="doc states">
   <div class="doc-head">
     <h1>Can you show your car papers on&nbsp;your&nbsp;phone?</h1>
-    <p class="meta">Insurance card and registration, state by state, with a link to every law.</p>
+    <p class="meta">Insurance card and registration, state by state, with links to the official sources.</p>
   </div>
   <div class="doc-body">
     <div class="score">
@@ -89,9 +90,9 @@ main = f'''<main id="main" class="doc states">
     <h2>Does a photo of the insurance card count?</h2>
     <p>The laws of {names(image)} name an image of the card. {names(insurer)} ask for the version your insurer gives you. The others allow an electronic card without saying whether a photo you took is enough. Your insurer’s own version is the safer choice everywhere.</p>
     <h2>And a photo of the registration?</h2>
-    <p>Only {names(photo)} names a photo. West Virginia accepts just the electronic card its DMV issues.</p>
+    <p>Only {names(photo)} names a photo. West Virginia’s law names only the electronic card its DMV issues. And North Carolina, which isn’t in the table yet, <a href="https://www.ncdot.gov/dmv/title-registration/registration/pages/digital-vehicle-registration.aspx">doesn’t ask you to carry the card at all</a> for cars registered or renewed since October 1, 2026.</p>
     <h2>Can an officer look through my phone?</h2>
-    <p>In {len(only)} of these states the law limits the officer to what you show: {names(only)}.</p>
+    <p>When you show your insurance card on it, the law in {names(rest["only_the_card"])} lets the officer look at nothing else. In {names(rest["no_consent"])} it says that showing the card is not permission to see the rest of the phone. {names(rest["warrant_or_consent"])} asks for a search warrant or your written consent. For {names(rest["nothing_found"])} we found no such rule.</p>
     <h2>Why is my state missing?</h2>
     <p>We add a state only after reading its law twice. Until yours is here, keep both papers in the car.</p>
 
@@ -113,7 +114,7 @@ main = f'''<main id="main" class="doc states">
 
 page = (SITE / 'support.html').read_text()
 title = 'Insurance card and registration on your phone: the law in %d states' % n
-desc = 'Can you show your insurance card or registration on your phone? What the law says in %d states, with a link to every law.' % n
+desc = 'Can you show your insurance card or registration on your phone? What the law says in %d states, with links to the official sources.' % n
 
 
 def swap(pattern, new, text):

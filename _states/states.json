@@ -1,17 +1,4 @@
 {
- "only_the_card": [
-  "AL",
-  "AZ",
-  "CA",
-  "FL",
-  "MI",
-  "MO",
-  "NV",
-  "NJ",
-  "PA",
-  "SC",
-  "TX"
- ],
  "states": [
   {
    "code": "AL",
@@ -113,7 +100,7 @@
    "registration": {
     "answer": "no",
     "note": "",
-    "text": "The certificate or an official copy of it. Only papers for a rental or leased car may be electronic."
+    "text": "The certificate, an official copy, or the receipt you print after renewing online. Only papers for a rental or leased car may be electronic."
    },
    "moving": "Register within 10 days of taking a job, putting children in public school or becoming a resident.",
    "sources": [
@@ -127,7 +114,7 @@
     ],
     [
      "New residents",
-     "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0320/Sections/0320.38.html"
+     "https://www.flhsmv.gov/motor-vehicles-tags-titles/motor-vehicle-registrations/"
     ]
    ],
    "renew": "https://mydmvportal.flhsmv.gov/",
@@ -146,7 +133,7 @@
     "note": "",
     "text": "The certificate or a photocopy of it has to be in the car. The law does not mention phones."
    },
-   "moving": "Register within 30 days of becoming a resident.",
+   "moving": "Register within 30 days of becoming a resident, counted from the day you get a Louisiana license.",
    "sources": [
     [
      "R.S. 32:863.1",
@@ -173,9 +160,9 @@
     "text": "You may show an image of it on a phone."
    },
    "registration": {
-    "answer": "no",
+    "answer": "unsaid",
     "note": "",
-    "text": "The card has to be in the car. Only rental cars may carry the rental agreement instead."
+    "text": "The card has to be in the car. The law does not mention phones. For some rentals and short leases, the rental agreement does the job."
    },
    "moving": "Your old state’s registration covers the car for the first 60 days, as long as it is valid.",
    "sources": [
@@ -201,7 +188,7 @@
    "insurance": {
     "answer": "yes",
     "note": "",
-    "text": "You may show an electronic copy of the certificate."
+    "text": "You may show an electronic copy of the certificate. The officer may ask you to send it."
    },
    "registration": {
     "answer": "yes",
@@ -228,7 +215,7 @@
    "insurance": {
     "answer": "yes",
     "note": "an image of the card counts",
-    "text": "A photocopy, or an image on a phone that shows the policy details."
+    "text": "Your card, or a photocopy or an image on a phone that shows the policy details."
    },
    "registration": {
     "answer": "unsaid",
@@ -264,13 +251,17 @@
    "registration": {
     "answer": "no",
     "note": "",
-    "text": "The certificate or a readable copy on paper has to be in the car."
+    "text": "The certificate or a readable copy of it has to stay in the car. The electronic version is only for vehicles registered through the Motor Carrier Division."
    },
    "moving": null,
    "sources": [
     [
      "NRS 690B.023",
      "https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec023"
+    ],
+    [
+     "NRS 485.187",
+     "https://www.leg.state.nv.us/NRS/NRS-485.html#NRS485Sec187"
     ],
     [
      "NRS 482.255",
@@ -313,7 +304,7 @@
    "insurance": {
     "answer": "yes",
     "note": "your insurer’s version",
-    "text": "You may show the electronic card your insurer gives you. Temporary cards have to be on paper."
+    "text": "You may show the electronic card your insurer gives you. Temporary cards, and fleet, dealer or self-insured vehicles, still need paper."
    },
    "registration": {
     "answer": "no",
@@ -374,9 +365,9 @@
     "text": "You may show the card in electronic form."
    },
    "registration": {
-    "answer": "no",
+    "answer": "unsaid",
     "note": "",
-    "text": "The card has to be on you or in the car. The law has no phone version."
+    "text": "The card has to be on you or in the car. The law does not mention phones."
    },
    "moving": "Apply for title and registration within 20 days of becoming a resident.",
    "sources": [
@@ -405,9 +396,9 @@
     "text": "You may show it on a phone, in the format your insurer gives you."
    },
    "registration": {
-    "answer": "no",
+    "answer": "unsaid",
     "note": "",
-    "text": "You have to carry the card and show it when asked. The law has no phone version."
+    "text": "You have to carry the card and show it when asked. The law does not mention phones."
    },
    "moving": "Register within 45 days of moving in, or right away if your old registration has run out.",
    "sources": [
@@ -478,6 +469,10 @@
      "https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.030"
     ],
     [
+     "RCW 46.30.020",
+     "https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.020"
+    ],
+    [
      "RCW 46.16A.180",
      "https://app.leg.wa.gov/RCW/default.aspx?cite=46.16A.180"
     ],
@@ -495,7 +490,7 @@
    "insurance": {
     "answer": "yes",
     "note": "your insurer’s version",
-    "text": "You may show an image with the details your insurer provides."
+    "text": "You may show an image from your insurer with the details the law asks for."
    },
    "registration": {
     "answer": "yes",
@@ -520,5 +515,32 @@
    "renew": "https://apps.wv.gov/DMV/SelfService/VehicleRenewal/VerifyEligibility",
    "read": "2026-12-22"
   }
- ]
+ ],
+ "rest_of_the_phone": {
+  "only_the_card": [
+   "CA",
+   "MI",
+   "PA",
+   "WA"
+  ],
+  "no_consent": [
+   "AL",
+   "AZ",
+   "FL",
+   "MO",
+   "NV",
+   "NJ",
+   "TX"
+  ],
+  "warrant_or_consent": [
+   "SC"
+  ],
+  "nothing_found": [
+   "LA",
+   "MD",
+   "NY",
+   "OK",
+   "WV"
+  ]
+ }
 }
