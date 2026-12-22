@@ -5,6 +5,8 @@ The public site for the Car Papers iPhone app: landing page, privacy policy and 
 - `index.html`: the landing page.
 - `privacy.html`: the privacy policy. The App Store listing and the app's Settings link to it, so keep its address.
 - `support.html`: the support page. The App Store listing links to it.
+- `states.html`: what each state's law says about showing an insurance card or a registration on a phone (carpapers.org/states). Never edit it by hand: change `_states/states.json` and run `python3 _states/build.py`. A state goes in only after its law was read twice, on the state's own site, and only with what the law says.
+- `sitemap.xml`, `robots.txt`: for search engines. Add a new page to the sitemap.
 - `apple.css`: everything visual, including every animation.
 - `apple.js`: the scroll effects, the devices sequence, the sticky "How it works" phone, the highlights gallery and the film player. Nothing is sent anywhere.
 
