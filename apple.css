@@ -436,7 +436,7 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
   .doc-head h1 { font-size: 40px; }
   .doc-head .meta { font-size: 19px; }
   .free { padding: 112px 22px; }
-  .free-title { font-size: 120px; }
+  .free-title { font-size: min(120px, 26vw); }
   .free-sub { font-size: 21px; }
   .free-list { gap: 24px 32px; }
   .questions { padding: 88px 0 100px; }
