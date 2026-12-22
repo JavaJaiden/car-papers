@@ -75,7 +75,7 @@ assert set(NAME.values()) <= set(ALL)
 assert sorted(sum(rest.values(), [])) == sorted(NAME), 'every state needs its place in rest_of_the_phone'
 # These sentences are written out by hand below. If one of these fails, read the new state's law and change the text with it.
 assert photo == ['MI', 'UT'] and own == ['ND', 'WV'] and free == ['IL', 'NC', 'WI']
-assert rest['warrant_or_consent'] == ['SC'] and rest['warrant_or_cause'] == ['AR'] and 'DC' in NAME and 'KY' in insurer
+assert rest['warrant_or_consent'] == ['SC'] and rest['warrant_or_cause'] == ['AR'] and 'DC' in NAME and 'KY' in insurer and 'TN' in rest['no_consent']
 last = max(s['read'] for s in STATES)
 many = f'{n - 1} states and DC'
 pick = '\n'.join(f'<option value="{x.lower().replace(" ", "-") if x in NAME.values() else "missing"}">{x}</option>' for x in ALL)
@@ -113,10 +113,10 @@ main = f'''<main id="main" class="doc states">
     <h2>Where don’t I have to carry the registration?</h2>
     <p>Wisconsin doesn’t ask it of cars. The Illinois rule covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer. And in North Carolina you don’t need the card for a registration applied for since October 1, 2026.</p>
     <h2>Can an officer look through my phone?</h2>
-    <p>That depends on the state. When you show your insurance card on it (in Tennessee, your registration):</p>
+    <p>That depends on the state. When you show your insurance card on it:</p>
     <ul>
       <li><b>Only the card.</b> In {names(rest["only_the_card"])} the officer may look at nothing else.</li>
-      <li><b>No consent to more.</b> In {names(rest["no_consent"])} showing it doesn’t count as your consent to anything else.</li>
+      <li><b>No consent to more.</b> In {names(rest["no_consent"])} showing it doesn’t count as your consent to anything else. Tennessee says so about the registration.</li>
       <li><b>With a warrant.</b> For anything else, South Carolina asks for a search warrant or your written consent, and Arkansas for a search warrant or probable cause.</li>
       <li><b>No rule found.</b> For {names(rest["nothing_found"])} we found nothing about it.</li>
     </ul>
