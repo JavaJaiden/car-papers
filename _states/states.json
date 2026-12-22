@@ -1151,7 +1151,7 @@
    "registration": {
     "answer": "yes",
     "note": "",
-    "text": "You may show an image on a phone that says the car is registered and a certificate was issued."
+    "text": "You may show an image on a phone that says the car is registered and a certificate was issued. Showing it isn’t consent to see more."
    },
    "moving": null,
    "sources": [
@@ -1459,6 +1459,7 @@
    "NJ",
    "NV",
    "OR",
+   "TN",
    "TX",
    "VT"
   ],
@@ -1477,7 +1478,6 @@
    "NY",
    "OK",
    "SD",
-   "TN",
    "VA",
    "WV",
    "WY"

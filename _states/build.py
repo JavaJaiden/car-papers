@@ -113,10 +113,10 @@ main = f'''<main id="main" class="doc states">
     <h2>Where don’t I have to carry the registration?</h2>
     <p>Wisconsin doesn’t ask it of cars. The Illinois rule covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer. And in North Carolina you don’t need the card for a registration applied for since October 1, 2026.</p>
     <h2>Can an officer look through my phone?</h2>
-    <p>That depends on the state. When you show your insurance card on it:</p>
+    <p>That depends on the state. When you show your insurance card on it (in Tennessee, your registration):</p>
     <ul>
       <li><b>Only the card.</b> In {names(rest["only_the_card"])} the officer may look at nothing else.</li>
-      <li><b>No consent to more.</b> In {names(rest["no_consent"])} showing the card doesn’t count as your consent to anything else.</li>
+      <li><b>No consent to more.</b> In {names(rest["no_consent"])} showing it doesn’t count as your consent to anything else.</li>
       <li><b>With a warrant.</b> For anything else, South Carolina asks for a search warrant or your written consent, and Arkansas for a search warrant or probable cause.</li>
       <li><b>No rule found.</b> For {names(rest["nothing_found"])} we found nothing about it.</li>
     </ul>
