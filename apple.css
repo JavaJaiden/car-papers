@@ -621,12 +621,12 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
 .duo-front::after { opacity: calc((1 - var(--u, 1)) * .6); }
 .duo-back { transform: translateZ(calc(var(--dt) * -1)) rotateY(180deg); border-radius: calc(var(--r) * .6) var(--r) var(--r) calc(var(--r) * .6); box-shadow: inset -1px 0 0 rgba(255, 255, 255, .14), inset 0 1px 0 rgba(255, 255, 255, .1), 0 calc(var(--hw) * .1) calc(var(--hw) * .16) calc(var(--hw) * -.07) rgba(0, 0, 0, .32); }
 .duo-back::after { opacity: calc(var(--u, 1) * .9); }
-.duo-screen { position: relative; height: 100%; overflow: hidden; padding-top: calc(var(--hw) * .105); background: #f4f6fa; }
+.duo-screen { position: relative; height: 100%; overflow: hidden; background: #f4f6fa; }
 .duo-front .duo-screen { border-radius: calc(var(--r) * .78) 0 0 calc(var(--r) * .78); }
 .duo-right .duo-screen { border-radius: 0 calc(var(--r) * .78) calc(var(--r) * .78) 0; }
 .duo-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 .duo-outer { border-radius: calc(var(--r) * .45) calc(var(--r) * .78) calc(var(--r) * .78) calc(var(--r) * .45); }
-.duo-cover { padding-top: 0; background: radial-gradient(140% 90% at 22% 0%, #5a86ee 0%, #2f60d4 30%, #1d3f8f 62%, #0d1b3e 100%); color: #fff; }
+.duo-cover { background: radial-gradient(140% 90% at 22% 0%, #5a86ee 0%, #2f60d4 30%, #1d3f8f 62%, #0d1b3e 100%); color: #fff; }
 .cover-status { position: absolute; top: calc(var(--hw) * .035); right: calc(var(--hw) * .075); font-size: calc(var(--hw) * .05); color: #fff; }
 .cover-lock { position: absolute; left: 50%; top: calc(var(--hw) * .09); width: calc(var(--hw) * .055); height: calc(var(--hw) * .055); margin-left: calc(var(--hw) * -.0275); color: #fff; }
 .cover-inline { position: absolute; left: 0; right: 0; top: calc(var(--hw) * .2); display: flex; align-items: center; justify-content: center; gap: calc(var(--hw) * .014); font-size: calc(var(--hw) * .043); line-height: 1.2; font-weight: 600; letter-spacing: -.005em; color: rgba(255, 255, 255, .92); white-space: nowrap; }
@@ -642,9 +642,6 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
 .cw-ring b { font-size: calc(var(--hw) * .07); font-weight: 700; }
 .cw-ring small { font-size: calc(var(--hw) * .032); color: rgba(255, 255, 255, .85); }
 .duo-cover::before { content: ""; position: absolute; left: 50%; bottom: calc(var(--hw) * .03); width: calc(var(--hw) * .3); height: calc(var(--hw) * .012); margin-left: calc(var(--hw) * -.15); border-radius: 99px; background: rgba(255, 255, 255, .85); }
-.duo-time, .duo-bars { position: absolute; z-index: 1; top: 0; display: flex; align-items: center; height: calc(var(--hw) * .105); font-size: calc(var(--hw) * .05); font-weight: 600; letter-spacing: -.01em; color: #16233b; }
-.duo-time { left: calc(var(--hw) * .095); }
-.duo-bars { right: calc(var(--hw) * .085); }
 .duo-front .duo-screen::after, .duo-right .duo-screen::after { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; width: 7px; pointer-events: none; }
 .duo-front .duo-screen::after { right: 0; background: linear-gradient(90deg, rgba(13, 27, 62, 0), rgba(13, 27, 62, .11)); }
 .duo-right .duo-screen::after { left: 0; background: linear-gradient(90deg, rgba(13, 27, 62, .11), rgba(13, 27, 62, 0)); }
