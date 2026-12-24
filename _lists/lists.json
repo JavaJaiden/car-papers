@@ -1,0 +1,732 @@
+{
+ "note": "The checklists of carpapers.org/checklists. Written into checklists.html and checklist/*.html by _states/build.py; the one-page PDFs in assets/print/ and the pictures are made from the same words. t is the thing, n what to know about it. Links are written [words](address) and are left out in print. Only with a source where a sentence states a fact.",
+ "read": "2026-12-24",
+ "lists": [
+  {
+   "id": "glove-box",
+   "name": "Glove box",
+   "line": "What to keep in it, and what to take out of the car",
+   "title": "Glove box checklist: what to keep in the car, what to take out",
+   "h1": "What to keep in your glove box",
+   "meta": "Nine things to keep in it, and six that a police checklist says to take out of the car.",
+   "desc": "A one-page glove box checklist to print: nine things to keep in it, and six that a police checklist says to take out of the car. With the sources.",
+   "groups": [
+    {
+     "h": "Keep these",
+     "picture": "glove-box",
+     "alt": "A toy shelf with nine things: registration, insurance card, owner’s manual, pen and paper, tire gauge, flashlight, napkins, phone cable, sunglasses.",
+     "items": [
+      {
+       "t": "Registration",
+       "n": "The current one, in the form your state asks for. A photo on a phone may not count. [Look up your state](states.html).",
+       "print": "The current one, in the form your state asks for. A photo on a phone may not count: carpapers.org/states"
+      },
+      {
+       "t": "Insurance card",
+       "n": "The current one. Expired copies you don’t need anymore can go through a shredder."
+      },
+      {
+       "t": "Owner’s manual",
+       "n": "It explains the lights on your dash."
+      },
+      {
+       "t": "Pen and paper",
+       "n": "For a name and a plate number, even when the phone is dead."
+      },
+      {
+       "t": "Tire gauge",
+       "n": "Once a month, with cold tires. The right pressure is on the sticker by the driver’s door."
+      },
+      {
+       "t": "Flashlight",
+       "n": "Try it now. An old battery is easy to miss."
+      },
+      {
+       "t": "Napkins",
+       "n": "For spills and sticky hands."
+      },
+      {
+       "t": "Phone cable",
+       "n": "With a plug that fits your car."
+      },
+      {
+       "t": "Sunglasses",
+       "n": "A low sun is hard to drive into."
+      }
+     ]
+    },
+    {
+     "h": "Take these out of the car",
+     "picture": "take-out",
+     "alt": "A toy shelf with six things: the car’s title, a spare key, old mail, a garage remote, cash, bank papers.",
+     "items": [
+      {
+       "t": "The car’s title",
+       "n": "Keep it at home. It’s the paper that shows who owns the car."
+      },
+      {
+       "t": "A spare key",
+       "n": "Not even a hidden one: it makes a theft much more likely, the Seattle police say."
+      },
+      {
+       "t": "Old mail",
+       "n": "It has your name and address on it."
+      },
+      {
+       "t": "Garage remote",
+       "n": "Next to a paper with your address, it’s a key to your home."
+      },
+      {
+       "t": "Cash",
+       "n": "Coins, too."
+      },
+      {
+       "t": "Bank papers",
+       "n": "And anything with your Social Security number."
+      }
+     ]
+    }
+   ],
+   "fields": {
+    "h": "Dates to know",
+    "rows": [
+     [
+      "Registration expires",
+      "Insurance card expires",
+      "Next inspection, if your state has one"
+     ]
+    ]
+   },
+   "more": [
+    {
+     "h": "Should the registration stay in the car?",
+     "p": "It depends on whom you ask. Police in St. Paul suggest that you carry your registration with you, because a thief could use it to pose as you when transferring the car. Some states want the card in the car. Our [state pages](states.html) say what the law asks for, with links to it."
+    }
+   ],
+   "app": "papers",
+   "sources": [
+    [
+     "Albuquerque Police Department",
+     "https://www.cabq.gov/police/documents/auto-theft-auto-burglary-prevention-accessible.pdf",
+     "what to take out: title, second set of keys, garage remotes, mail, cash, financial papers"
+    ],
+    [
+     "Seattle Police Department",
+     "https://seattle.gov/police/crime-prevention/vehicle-theft-prevention",
+     "spare keys"
+    ],
+    [
+     "Saint Paul Police Department",
+     "https://www.stpaul.gov/sites/default/files/2021-08/Auto%20Theft%20Prevention%20Tips.pdf",
+     "title and registration"
+    ],
+    [
+     "Texas DMV",
+     "https://www.txdmv.gov/sites/default/files/body-files/Holiday_Alert_Press_Release_20NOV18.pdf",
+     "sensitive papers in the glove compartment"
+    ],
+    [
+     "49 CFR 571.138",
+     "https://www.law.cornell.edu/cfr/text/49/571.138",
+     "tires: once a month, cold, with the pressure on the car’s placard"
+    ]
+   ]
+  },
+  {
+   "id": "winter",
+   "name": "Winter kit",
+   "line": "What to pack before it snows, and what to do when you’re stuck",
+   "title": "Winter car kit checklist: what to pack, what to do if you’re stuck",
+   "h1": "Winter kit for your car",
+   "meta": "Nine things to pack before it snows, and what to do if you get stuck.",
+   "desc": "A one-page winter car kit checklist to print: nine things to pack before it snows, and what the National Weather Service says to do if you get stuck in a storm.",
+   "groups": [
+    {
+     "h": "Pack these",
+     "picture": "winter",
+     "alt": "A toy shelf with nine things: ice scraper, cat litter, jumper cables, blanket, flashlight, water, first aid kit, phone charger, warning triangle.",
+     "items": [
+      {
+       "t": "Ice scraper",
+       "n": "And a small shovel, if you have room. Clear the whole car before you drive, the roof too."
+      },
+      {
+       "t": "Cat litter or sand",
+       "n": "Spread it around a stuck wheel with the car stopped. Then everybody stands clear, never in line with the wheels."
+      },
+      {
+       "t": "Jumper cables",
+       "n": "Both cars’ manuals have the steps. If one of them says no, call for help."
+      },
+      {
+       "t": "Blanket",
+       "n": "And warm clothes, gloves and a hat."
+      },
+      {
+       "t": "Flashlight",
+       "n": "With spare batteries."
+      },
+      {
+       "t": "Water",
+       "n": "In bottles, with snacks that keep."
+      },
+      {
+       "t": "First aid kit",
+       "n": "Medicine you need comes along, and goes back inside with you."
+      },
+      {
+       "t": "Phone charger",
+       "n": "And leave home with a full battery."
+      },
+      {
+       "t": "Warning triangle",
+       "n": "Or flares, so others see you."
+      }
+     ]
+    }
+   ],
+   "steps": {
+    "h": "Stuck in a snowstorm?",
+    "items": [
+     {
+      "t": "Stay in the car, buckled up.",
+      "n": "In wind-driven snow you lose your way quickly."
+     },
+     {
+      "t": "Call for help.",
+      "n": "If you’re stranded, call 911, say where you are and follow their instructions."
+     },
+     {
+      "t": "Clear the tailpipe before every start.",
+      "n": "Snow in it can push poisonous gas into the car. If you can’t clear it safely, leave the engine off."
+     },
+     {
+      "t": "Run the engine about 10 minutes an hour.",
+      "n": "Open a window a little while it runs, for fresh air."
+     },
+     {
+      "t": "Be easy to find.",
+      "n": "Dome light on at night while the engine runs, a bright cloth on the antenna or a door. Raise the hood once the snow stops."
+     }
+    ]
+   },
+   "more": [
+    {
+     "h": "Anything else before a storm?",
+     "p": "Can the trip wait? Ready.gov says to stay off the roads if at all possible, and to keep the tank full. The National Weather Service adds: tell somebody where you’re going and which way, so they know where a search should start."
+    }
+   ],
+   "app": "papers",
+   "sources": [
+    [
+     "Ready.gov: car safety",
+     "https://www.ready.gov/car",
+     "jumper cables, flares or triangle, ice scraper, charger, blanket, cat litter or sand"
+    ],
+    [
+     "Ready.gov: winter weather",
+     "https://www.ready.gov/winter-weather",
+     "sand, flashlight, warm clothes, blankets, water, snacks, a full tank"
+    ],
+    [
+     "National Weather Service",
+     "https://www.weather.gov/safety/winter-during",
+     "driving in a storm, and what to do when the car is stuck"
+    ],
+    [
+     "Wisconsin Department of Transportation",
+     "https://www.wisconsindot.gov/Pages/safety/education/winter-drv/stranded.aspx",
+     "stay buckled up, call 911, say where you are"
+    ],
+    [
+     "Missouri Driver Guide",
+     "https://dor.mo.gov/forms/Driver%20Guide.pdf",
+     "sand or cat litter around a stuck wheel"
+    ]
+   ]
+  },
+  {
+   "id": "new-driver",
+   "name": "New driver",
+   "line": "A starter kit, and eight answers to look up on day one",
+   "title": "New driver checklist: what to keep in a first car",
+   "h1": "A starter kit for new drivers",
+   "meta": "Nine things for a first car, and eight answers to look up on day one.",
+   "desc": "A one-page checklist for new drivers to print: nine things to keep in a first car, and eight answers to look up on day one, with lines to write them down.",
+   "groups": [
+    {
+     "h": "Put these in the car",
+     "picture": "new-driver",
+     "alt": "A toy shelf with nine things: car papers, owner’s manual, pen and paper, phone charger, flashlight, jumper cables, tire gauge, first aid kit, warning triangle.",
+     "items": [
+      {
+       "t": "Car papers",
+       "n": "The current registration and insurance card, in the form your state asks for. [Look it up](states.html).",
+       "print": "The current registration and insurance card, in the form your state asks for: carpapers.org/states"
+      },
+      {
+       "t": "Owner’s manual",
+       "n": "It says which light means pull over."
+      },
+      {
+       "t": "Pen and paper",
+       "n": "For names and plate numbers."
+      },
+      {
+       "t": "Phone charger",
+       "n": "One that plugs into the car."
+      },
+      {
+       "t": "Flashlight",
+       "n": "A phone’s light uses up the battery you need for calls."
+      },
+      {
+       "t": "Jumper cables",
+       "n": "Both cars’ manuals have the steps. Read yours before you need it."
+      },
+      {
+       "t": "Tire gauge",
+       "n": "Once a month, with cold tires."
+      },
+      {
+       "t": "First aid kit",
+       "n": "Know where it is without looking."
+      },
+      {
+       "t": "Warning triangle",
+       "n": "Practice setting it up once, away from traffic."
+      }
+     ]
+    }
+   ],
+   "fields": {
+    "h": "Look these up on day one",
+    "rows": [
+     [
+      "Registration expires",
+      "Insurance card expires"
+     ],
+     [
+      "Insurer’s phone number for claims",
+      "Next inspection, if your state has one"
+     ],
+     [
+      "Tire pressure, front and rear (sticker by the driver’s door)",
+      "Fuel, and which side the cap is on"
+     ],
+     [
+      "How the hood opens",
+      "Spare tire and jack: is there one, and where?"
+     ]
+    ]
+   },
+   "try": {
+    "h": "Try these once, parked outside and away from traffic",
+    "items": [
+     {
+      "t": "Open the hood and close it again.",
+      "n": ""
+     },
+     {
+      "t": "Check all four tires with the gauge.",
+      "n": ""
+     },
+     {
+      "t": "Find the button for the hazard lights.",
+      "n": ""
+     },
+     {
+      "t": "Switch on the front and rear defroster.",
+      "n": ""
+     },
+     {
+      "t": "Find the spare tire, or the repair kit.",
+      "n": ""
+     },
+     {
+      "t": "Check every light.",
+      "n": "In Park, with a helper who watches the brake lights from the side."
+     }
+    ]
+   },
+   "more": [
+    {
+     "h": "Why two dates?",
+     "p": "The registration and the insurance card can run out on different days. Write both down, or put them in your calendar."
+    }
+   ],
+   "app": "papers",
+   "sources": [
+    [
+     "Missouri Driver Guide",
+     "https://dor.mo.gov/forms/Driver%20Guide.pdf",
+     "tire pressure, inspections"
+    ],
+    [
+     "49 CFR 571.138",
+     "https://www.law.cornell.edu/cfr/text/49/571.138",
+     "tires: once a month, cold, with the pressure on the car’s placard"
+    ],
+    [
+     "Ready.gov: car safety",
+     "https://www.ready.gov/car",
+     "jumper cables, triangle, charger"
+    ]
+   ]
+  },
+  {
+   "id": "used-car",
+   "name": "Used car",
+   "line": "Nine checks before you pay, with boxes to compare the VIN",
+   "title": "Used car checklist: nine checks before you pay",
+   "h1": "Buying used? Check these nine",
+   "meta": "Print one for every car you look at. With boxes to compare the VIN from the dash, the door and the title.",
+   "desc": "A one-page used car checklist to print: nine checks before you pay, with boxes to compare the VIN from the dash, the door and the title. With the sources.",
+   "groups": [
+    {
+     "h": "Before you pay",
+     "picture": "used-car",
+     "alt": "A toy shelf with nine things: VIN on the dash, door sticker, title, a warning sign for recalls, a masked raccoon with a car key for theft records, an odometer, service records, a tire with its date, a wrench.",
+     "items": [
+      {
+       "t": "VIN on the dash",
+       "n": "Stand outside on the driver’s side and look where the dash meets the windshield. The plate should sit tight, without loose rivets. [Type it in here](vin.html) to see if it adds up.",
+       "print": "Look from outside, driver’s side, where the dash meets the windshield. The plate sits tight, no loose rivets."
+      },
+      {
+       "t": "Door sticker",
+       "n": "On the driver’s door or its frame. The same VIN?"
+      },
+      {
+       "t": "The title",
+       "n": "The same VIN? From a private seller: does the name match their ID? Look for words such as salvage, rebuilt or flood. If there’s no title to show, a loan may not be paid off.",
+       "print": "The same VIN? Does the name match a private seller’s ID? Any words such as salvage, rebuilt or flood? No title to show can mean an open loan. Its history: vehiclehistory.bja.ojp.gov"
+      },
+      {
+       "t": "Open recalls",
+       "n": "Free at [nhtsa.gov/recalls](https://www.nhtsa.gov/recalls), with the full VIN.",
+       "print": "Free at nhtsa.gov/recalls, with the full VIN."
+      },
+      {
+       "t": "Theft records",
+       "n": "Free VINCheck at [nicb.org](https://www.nicb.org/vincheck). It only knows what participating insurers reported.",
+       "print": "Free VINCheck at nicb.org. It only knows what participating insurers reported."
+      },
+      {
+       "t": "The mileage",
+       "n": "Compare it with the title and the service records, and with how worn the pedals are."
+      },
+      {
+       "t": "Service records",
+       "n": "Do the dates and the miles only go up?"
+      },
+      {
+       "t": "Tire dates",
+       "n": "The last four digits after DOT: 3525 is week 35 of 2025."
+      },
+      {
+       "t": "A mechanic",
+       "n": "One you choose, before you pay."
+      }
+     ]
+    }
+   ],
+   "more": [
+    {
+     "h": "What if the numbers don’t match?",
+     "p": "Don’t pay until you know why. A VIN plate that is scratched, bent or missing rivets may have been tampered with, says the Austin Police Department."
+    },
+    {
+     "h": "Is a history report worth it?",
+     "p": "The Justice Department recommends one before you buy, together with an inspection by somebody independent. The report lists the words any state has put on the title, such as junk, salvage or flood, and the odometer readings on file. Some cost only a few dollars. [Here is its list of approved providers](https://vehiclehistory.bja.ojp.gov/nmvtis_vehiclehistory)."
+    },
+    {
+     "h": "Can I bring the car back?",
+     "p": "Don’t count on it. Georgia’s consumer office, for one, warns that car purchases have no cooling-off period, and that “as is” means no warranty. Rules differ from state to state, so ask before you sign and get every promise in writing."
+    }
+   ],
+   "app": "vin",
+   "sources": [
+    [
+     "Austin Police Department",
+     "https://www.austintexas.gov/police/buying-used-vehicle",
+     "VIN on dash, door sticker and title, the seller’s name"
+    ],
+    [
+     "Virginia DMV: used car tips",
+     "https://www.dmv.virginia.gov/vehicles/general/used-car-tips",
+     "the owner’s name, a licensed mechanic"
+    ],
+    [
+     "Virginia DMV: odometer",
+     "https://www.dmv.virginia.gov/vehicles/general/odometer",
+     "the mileage against title, records and pedals"
+    ],
+    [
+     "Texas Office of Public Insurance Counsel",
+     "https://www.opic.texas.gov/news/5-things-to-do-before-buying-a-used-car/",
+     "VINCheck, history report, inspection"
+    ],
+    [
+     "US Department of Justice",
+     "https://vehiclehistory.bja.ojp.gov/nmvtis_understandingvhr",
+     "what a title history report shows"
+    ],
+    [
+     "US Department of Justice: buying tips",
+     "https://vehiclehistory.bja.ojp.gov/nmvtis_buyingtips",
+     "an independent inspection, and what a report costs"
+    ],
+    [
+     "Georgia Consumer Ed",
+     "https://consumered.georgia.gov/node/1406",
+     "recalls, mechanic, “as is”"
+    ],
+    [
+     "49 CFR 574.5",
+     "https://www.law.cornell.edu/cfr/text/49/574.5",
+     "the date on a tire"
+    ]
+   ]
+  },
+  {
+   "id": "crash",
+   "name": "After a crash",
+   "line": "What to do, six photos to take and a form to fill in",
+   "title": "After a car accident: checklist and form to print",
+   "h1": "After a fender bender",
+   "meta": "What to do, six photos to take, and a form to fill in. Keep a copy in the glove box, with a pen.",
+   "desc": "A one-page checklist and form for the glove box: what to do after a fender bender, six photos to take and what to write down about the other car. Free to print.",
+   "steps": {
+    "h": "First",
+    "items": [
+     {
+      "t": "Stop safely, hazard lights on.",
+      "n": "Stay calm, and stay at the scene.",
+      "print": "Stay calm."
+     },
+     {
+      "t": "Check for injuries. Call 911 if anyone is hurt.",
+      "n": "Also if you need the police, or a car can’t be driven."
+     },
+     {
+      "t": "Smoke or fire?",
+      "n": "Everybody out and at least 100 feet away, clear of traffic. Call 911. Don’t open the hood.",
+      "print": "Everybody out, 100 feet away, clear of traffic. Call 911."
+     },
+     {
+      "t": "Get out of traffic.",
+      "n": "Nobody hurt and the cars still drive? Move them off the road, if that’s safe. Never stand in a traffic lane, not even for a photo.",
+      "print": "Nobody hurt and the cars still drive? Move them off the road, if that’s safe."
+     },
+     {
+      "t": "Take the photos from a safe spot.",
+      "n": ""
+     },
+     {
+      "t": "Trade details.",
+      "n": "You may have to show your license. Let nobody photograph it, warns DC’s transportation department.",
+      "print": "Let nobody photograph your driver’s license."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "h": "Six photos",
+     "picture": "crash",
+     "alt": "A toy shelf with six pictures to take: both cars, license plates, all damage, a street sign, the insurance card, skid marks and debris.",
+     "items": [
+      {
+       "t": "Both cars",
+       "n": "The whole scene, from a safe spot."
+      },
+      {
+       "t": "License plates",
+       "n": "With the make and model of each car."
+      },
+      {
+       "t": "All damage",
+       "n": "On their car and on yours."
+      },
+      {
+       "t": "A street sign",
+       "n": "Or a landmark or house number."
+      },
+      {
+       "t": "Their insurance card",
+       "n": "Ask first, or copy the numbers. Read them back before they leave."
+      },
+      {
+       "t": "Skid marks and debris",
+       "n": "And anything else that was hit."
+      }
+     ]
+    }
+   ],
+   "write": {
+    "h": "What to write down",
+    "items": [
+     {
+      "t": "When and where",
+      "n": "Date, time, street and direction of travel."
+     },
+     {
+      "t": "The other driver",
+      "n": "Name, phone number and plate, and the car’s make, model, year and color. Your state may want the address and the license number, too."
+     },
+     {
+      "t": "Their insurance",
+      "n": "Company, phone number, policy number and expiration date."
+     },
+     {
+      "t": "Witnesses",
+      "n": "Name and phone number of anyone who saw it."
+     },
+     {
+      "t": "The police report",
+      "n": "Its number, if there is one."
+     }
+    ]
+   },
+   "more": [
+    {
+     "h": "And then?",
+     "p": "Call your insurer. The number should be on your insurance card. Your state may want a report from you as well, and soon. In New York, for example, you have 10 days to send one to the DMV if anyone was hurt or killed, or if the damage to one person’s property, yours included, is over $1,000. Your own state’s DMV has its rule."
+    }
+   ],
+   "app": "papers",
+   "sources": [
+    [
+     "District of Columbia Department of Transportation",
+     "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/Non-Injury%20Checklist%20and%20Guide.pdf",
+     "checklist and guide for a crash without injuries"
+    ],
+    [
+     "US Fire Administration",
+     "https://www.usfa.fema.gov/prevention/vehicle-fires/",
+     "smoke or fire"
+    ],
+    [
+     "Virginia Code 46.2-888",
+     "https://law.lis.virginia.gov/vacode/title46.2/chapter8/section46.2-888/",
+     "one state’s law on moving the cars when nobody is hurt"
+    ],
+    [
+     "New York DMV",
+     "https://dmv.ny.gov/records/file-a-motorist-accident-report",
+     "what drivers there show and exchange"
+    ],
+    [
+     "New York Vehicle and Traffic Law 605",
+     "https://newyork.public.law/laws/n.y._vehicle_and_traffic_law_section_605",
+     "the report within 10 days"
+    ]
+   ]
+  },
+  {
+   "id": "dashboard-lights",
+   "name": "Dashboard lights",
+   "line": "Six warning lights, and what to do when one comes on",
+   "title": "Dashboard warning lights: six common ones and what to do",
+   "h1": "What is your dashboard telling you?",
+   "meta": "Six warning lights, and what to do if one stays on or comes on while you drive.",
+   "desc": "Six dashboard warning lights on one page to print for the glove box: oil, temperature, battery, brakes, check engine and tire pressure, and what to do for each.",
+   "lights": [
+    {
+     "icon": "oil",
+     "colour": "red",
+     "t": "Oil pressure",
+     "n": "Pull over as soon as it’s safe and switch the engine off. Without oil pressure it can be badly damaged within seconds."
+    },
+    {
+     "icon": "heat",
+     "colour": "red",
+     "t": "Engine too hot",
+     "n": "Pull over as soon as it’s safe, switch the engine off and get help. Until you can stop: AC off and heater on, which draws heat off the engine. Never open the radiator cap while it’s hot."
+    },
+    {
+     "icon": "battery",
+     "colour": "red",
+     "t": "Not charging",
+     "n": "Switch off what you don’t need, such as the radio, but keep the lights and wipers you need. Have it checked without delay: once the battery is drained, the engine can quit."
+    },
+    {
+     "icon": "brake",
+     "colour": "red",
+     "t": "Brakes",
+     "n": "Parked? Release the parking brake with your foot on the brake pedal. If the light stays on, or comes on while you drive, stop as soon as it’s safe and don’t drive on. Have the car towed and the brakes checked."
+    },
+    {
+     "icon": "engine",
+     "colour": "yellow",
+     "t": "Check engine",
+     "n": "Steady: no reason to panic, but have it checked soon. If a loose gas cap is the cause, tighten it once you’re parked, and the light should go out after a few short trips. Blinking: slow down, don’t tow, drive as little as you can and have it looked at right away."
+    },
+    {
+     "icon": "tire",
+     "colour": "yellow",
+     "t": "Low tire",
+     "n": "At least one tire is much too low. Stop somewhere safe, check all four with a gauge and fill them to the pressure on the driver’s door sticker. Flat or damaged? Don’t drive on it. If the light blinks for a minute or so and then stays on, the warning system itself has a fault."
+    }
+   ],
+   "picture": "dash-lights",
+   "alt": "A toy shelf with six dashboard lights: oil can, thermometer, battery and the word BRAKE in red, engine and tire in yellow.",
+   "more": [
+    {
+     "h": "What if my light isn’t here?",
+     "p": "Cars have many more lights than these six. Your owner’s manual explains the ones in yours, and what its maker wants you to do."
+    }
+   ],
+   "app": "papers",
+   "sources": [
+    [
+     "Ohio Driver Training Curriculum",
+     "https://dam.assets.ohio.gov/image/upload/otso.ohio.gov/driver-training/DTO0108.pdf",
+     "oil pressure (pages 146 and 190)",
+     "2026-12-22"
+    ],
+    [
+     "Montana’s Adapted Driver Manual",
+     "https://opifiles.mt.gov/Portals/182/Page%20Files/Driver%20Education/2023.Revision.Adapted.Illustrated.Montana.Driver.Manual.pdf",
+     "oil pressure (page 15)",
+     "2026-12-22"
+    ],
+    [
+     "Montana Driver Education, fact sheet 2.1",
+     "https://opifiles.mt.gov/portals/182/Page%20Files/Driver%20Education/Curriculum/Module%202%20all%20files/2.1-Alert-Warning-Lights-Symbols-Review.pdf",
+     "heat, battery and brakes",
+     "2026-12-24"
+    ],
+    [
+     "Minnesota Driver’s Manual",
+     "https://assets.dps.mn.gov/files/dvs/dvs-class-d-drivers-manual-english.pdf",
+     "an engine that gets too hot (page 85)",
+     "2026-12-22"
+    ],
+    [
+     "Utah Driver Handbook",
+     "https://dld.utah.gov/wp-content/uploads/Driver-Handbook-2026.pdf",
+     "brakes (page 66)",
+     "2026-12-22"
+    ],
+    [
+     "EPA, On-Board Diagnostics",
+     "https://19january2021snapshot.epa.gov/sites/static/files/2013-08/documents/420f02016.pdf",
+     "check engine, steady and blinking",
+     "2026-12-22"
+    ],
+    [
+     "49 CFR 571.138",
+     "https://www.law.cornell.edu/cfr/text/49/571.138",
+     "the tire pressure light"
+    ],
+    [
+     "49 CFR 571.101",
+     "https://www.law.cornell.edu/cfr/text/49/571.101",
+     "the symbols",
+     "2026-12-22"
+    ]
+   ]
+  }
+ ]
+}

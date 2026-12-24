@@ -1,5 +1,6 @@
 """Writes states.html, a page for every state in state/, their lines in sitemap.xml and 404.html from states.json,
-and vin.html from _vin/main.html (words and script) and _vin/makers.json.
+vin.html from _vin/main.html (words and script) and _vin/makers.json,
+and checklists.html with a page for every list in checklist/ from _lists/lists.json.
 Run it from anywhere: python3 _states/build.py
 
 The pages take their head, bar and footer from support.html, so they change with the rest of the site.
@@ -22,6 +23,7 @@ SAYS = {'yes': 'yes', 'no': 'no, keep the paper', 'unsaid': 'no official yes, so
 ICON = {'yes': '<svg aria-hidden="true"><use href="#i-check"/></svg>', 'no': '<svg aria-hidden="true"><use href="#i-close"/></svg>', 'unsaid': '', 'notneeded': ''}
 STORE = 'https://apps.apple.com/app/apple-store/id6838867229?pt=128819172&amp;ct=states_page&amp;mt=8'
 STORE_VIN = STORE.replace('states_page', 'vin_page')
+STORE_LISTS = STORE.replace('states_page', 'checklists')
 # The neighbors of a state. Corners and borders across the Great Lakes are left out; Alaska has none.
 NEXT = {k: v.split() for k, v in (x.split(':') for x in """AL:FL GA MS TN|AK:|AZ:CA NV NM UT|AR:LA MS MO OK TN TX|CA:AZ NV OR|CO:KS NE NM OK UT WY|CT:MA NY RI|DE:MD NJ PA|DC:MD VA|FL:AL GA|GA:AL FL NC SC TN
 ID:MT NV OR UT WA WY|IL:IN IA KY MO WI|IN:IL KY MI OH|IA:IL MN MO NE SD WI|KS:CO MO NE OK|KY:IL IN MO OH TN VA WV|LA:AR MS TX|ME:NH|MD:DE DC PA VA WV|MI:IN OH WI|MS:AL AR LA TN|MO:AR IL IA KS KY NE OK TN
@@ -77,6 +79,8 @@ def app():
     </aside>'''
 
 
+GLOVE = '''    <h2>What else belongs in the glove box?</h2>
+    <p><a href="checklist/glove-box.html">Our checklist</a> fits on one page to print: nine things to keep in it, and six to take out of the car.</p>'''
 LEGAL = 'This is general information, not legal advice. Laws change, and an officer or a court may read them differently.'
 n = len(STATES)
 ins = [s for s in STATES if s['insurance']['answer'] == 'yes']
@@ -145,6 +149,7 @@ main = f'''<main id="main" class="doc states">
     <p>To renew your registration in one of them, start here: {series([f'<a href="{e(u)}">{e(s)}</a>' for s, u in sorted(DATA['renew_missing'].items())])}.</p>
 
 {app()}
+{GLOVE}
     <p class="hint">{LEGAL} Last read {day(last)}. Found a mistake? <a href="support.html">Tell us</a>.</p>
   </div>
 </main>'''
@@ -244,7 +249,7 @@ def one(s):
 {chr(10).join(beside(c) for c in near)}
       </tbody>
     </table>''')
-    part.append(app())
+    part += [app(), GLOVE]
     read = [f'      <li>{link(*x)}, read {day(s["read"])}</li>' for x in s['sources']]
     read += [f'      <li>{link(*x)}, read {day(s["when"]["read"])}</li>' for x in s.get('when', {}).get('sources', [])]
     trail = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
@@ -297,10 +302,133 @@ for a, b in (('<!--codes-->', chr(10).join(code)), ('<!--store-->', STORE_VIN), 
 write('vin.html', 'vin', 'VIN check digit calculator and model year chart',
       'Type a VIN to see if its check digit fits, and which make and model year it stands for. Free, in your browser, nothing is sent. With a chart of all year codes.',
       'Does your VIN add up?', 'og-vin.jpg', vin, STORE_VIN)
+# ---- checklists to print
+LISTS = json.loads((SITE / '_lists/lists.json').read_text())
+ICONS = {  # the symbols of 49 CFR 571.101, table 1, in the shapes of our 3D scenes (y grows downwards here)
+    'oil': '<path d="M-.8-.12H.06L.2.03 1.02-.34.42.52H-.8ZM-.8-.06-1.22-.24-1.3.06-.8.24M-.36-.12V-.34M-.58-.38H-.14"/><path d="M1.22-.14C1.27 0 1.325.07 1.325.16a.105.105 0 0 1-.21 0c0-.09.055-.16.105-.3Z" fill="currentColor" stroke="none"/>',
+    'heat': '<path d="M0 .28V-.92" stroke-width=".2"/><circle cy=".28" r=".215" fill="currentColor" stroke="none"/><path d="M.1-.74H.38M.1-.46H.38M.1-.18H.38M-1.06.3q.117-.11.233 0t.234 0 .233 0M.36.3q.117-.11.233 0t.234 0 .233 0M-.94.7q.157-.13.313 0t.314 0 .313 0 .313 0 .314 0 .313 0" stroke-width=".115"/>',
+    'battery': '<path d="M-1-.46H1V.62H-1Z"/><path d="M-.73-.6H-.37M.37-.6H.73" stroke-width=".2" stroke-linecap="butt"/><path d="M-.72-.02H-.38M.38-.02H.72M.55-.19V.15" stroke-width=".12"/>',
+    'engine': '<path d="M-.62-.42H-.34L-.2-.58H.42L.62-.34H.8V-.12H1.04V.62H.8V.4H.62L.44.66H-.24L-.44.42H-.62ZM-.62-.02H-.92M-.94-.34V.3M.1-.58V-.82M-.22-.86H.42"/>',
+    'tire': '<path d="M-.56-.96V-.82L-.72-.56-.86-.28-.9 0-.86.26-.74.52-.56.78H.56L.74.52.86.26.9 0 .86-.28.72-.56.56-.82V-.96M0-.68V0"/><path d="M-.56.84V.98M-.28.84V.98M0 .84V.98M.28.84V.98M.56.84V.98" stroke-linecap="butt"/><circle cy=".36" r=".11" fill="currentColor" stroke="none"/>',
+    'brake': '<text y=".26" text-anchor="middle" font-size=".78" font-weight="700" textLength="2.3" lengthAdjust="spacingAndGlyphs" fill="currentColor" stroke="none">BRAKE</text>',
+}
+TALL = {'glove-box': 923, 'take-out': 797, 'winter': 923, 'new-driver': 923, 'crash': 797, 'used-car': 923, 'dash-lights': 797}
+APPS = {
+    'papers': ('Keep a copy on your iPhone', 'Car Papers keeps your registration and insurance card on your iPhone and can remind you before they expire. Your copies are backups. A photo may not count as proof, so carry what your state asks for. Free to download.'),
+    'vin': ('Scan a VIN with your&nbsp;iPhone', 'Car Papers reads it with the camera and checks it on your iPhone. If you tap for it, it looks up the model in NHTSA’s public data, with recalls and crash ratings for that model. For recalls on one very car, use nhtsa.gov/recalls. Checking a VIN is free. Free to download.'),
+}
+
+
+def words(t):
+    """Text with [words](address) as links."""
+    return re.sub(r'\[([^]]+)\]\(([^)]+)\)', lambda m: f'<a href="{m[2]}">{m[1]}</a>', html.escape(t, quote=False))
+
+
+def shelf(name, alt, lazy=True):
+    return f'<img class="shelf" src="assets/lists/{name}.webp" width="900" height="{TALL[name]}"{" loading=lazy" if lazy else ""} alt="{e(alt)}">'
+
+
+def boxes(items):
+    return '\n'.join(f'      <li><label><input type="checkbox"><span><b>{e(i["t"])}</b>{words(i["n"])}</span></label></li>' for i in items)
+
+
+def lined(items):
+    return '\n'.join(f'      <li><b>{e(i["t"])}{"" if i["t"][-1] in ".?!" else ":"}</b>{" " + words(i["n"]) if i["n"] else ""}</li>' for i in items)
+
+
+def tile(x):
+    name = x['groups'][0]['picture'] if 'groups' in x else x['picture']
+    return f'      <li><a href="checklist/{x["id"]}.html">{shelf(name, "")}<b>{e(x["name"])}</b><span>{e(x["line"])}</span></a></li>'
+
+
+def ad(kind):
+    head, text = APPS[kind]
+    return f'''    <aside class="states-app">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <div>
+        <h2>{head}</h2>
+        <p>{text}</p>
+        <a class="badge" href="{STORE_LISTS}"><img src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+      </div>
+    </aside>'''
+
+
+def steps(x):
+    return f'    <h2>{e(x["steps"]["h"])}</h2>\n    <ol class="steps">\n{lined(x["steps"]["items"])}\n    </ol>'
+
+
+def checklist(x):
+    part = [f'''    <p class="get"><a class="button" href="assets/print/{x["id"]}.pdf">Print it</a><span>One page, as a PDF</span></p>''']
+    if x['id'] == 'crash':                       # there, what to do comes before the photos
+        part.append(steps(x))
+    for i, g in enumerate(x.get('groups', [])):
+        part.append(f'''    <h2>{e(g["h"])}</h2>
+    {shelf(g["picture"], g["alt"], i > 0 or x["id"] == "crash")}
+    <ul class="boxes">
+{boxes(g["items"])}
+    </ul>''')
+    if 'lights' in x:
+        rows = '\n'.join(f'      <li class="{l["colour"]}"><svg viewBox="-1.45 -1.1 2.9 2.2" aria-hidden="true">{ICONS[l["icon"]]}</svg><div><b>{e(l["t"])}</b> <small>{l["colour"]} light</small><p>{words(l["n"])}</p></div></li>' for l in x['lights'])
+        part.append(f'    {shelf(x["picture"], x["alt"], False)}\n    <ul class="lights">\n{rows}\n    </ul>')
+    if 'write' in x:
+        part.append(f'    <h2>{e(x["write"]["h"])}</h2>\n    <ul>\n{lined(x["write"]["items"])}\n    </ul>\n    <p>The PDF has room for all of it, for two other cars and for a sketch.</p>')
+    if 'steps' in x and x['id'] != 'crash':
+        part.append(steps(x))
+    if 'try' in x:
+        part.append(f'    <h2>{e(x["try"]["h"])}</h2>\n    <ul class="boxes">\n{boxes(x["try"]["items"])}\n    </ul>')
+    if 'fields' in x:
+        rows = '\n'.join(f'      <li>{e(f)}</li>' for r in x['fields']['rows'] for f in r)
+        part.append(f'    <h2>{e(x["fields"]["h"])}</h2>\n    <ul>\n{rows}\n    </ul>\n    <p>The PDF has lines to write them down.</p>')
+    part += [f'    <h2>{e(q["h"])}</h2>\n    <p>{words(q["p"])}</p>' for q in x['more']]
+    part.append(ad(x['app']))
+    others = '\n'.join(tile(y) for y in LISTS['lists'] if y is not x)
+    part.append(f'    <h2 class="no-print">More checklists</h2>\n    <ul class="tiles small">\n{others}\n    </ul>')
+    read = '\n'.join(f'      <li>{link(s[0], s[1])}, {e(s[2])}, read {day(s[3] if len(s) > 3 else LISTS["read"])}</li>' for s in x['sources'])
+    part.append(f'    <h2>Sources</h2>\n    <ul class="read">\n{read}\n    </ul>\n    <p class="hint">Facts and safety advice come from these sources, everyday tips from us. General information, not legal advice. Found a mistake? <a href="support.html">Tell us</a>.</p>')
+    trail = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': 1, 'name': 'Checklists', 'item': 'https://carpapers.org/checklists'},
+        {'@type': 'ListItem', 'position': 2, 'name': x['name']}]})
+    body = f'''<main id="main" class="doc list">
+  <div class="doc-head">
+    <p class="back"><a href="checklists.html"><svg aria-hidden="true"><use href="#i-chevron-left"/></svg>All checklists</a></p>
+    <h1>{e(x["h1"])}</h1>
+    <p class="meta">{e(x["meta"])}</p>
+  </div>
+  <div class="doc-body">
+{chr(10).join(part)}
+  </div>
+  <script type="application/ld+json">{trail}</script>
+</main>'''
+    return write(f'checklist/{x["id"]}.html', f'checklist/{x["id"]}', e(x['title']), e(x['desc']), e(x['h1']), f'lists/{x["id"]}.jpg', body, STORE_LISTS)
+
+
+assert all(len(x['desc']) <= 165 for x in LISTS['lists'])
+pages = [checklist(x) for x in LISTS['lists']]
+write('checklists.html', 'checklists', 'Car checklists to print: glove box, winter, used car, after a crash',
+      'Six one-page checklists to print for your car: glove box, winter kit, new driver, used car, after a crash and dashboard lights. Free, no sign-up, with the sources.',
+      'Car checklists to print', 'lists/all.jpg', f'''<main id="main" class="doc list">
+  <div class="doc-head">
+    <h1>Car checklists to&nbsp;print</h1>
+    <p class="meta">Six lists of one page each, for the glove box or the fridge door. Free, no sign-up, with the sources.</p>
+  </div>
+  <div class="doc-body">
+    <ul class="tiles">
+{chr(10).join(tile(x) for x in LISTS["lists"])}
+    </ul>
+    <h2>Which papers belong in the car?</h2>
+    <p>That depends on your state. We looked up what the law says about showing your insurance card and registration on a phone, <a href="states.html">state by state</a>.</p>
+{ad("papers")}
+  </div>
+</main>''', STORE_LISTS)
+extra = {p.name for p in (SITE / 'checklist').glob('*.html')} - {'index.html'} - {f'{x["id"]}.html' for x in LISTS['lists']}
+assert not extra, f'pages of checklists that are no longer in lists.json: {extra}'
+(SITE / 'checklist' / 'index.html').write_text((SITE / 'state' / 'index.html').read_text().replace('State by state', 'Checklists').replace('states', 'checklists'))
 # ---- an address that doesn't exist. GitHub Pages shows 404.html for it; the script sends /tx, /Texas and /State/Texas to the right page, because the server tells capital letters apart.
 short = {k: f'/state/{slug(s)}' for s in STATES for k in (s['code'].lower(), slug(s))}
 short.update({k: '/states#missing' for c, x in AWAY.items() for k in (c.lower(), x.lower().replace(' ', '-'))})
 short.update({'dc': short['district-of-columbia'], 'washington-dc': short['district-of-columbia'], 'states': '/states', 'state': '/states', 'vin': '/vin', 'vins': '/vin', 'vin-check': '/vin', 'vincheck': '/vin', 'links': '/links', 'link': '/links', 'support': '/support.html', 'help': '/support.html', 'privacy': '/privacy.html'})
+short.update({k: f'/checklist/{i}' for i, ks in {'glove-box': 'glove-box glovebox', 'winter': 'winter winter-kit', 'new-driver': 'new-driver newdriver first-car', 'crash': 'crash accident', 'used-car': 'used-car usedcar', 'dashboard-lights': 'dashboard-lights dash-lights lights dashboard'}.items() for k in ks.split()})
+short.update({k: '/checklists' for k in ('checklists', 'checklist', 'lists', 'list', 'print')})
 page = (SITE / 'support.html').read_text()
 page = swap(r'<title>.*?</title>', '<title>Page not found: Car Papers</title>', page)
 page = swap(r'<meta name="description"[^>]*>\n<link rel="canonical"[^>]*>', '<meta name="robots" content="noindex">', page)
@@ -314,6 +442,8 @@ page = swap(r'<main .*?</main>', f'''<main id="main" class="doc">
   <div class="doc-body">
     <h2>Looking for your state?</h2>
     <p><a href="/states">Insurance card and registration on your phone, state by state</a></p>
+    <h2>Looking for something to print?</h2>
+    <p><a href="/checklists">Car checklists: glove box, winter kit, used car and more</a></p>
     <h2>Looking for the app?</h2>
     <p><a href="/">Car Papers for iPhone</a></p>
   </div>
@@ -323,6 +453,8 @@ left = {p.name for p in (SITE / 'state').glob('*.html')} - {'index.html'} - {f'{
 assert not left, f'pages of states that are no longer in states.json: {left}'
 map_ = (SITE / 'sitemap.xml').read_text()
 map_ = re.sub(r'  <url><loc>https://carpapers\.org/state/[^\n]*\n', '', map_)
+map_ = re.sub(r'  <url><loc>https://carpapers\.org/checklist[^\n]*\n', '', map_)
+map_ = swap(r'(?=  <url><loc>https://carpapers\.org/states</loc>)', ''.join(f'  <url><loc>https://carpapers.org/{a}</loc></url>\n' for a in ['checklists'] + [f'checklist/{x["id"]}' for x in LISTS['lists']]), map_)
 map_ = swap(r'(?<=/states</loc></url>\n)', ''.join(f'  <url><loc>https://carpapers.org/state/{slug(s)}</loc></url>\n' for s in STATES), map_)
 (SITE / 'sitemap.xml').write_text(map_)
-print(f'states.html: {many}, still missing {len(missing)}, insurance {len(ins)}, registration {len(reg)}, {size} characters; {len(sizes)} state pages, {min(sizes)} to {max(sizes)} characters')
+print(f'states.html: {many}, still missing {len(missing)}, insurance {len(ins)}, registration {len(reg)}, {size} characters; {len(sizes)} state pages, {min(sizes)} to {max(sizes)} characters; {len(pages)} checklists, {min(pages)} to {max(pages)}')
