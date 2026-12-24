@@ -5,7 +5,9 @@ The public site for the Car Papers iPhone app: landing page, privacy policy and 
 - `index.html`: the landing page.
 - `privacy.html`: the privacy policy. The App Store listing and the app's Settings link to it, so keep its address.
 - `support.html`: the support page. The App Store listing links to it.
-- `states.html`: what each state's law says about showing an insurance card or a registration on a phone (carpapers.org/states). Never edit it by hand: change `_states/states.json` and run `python3 _states/build.py`. A state goes in only after its law was read twice, on the state's own site, and only with what the law says.
+- `states.html` and `state/*.html`: what each state's law says about showing an insurance card or a registration on a phone, as an overview (carpapers.org/states) and as a page per state (carpapers.org/state/texas). Never edit them by hand: change `_states/states.json` and run `python3 _states/build.py`. It takes the head, the bar and the footer from `support.html`, so run it again after changing that page, and it writes the pages' lines in `sitemap.xml`. A state goes in only after its law was read twice, on an official site or in a copy of the code that the page names, and only with what the law says.
+- `vin.html`: checks a VIN in the browser (carpapers.org/vin): check digit, model year and maker. Written by the same script from `_vin/main.html` (words and program) and `_vin/makers.json` (the first three characters, read from NHTSA's public decoder). The rules are 49 CFR 565.12 to 565.15. Every summer raise `NEWEST` in the script to the newest model year on sale. Nothing typed there may ever be sent, stored or put into an address.
+- `404.html`: shown for an address that doesn't exist, written by the same script. It sends short and mistyped addresses such as /tx, /Texas or /State/Texas to the state's page.
 - `sitemap.xml`, `robots.txt`: for search engines. Add a new page to the sitemap.
 - `apple.css`: everything visual, including every animation.
 - `apple.js`: the scroll effects, the devices sequence, the sticky "How it works" phone, the highlights gallery and the film player. Nothing is sent anywhere.
@@ -39,7 +41,7 @@ Looping animations pause while they are off screen. Without the script every sec
 - `assets/gallery/`: the seven pictures in the highlights gallery, the same as the App Store screenshots.
 - `assets/devices/`: the two halves of the iPhone Duo's inner screen (the home screen and a registration, cropped from screenshots of the app), and three screens of the Android version in development. The Duo's folded Lock Screen with its widgets, and the status bars on the Duo and the Android phone, are drawn on the page (9:41, 14 days, matching the screens).
 - `assets/video/`: the 38-second film, made from this site by `_film/` (its README says how), with the app's voiceover and a music bed of Apple Loops; its poster frame; and captions of the voiceover. It downloads only when someone presses play.
-- `assets/og-image.jpg`: the 1200 × 630 picture shown when the page is shared.
+- `assets/og-image.jpg`: the 1200 × 630 picture shown when the page is shared. `assets/og-states.jpg` belongs to the overview of the states, `assets/state/` to the page of each state.
 - `assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the app icon.
 
 ## Wording rules

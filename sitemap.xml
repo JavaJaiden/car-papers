@@ -1,7 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://carpapers.org/</loc></url>
+  <url><loc>https://carpapers.org/vin</loc></url>
   <url><loc>https://carpapers.org/states</loc></url>
+  <url><loc>https://carpapers.org/state/alabama</loc></url>
+  <url><loc>https://carpapers.org/state/alaska</loc></url>
+  <url><loc>https://carpapers.org/state/arizona</loc></url>
+  <url><loc>https://carpapers.org/state/arkansas</loc></url>
+  <url><loc>https://carpapers.org/state/california</loc></url>
+  <url><loc>https://carpapers.org/state/colorado</loc></url>
+  <url><loc>https://carpapers.org/state/connecticut</loc></url>
+  <url><loc>https://carpapers.org/state/delaware</loc></url>
+  <url><loc>https://carpapers.org/state/district-of-columbia</loc></url>
+  <url><loc>https://carpapers.org/state/florida</loc></url>
+  <url><loc>https://carpapers.org/state/georgia</loc></url>
+  <url><loc>https://carpapers.org/state/idaho</loc></url>
+  <url><loc>https://carpapers.org/state/illinois</loc></url>
+  <url><loc>https://carpapers.org/state/indiana</loc></url>
+  <url><loc>https://carpapers.org/state/iowa</loc></url>
+  <url><loc>https://carpapers.org/state/kansas</loc></url>
+  <url><loc>https://carpapers.org/state/kentucky</loc></url>
+  <url><loc>https://carpapers.org/state/louisiana</loc></url>
+  <url><loc>https://carpapers.org/state/maine</loc></url>
+  <url><loc>https://carpapers.org/state/maryland</loc></url>
+  <url><loc>https://carpapers.org/state/michigan</loc></url>
+  <url><loc>https://carpapers.org/state/mississippi</loc></url>
+  <url><loc>https://carpapers.org/state/missouri</loc></url>
+  <url><loc>https://carpapers.org/state/montana</loc></url>
+  <url><loc>https://carpapers.org/state/nebraska</loc></url>
+  <url><loc>https://carpapers.org/state/nevada</loc></url>
+  <url><loc>https://carpapers.org/state/new-jersey</loc></url>
+  <url><loc>https://carpapers.org/state/new-york</loc></url>
+  <url><loc>https://carpapers.org/state/north-carolina</loc></url>
+  <url><loc>https://carpapers.org/state/north-dakota</loc></url>
+  <url><loc>https://carpapers.org/state/ohio</loc></url>
+  <url><loc>https://carpapers.org/state/oklahoma</loc></url>
+  <url><loc>https://carpapers.org/state/oregon</loc></url>
+  <url><loc>https://carpapers.org/state/pennsylvania</loc></url>
+  <url><loc>https://carpapers.org/state/rhode-island</loc></url>
+  <url><loc>https://carpapers.org/state/south-carolina</loc></url>
+  <url><loc>https://carpapers.org/state/south-dakota</loc></url>
+  <url><loc>https://carpapers.org/state/tennessee</loc></url>
+  <url><loc>https://carpapers.org/state/texas</loc></url>
+  <url><loc>https://carpapers.org/state/utah</loc></url>
+  <url><loc>https://carpapers.org/state/vermont</loc></url>
+  <url><loc>https://carpapers.org/state/virginia</loc></url>
+  <url><loc>https://carpapers.org/state/washington</loc></url>
+  <url><loc>https://carpapers.org/state/west-virginia</loc></url>
+  <url><loc>https://carpapers.org/state/wisconsin</loc></url>
+  <url><loc>https://carpapers.org/state/wyoming</loc></url>
   <url><loc>https://carpapers.org/links</loc></url>
   <url><loc>https://carpapers.org/support.html</loc></url>
   <url><loc>https://carpapers.org/privacy.html</loc></url>

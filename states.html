@@ -83,60 +83,60 @@
     <div class="pick" hidden>
       <label for="pick">Go to your state</label>
       <select id="pick"><option value="">Choose a state</option>
-<option value="alabama">Alabama</option>
-<option value="alaska">Alaska</option>
-<option value="arizona">Arizona</option>
-<option value="arkansas">Arkansas</option>
-<option value="california">California</option>
-<option value="colorado">Colorado</option>
-<option value="connecticut">Connecticut</option>
-<option value="delaware">Delaware</option>
-<option value="district-of-columbia">District of Columbia</option>
-<option value="florida">Florida</option>
-<option value="georgia">Georgia</option>
-<option value="missing">Hawaii</option>
-<option value="idaho">Idaho</option>
-<option value="illinois">Illinois</option>
-<option value="indiana">Indiana</option>
-<option value="iowa">Iowa</option>
-<option value="kansas">Kansas</option>
-<option value="kentucky">Kentucky</option>
-<option value="louisiana">Louisiana</option>
-<option value="maine">Maine</option>
-<option value="maryland">Maryland</option>
-<option value="missing">Massachusetts</option>
-<option value="michigan">Michigan</option>
-<option value="missing">Minnesota</option>
-<option value="mississippi">Mississippi</option>
-<option value="missouri">Missouri</option>
-<option value="montana">Montana</option>
-<option value="nebraska">Nebraska</option>
-<option value="nevada">Nevada</option>
-<option value="missing">New Hampshire</option>
-<option value="new-jersey">New Jersey</option>
-<option value="missing">New Mexico</option>
-<option value="new-york">New York</option>
-<option value="north-carolina">North Carolina</option>
-<option value="north-dakota">North Dakota</option>
-<option value="ohio">Ohio</option>
-<option value="oklahoma">Oklahoma</option>
-<option value="oregon">Oregon</option>
-<option value="pennsylvania">Pennsylvania</option>
-<option value="rhode-island">Rhode Island</option>
-<option value="south-carolina">South Carolina</option>
-<option value="south-dakota">South Dakota</option>
-<option value="tennessee">Tennessee</option>
-<option value="texas">Texas</option>
-<option value="utah">Utah</option>
-<option value="vermont">Vermont</option>
-<option value="virginia">Virginia</option>
-<option value="washington">Washington</option>
-<option value="west-virginia">West Virginia</option>
-<option value="wisconsin">Wisconsin</option>
-<option value="wyoming">Wyoming</option>
+<option value="state/alabama.html">Alabama</option>
+<option value="state/alaska.html">Alaska</option>
+<option value="state/arizona.html">Arizona</option>
+<option value="state/arkansas.html">Arkansas</option>
+<option value="state/california.html">California</option>
+<option value="state/colorado.html">Colorado</option>
+<option value="state/connecticut.html">Connecticut</option>
+<option value="state/delaware.html">Delaware</option>
+<option value="state/district-of-columbia.html">District of Columbia</option>
+<option value="state/florida.html">Florida</option>
+<option value="state/georgia.html">Georgia</option>
+<option value="#missing">Hawaii</option>
+<option value="state/idaho.html">Idaho</option>
+<option value="state/illinois.html">Illinois</option>
+<option value="state/indiana.html">Indiana</option>
+<option value="state/iowa.html">Iowa</option>
+<option value="state/kansas.html">Kansas</option>
+<option value="state/kentucky.html">Kentucky</option>
+<option value="state/louisiana.html">Louisiana</option>
+<option value="state/maine.html">Maine</option>
+<option value="state/maryland.html">Maryland</option>
+<option value="#missing">Massachusetts</option>
+<option value="state/michigan.html">Michigan</option>
+<option value="#missing">Minnesota</option>
+<option value="state/mississippi.html">Mississippi</option>
+<option value="state/missouri.html">Missouri</option>
+<option value="state/montana.html">Montana</option>
+<option value="state/nebraska.html">Nebraska</option>
+<option value="state/nevada.html">Nevada</option>
+<option value="#missing">New Hampshire</option>
+<option value="state/new-jersey.html">New Jersey</option>
+<option value="#missing">New Mexico</option>
+<option value="state/new-york.html">New York</option>
+<option value="state/north-carolina.html">North Carolina</option>
+<option value="state/north-dakota.html">North Dakota</option>
+<option value="state/ohio.html">Ohio</option>
+<option value="state/oklahoma.html">Oklahoma</option>
+<option value="state/oregon.html">Oregon</option>
+<option value="state/pennsylvania.html">Pennsylvania</option>
+<option value="state/rhode-island.html">Rhode Island</option>
+<option value="state/south-carolina.html">South Carolina</option>
+<option value="state/south-dakota.html">South Dakota</option>
+<option value="state/tennessee.html">Tennessee</option>
+<option value="state/texas.html">Texas</option>
+<option value="state/utah.html">Utah</option>
+<option value="state/vermont.html">Vermont</option>
+<option value="state/virginia.html">Virginia</option>
+<option value="state/washington.html">Washington</option>
+<option value="state/west-virginia.html">West Virginia</option>
+<option value="state/wisconsin.html">Wisconsin</option>
+<option value="state/wyoming.html">Wyoming</option>
       </select>
     </div>
-    <script>(function(p){p.hidden=false;p.querySelector('select').onchange=function(){if(this.value)location.hash=this.value}})(document.querySelector('.pick'))</script>
+    <script>(function(p){var s=p.querySelector('select'),old='state/'+location.hash.slice(1)+'.html';p.hidden=false;s.onchange=function(){if(this.value)location.href=this.value};for(var i=0;i<s.options.length;i++)if(s.options[i].value===old)location.replace(old)})(document.querySelector('.pick'))</script>
     <div class="score">
       <p><b>45 of 46</b> let you show your insurance card on a phone.</p>
       <p><b>13 of 46</b> say the same about your registration.</p>
@@ -145,490 +145,82 @@
       <caption>The answers, state by state</caption>
       <thead><tr><th scope="col">State</th><th scope="col">Insurance card on a phone</th><th scope="col">Registration on a phone</th></tr></thead>
       <tbody>
-        <tr><th scope="row"><a href="#alabama">Alabama</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#alaska">Alaska</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#arizona">Arizona</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#arkansas">Arkansas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#california">California</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#colorado">Colorado</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#connecticut">Connecticut</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#delaware">Delaware</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#district-of-columbia">District of Columbia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of it counts</small></td></tr>
-        <tr><th scope="row"><a href="#florida">Florida</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#georgia">Georgia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#idaho">Idaho</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#illinois">Illinois</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans notneeded">Not needed</span></td></tr>
-        <tr><th scope="row"><a href="#indiana">Indiana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#iowa">Iowa</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#kansas">Kansas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#kentucky">Kentucky</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#louisiana">Louisiana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#maine">Maine</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#maryland">Maryland</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#michigan">Michigan</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small></td></tr>
-        <tr><th scope="row"><a href="#mississippi">Mississippi</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#missouri">Missouri</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#montana">Montana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#nebraska">Nebraska</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#nevada">Nevada</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#new-jersey">New Jersey</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#new-york">New York</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#north-carolina">North Carolina</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>when the DMV asks</small></td><td><span class="ans notneeded">Not needed</span><small>if renewed since October 2026</small></td></tr>
-        <tr><th scope="row"><a href="#north-dakota">North Dakota</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small></td></tr>
-        <tr><th scope="row"><a href="#ohio">Ohio</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#oklahoma">Oklahoma</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#oregon">Oregon</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#pennsylvania">Pennsylvania</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#rhode-island">Rhode Island</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#south-carolina">South Carolina</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#south-dakota">South Dakota</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#tennessee">Tennessee</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#texas">Texas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
-        <tr><th scope="row"><a href="#utah">Utah</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small></td></tr>
-        <tr><th scope="row"><a href="#vermont">Vermont</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#virginia">Virginia</a></th><td><span class="ans unsaid">Not said</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
-        <tr><th scope="row"><a href="#washington">Washington</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
-        <tr><th scope="row"><a href="#west-virginia">West Virginia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small></td></tr>
-        <tr><th scope="row"><a href="#wisconsin">Wisconsin</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans notneeded">Not needed</span></td></tr>
-        <tr><th scope="row"><a href="#wyoming">Wyoming</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/alabama.html">Alabama</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/alaska.html">Alaska</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/arizona.html">Arizona</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/arkansas.html">Arkansas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/california.html">California</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/colorado.html">Colorado</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/connecticut.html">Connecticut</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/delaware.html">Delaware</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>if you and your insurer agree to it</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/district-of-columbia.html">District of Columbia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of it counts</small></td></tr>
+        <tr><th scope="row"><a href="state/florida.html">Florida</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/georgia.html">Georgia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the state’s records decide</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/idaho.html">Idaho</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/illinois.html">Illinois</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans notneeded">No card needed</span></td></tr>
+        <tr><th scope="row"><a href="state/indiana.html">Indiana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/iowa.html">Iowa</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/kansas.html">Kansas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/kentucky.html">Kentucky</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/louisiana.html">Louisiana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/maine.html">Maine</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/maryland.html">Maryland</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/michigan.html">Michigan</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small></td></tr>
+        <tr><th scope="row"><a href="state/mississippi.html">Mississippi</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/missouri.html">Missouri</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/montana.html">Montana</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/nebraska.html">Nebraska</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/nevada.html">Nevada</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/new-jersey.html">New Jersey</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/new-york.html">New York</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/north-carolina.html">North Carolina</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>when the DMV asks</small></td><td><span class="ans notneeded">No card needed</span><small>if applied for since Oct 1, 2026</small></td></tr>
+        <tr><th scope="row"><a href="state/north-dakota.html">North Dakota</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small></td></tr>
+        <tr><th scope="row"><a href="state/ohio.html">Ohio</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/oklahoma.html">Oklahoma</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/oregon.html">Oregon</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/pennsylvania.html">Pennsylvania</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/rhode-island.html">Rhode Island</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/south-carolina.html">South Carolina</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/south-dakota.html">South Dakota</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s official version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/tennessee.html">Tennessee</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/texas.html">Texas</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans unsaid">Not said</span></td></tr>
+        <tr><th scope="row"><a href="state/utah.html">Utah</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small></td></tr>
+        <tr><th scope="row"><a href="state/vermont.html">Vermont</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/virginia.html">Virginia</a></th><td><span class="ans unsaid">Not said</span></td><td><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span></td></tr>
+        <tr><th scope="row"><a href="state/washington.html">Washington</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
+        <tr><th scope="row"><a href="state/west-virginia.html">West Virginia</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small></td></tr>
+        <tr><th scope="row"><a href="state/wisconsin.html">Wisconsin</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td><td><span class="ans notneeded">No card needed</span></td></tr>
+        <tr><th scope="row"><a href="state/wyoming.html">Wyoming</a></th><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>if you and your insurer agree to it</small></td><td><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span></td></tr>
       </tbody>
     </table>
-    <p class="hint">“Not said” means that we found no official word about phones. Keep the paper in the car there, and wherever the answer is no. “Not needed” means that the state doesn’t ask you to carry it. Choose a state for the details.</p>
+    <p class="hint">“Not said” means that we found no official word that a phone counts. Keep the paper in the car there, and wherever the answer is no. “No card needed” means that you don’t have to carry the card in an ordinary car. The car itself still has to be registered. Choose a state for its page with the details and the official sources.</p>
 
     <h2>Does a photo of the insurance card count?</h2>
-    <p>In Kentucky it doesn’t: the electronic card has to come from your insurer. Alaska, Delaware, Kansas, Montana, Nevada, New York, North Carolina, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Texas, West Virginia and Wyoming also speak of what your insurer gives you. The rules of Connecticut, DC, Louisiana, Mississippi and Missouri name an image of the card. The others allow an electronic card without saying whether a photo you took is enough. Your insurer’s own version is the safer choice everywhere.</p>
+    <p>In Kentucky it doesn’t: the electronic card has to come from your insurer. Alaska, Delaware, Kansas, Montana, Nevada, New York, North Carolina, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, South Dakota, Texas, West Virginia and Wyoming also speak of what your insurer gives you. The rules of Connecticut, DC, Louisiana, Mississippi and Missouri name an image of the card. The other states with a yes allow an electronic card without saying whether a photo you took is enough. Your insurer’s own version is the safer choice everywhere.</p>
     <h2>And a photo of the registration?</h2>
     <p>Michigan and Utah name a photo of it, and DC names an image of it. North Dakota and West Virginia name only the electronic version that the state itself provides. The other states with a yes don’t say whether a photo you took is enough.</p>
-    <h2>Where don’t I have to carry the registration?</h2>
+    <h2>Where don’t I have to carry the registration card?</h2>
     <p>Wisconsin doesn’t ask it of cars. The Illinois rule covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer. And in North Carolina you don’t need the card for a registration applied for since October 1, 2026.</p>
     <h2>Can an officer look through my phone?</h2>
     <p>That depends on the state. When you show your insurance card on it:</p>
     <ul>
-      <li><b>Only the card.</b> In California, Colorado, Connecticut, Kansas, Kentucky, Michigan, Mississippi, Ohio, Pennsylvania, Rhode Island, Utah, Washington and Wisconsin the officer may look at nothing else.</li>
-      <li><b>No consent to more.</b> In Alabama, Alaska, Arizona, DC, Delaware, Florida, Georgia, Illinois, Maine, Missouri, Nebraska, Nevada, New Jersey, Oregon, Tennessee, Texas and Vermont showing it doesn’t count as your consent to anything else. Tennessee says so about the registration.</li>
-      <li><b>With a warrant.</b> For anything else, South Carolina asks for a search warrant or your written consent, and Arkansas for a search warrant or probable cause.</li>
+      <li><b>Only the card.</b> In California, Colorado, Connecticut, Kansas, Kentucky, Michigan, Mississippi, Ohio, Pennsylvania, Rhode Island, Utah, Washington and Wisconsin the officer may look only at your proof of insurance during that check, at nothing else on the phone.</li>
+      <li><b>No consent to more.</b> In Alabama, Alaska, Arizona, DC, Delaware, Florida, Georgia, Illinois, Maine, Missouri, Nebraska, Nevada, New Jersey, Oregon, Texas and Vermont showing it doesn’t count as your consent to look at the rest. Tennessee says the same about the registration.</li>
+      <li><b>No search because of it.</b> Showing it doesn’t allow a search of the phone. That takes a search warrant or your written consent in South Carolina, and a search warrant or probable cause in Arkansas.</li>
       <li><b>No rule found.</b> For Idaho, Indiana, Iowa, Louisiana, Maryland, Montana, New York, North Carolina, North Dakota, Oklahoma, South Dakota, Virginia, West Virginia and Wyoming we found nothing about it.</li>
     </ul>
     <h2 id="missing">Why is my state missing?</h2>
-    <p>We add a state only after reading its rules twice on official pages. For Hawaii, Massachusetts, Minnesota, New Hampshire and New Mexico we’re still missing an answer. Until yours is here, keep both papers in the car.</p>
+    <p>We add a state only after reading its rules twice. For Hawaii, Massachusetts, Minnesota, New Hampshire and New Mexico we’re still missing an answer. Until yours is here, keep both papers in the car.</p>
     <p>To renew your registration in one of them, start here: <a href="https://mvr.ehawaii.gov/">Hawaii</a>, <a href="https://www.mass.gov/how-to/renew-your-vehicle-or-trailer-registration">Massachusetts</a>, <a href="https://onlineservices.dps.mn.gov/EServices/?Link=TabRenewal">Minnesota</a>, <a href="https://www.dmv.nh.gov/vehicles-boats-and-titles/vehicle-registrations">New Hampshire</a> and <a href="https://www.mvd.newmexico.gov/vehicles/vehicle-registration/renew-a-vehicle-registration/">New Mexico</a>.</p>
 
     <aside class="states-app">
       <svg aria-hidden="true"><use href="#logo"/></svg>
       <div>
         <h2>Keep a copy of both</h2>
-        <p>Car Papers keeps your registration and insurance card on your iPhone and reminds you before they expire. Your copies are backups, so keep the originals your state asks for. Free to download.</p>
+        <p>Car Papers keeps your registration and insurance card on your iPhone and can remind you before they expire. Your copies are backups. A photo may not count as proof, so carry what your state asks for. Free to download.</p>
         <a class="badge" href="https://apps.apple.com/app/apple-store/id6838867229?pt=128819172&amp;ct=states_page&amp;mt=8"><img src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
       </div>
     </aside>
-
-    <h2 id="states">45 states and DC</h2>
-    <section class="state" id="alabama">
-      <h3>Alabama</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it on paper or on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show the receipt on paper or on a phone.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of moving in.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.revenue.alabama.gov/motor-vehicle/vehicle-licensing-offices/">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.revenue.alabama.gov/wp-content/uploads/2017/05/Memo_2015-015_Legislation_Effective_August_2015.pdf">Ala. Code 32-7A-6</a> · <a href="https://www.revenue.alabama.gov/memo-2017-10-legislation-effective-august-1-2017/">Ala. Code 40-12-260</a> · <a href="https://www.revenue.alabama.gov/faq-categories/general-registration/">New residents</a></p>
-    </section>
-    <section class="state" id="alaska">
-      <h3>Alaska</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may display the proof on a phone. Proof means the policy, or a card or verification from your insurer or agent.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The law asks for the certificate, or a photocopy if the original is on file at the address it shows. It does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 10 days of starting work or showing you intend to live there.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.alaska.gov/vehicle-services/renew-vehicle-registration/">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.akleg.gov/basis/statutes.asp?media=print&amp;secStart=28.22.019&amp;secEnd=28.22.019">AS 28.22.019</a> · <a href="https://www.akleg.gov/basis/statutes.asp?media=print&amp;secStart=28.10.081&amp;secEnd=28.10.081">AS 28.10.081</a> · <a href="https://www.akleg.gov/basis/statutes.asp?media=print&amp;secStart=28.10.108&amp;secEnd=28.10.121">AS 28.10.121</a></p>
-    </section>
-    <section class="state" id="arizona">
-      <h3>Arizona</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it on a phone that is in the car.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show the card on a phone instead of carrying it in the car.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://azmvdnow.gov/">Renew your registration</a><br>Read December 21, 2026: <a href="https://www.azleg.gov/ars/28/04135.htm">A.R.S. 28-4135</a> · <a href="https://www.azleg.gov/ars/28/02158.htm">A.R.S. 28-2158</a></p>
-    </section>
-    <section class="state" id="arkansas">
-      <h3>Arkansas</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show your insurer’s card as an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The certificate has to be in the car or with the driver, and shown to police. The law does not mention phones.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://www.dfa.arkansas.gov/office/motor-vehicle/vehicle-tag-renewal/">Renew your registration</a><br>Read December 22, 2026: <a href="https://arkleg.state.ar.us/Home/FTPDocument?path=/ACTS/2013/Public/ACT175.pdf#page=3">Ark. Code 27-22-104 (Act 175 of 2013)</a> · <a href="https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT926.pdf#page=4">Ark. Code 27-14-714 (Act 926 of 2025)</a></p>
-    </section>
-    <section class="state" id="california">
-      <h3>California</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card or a copy of it has to be with the car. The law does not mention phones. Only an electronic card that the DMV and the Highway Patrol have approved may replace it. The DMV’s own wallet app holds your title.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 20 days of becoming a resident or taking a job.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.leginfo.ca.gov/pub/11-12/bill/asm/ab_1701-1750/ab_1708_bill_20120907_chaptered.html">Vehicle Code 16028</a> · <a href="https://www.chp.ca.gov/siteassets/policy/hpm/hpm-82.5/hpm-82.5-ch-4.pdf">Vehicle Code 4454</a> · <a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=VEH&amp;sectionNum=4854.">Vehicle Code 4854</a> · <a href="https://www.dmv.ca.gov/portal/ca-dmv-wallet/vehicles/">CA DMV Wallet</a> · <a href="https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/vehicle-registration-requirements/">New residents</a></p>
-    </section>
-    <section class="state" id="colorado">
-      <h3>Colorado</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show the policy or certificate on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be with the driver or in the car. The law does not mention phones. The state’s myColorado app can hold your registration, but its page does not say an officer accepts it.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 90 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://mydmv.colorado.gov/">Renew your registration</a><br>Read December 22, 2026: <a href="https://olls.info/crs/crs2026-title-42.pdf#page=976">C.R.S. 42-4-1409</a> · <a href="https://olls.info/crs/crs2026-title-42.pdf#page=357">C.R.S. 42-3-113</a> · <a href="https://mycolorado.gov/app-services/vehicle-services">myColorado app</a> · <a href="https://olls.info/crs/crs2026-title-42.pdf#page=314">C.R.S. 42-3-103</a></p>
-    </section>
-    <section class="state" id="connecticut">
-      <h3>Connecticut</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small> <span>You may show an electronic image of the card on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The certificate has to be carried in the car. The law does not mention phones; copies are allowed for some leased, rental and school bus vehicles.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 90 days of establishing residence.</dd></div>
-      </dl>
-      <p class="source"><a href="https://portal.ct.gov/dmv/vehicle-services/renew-vehicle-registration">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-12b">C.G.S. 14-12b</a> · <a href="https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-13">C.G.S. 14-13</a> · <a href="https://www.cga.ct.gov/current/pub/chap_246.htm#sec_14-12">C.G.S. 14-12</a></p>
-    </section>
-    <section class="state" id="delaware">
-      <h3>Delaware</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>An electronic card on a phone counts if you and your insurer both agree to it. The officer may ask you to forward it.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be with the driver or in the car. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 60 days after taking up residence in Delaware.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.de.gov/VehicleServices/registration/index.shtml">Renew your registration</a><br>Read December 22, 2026: <a href="https://delcode.delaware.gov/title21/c021/sc01/index.html">21 Del. C. 2118</a> · <a href="https://delcode.delaware.gov/title21/c021/sc01/index.html">21 Del. C. 2108</a> · <a href="https://delcode.delaware.gov/title21/c021/sc01/index.html">21 Del. C. 2102</a></p>
-    </section>
-    <section class="state" id="district-of-columbia">
-      <h3>District of Columbia</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small> <span>An electronic image of your insurance card on a phone counts.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of it counts</small> <span>An electronic image of the registration certificate on a phone counts.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 60 days of the date you begin to live in DC.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.dc.gov/service/vehicle-registration-renewals">Renew your registration</a><br>Read December 22, 2026: <a href="https://code.dccouncil.gov/us/dc/council/code/sections/31-2413">D.C. Code 31-2413</a> · <a href="https://code.dccouncil.gov/us/dc/council/code/sections/50-1501.04">D.C. Code 50-1501.04</a> · <a href="https://dmv.dc.gov/service/registration-new-or-used-vehicle">DC DMV</a></p>
-    </section>
-    <section class="state" id="florida">
-      <h3>Florida</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or electronic, in the format the state sets.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>The certificate, an official copy, or the receipt you print after renewing online. Only papers for a rental or leased car may be electronic.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 10 days of taking a job, putting children in public school or becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://mydmvportal.flhsmv.gov/">Renew your registration</a><br>Read December 21, 2026: <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0316/Sections/0316.646.html">Fla. Stat. 316.646</a> · <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0300-0399/0320/Sections/0320.0605.html">Fla. Stat. 320.0605</a> · <a href="https://www.flhsmv.gov/motor-vehicles-tags-titles/motor-vehicle-registrations/">New residents</a></p>
-    </section>
-    <section class="state" id="georgia">
-      <h3>Georgia</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or an image on a phone. For personal policies, a card alone is not sufficient proof; the state’s records count.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The state’s driver manual says an officer may ask for it. We found nothing about phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of moving to Georgia.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/renew-vehicle-registration">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/t40-ch6-16-(v29)-pdf.pdf#page=9">O.C.G.A. 40-6-10</a> · <a href="https://dds.georgia.gov/drivers-manual">Georgia driver manual</a> · <a href="https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/new-georgia">New residents</a></p>
-    </section>
-    <section class="state" id="idaho">
-      <h3>Idaho</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it on paper or as an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>The card has to be with the car. One issued electronically must be printed; only commercial drivers may use an electronic format.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Title and register within 30 days of moving to Idaho.</dd></div>
-      </dl>
-      <p class="source"><a href="https://itd.idaho.gov/dmv/registrations-plates-titles/vehicle-registrations/">Renew your registration</a><br>Read December 22, 2026: <a href="https://legislature.idaho.gov/statutesrules/idstat/title49/T49CH12/SECT49-1232/">Idaho Code 49-1232</a> · <a href="https://legislature.idaho.gov/statutesrules/idstat/Title49/T49CH4/SECT49-427/">Idaho Code 49-427</a> · <a href="https://itd.idaho.gov/guide/new-to-idaho/">Idaho Transportation Department</a></p>
-    </section>
-    <section class="state" id="illinois">
-      <h3>Illinois</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it on a phone. Under this law, showing it means handing it to the officer.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans notneeded">Not needed</span> <span>The rule to carry it covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of establishing residency, if the car is properly registered elsewhere.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.ilsos.gov/departments/vehicles/onlinerenewals.html">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K7-602.htm">625 ILCS 5/7-602</a> · <a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-411.htm">625 ILCS 5/3-411</a> · <a href="https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-801.htm">625 ILCS 5/3-801</a></p>
-    </section>
-    <section class="state" id="indiana">
-      <h3>Indiana</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or electronic, including an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The certificate or a readable copy has to be carried. The BMV may issue it electronically, but the law does not say a phone counts.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Your old state’s registration covers you for no more than 60 days after you become an Indiana resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.in.gov/bmv/registration-plates/vehicle-registrations/">Renew your registration</a><br>Read December 22, 2026: <a href="https://iga.in.gov/ic/2026/Title_9/Article_25/Chapter_4.pdf#page=3">Ind. Code 9-25-4-7</a> · <a href="https://iga.in.gov/ic/2026/Title_9/Article_18.1/Chapter_4.pdf#page=1">Ind. Code 9-18.1-4-2</a> · <a href="https://iga.in.gov/ic/2025/Title_9/Article_18.1/Chapter_2.pdf#page=2">Ind. Code 9-18.1-2-6</a></p>
-    </section>
-    <section class="state" id="iowa">
-      <h3>Iowa</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>The card may be paper or electronic, including an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be kept in the car and shown on request. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Title and register within 30 days of establishing residency.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.iowatreasurers.org/tagsearch.php">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.legis.iowa.gov/docs/code/321.20B.pdf#page=1">Iowa Code 321.20B</a> · <a href="https://www.legis.iowa.gov/docs/code/321.32.pdf#page=1">Iowa Code 321.32</a> · <a href="https://iowadot.gov/registration-plates/vehicle-registration-titles">Iowa DOT</a></p>
-    </section>
-    <section class="state" id="kansas">
-      <h3>Kansas</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show your insurer’s proof on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The state’s driving handbook says to provide it when an officer asks. The state’s iKan app keeps your registration, but we found nothing about showing it on a phone.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://ikan.ks.gov/">Renew your registration</a><br>Read December 22, 2026: <a href="https://ksrevisor.gov/statutes/chapters/ch40/040_031_0004.html">K.S.A. 40-3104</a> · <a href="https://www.ksrevenue.gov/pdf/dlhb.pdf#page=85">Kansas Driving Handbook</a> · <a href="https://www.ksrevenue.gov/dovaboutikan.html">About iKan</a></p>
-    </section>
-    <section class="state" id="kentucky">
-      <h3>Kentucky</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>An electronic card sent by your insurer or agent. A photo of the paper card does not count.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The registration receipt or a reproduced copy has to be kept in the vehicle, except on motorcycles. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Apply within 15 days of bringing the car into Kentucky.</dd></div>
-      </dl>
-      <p class="source"><a href="https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=42996#page=1">KRS 304.39-117</a> · <a href="https://apps.legislature.ky.gov/law/kar/titles/806/039/070/">806 KAR 39:070</a> · <a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57814#page=1">KRS 186.170</a> · <a href="https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57804#page=1">KRS 186.020</a></p>
-    </section>
-    <section class="state" id="louisiana">
-      <h3>Louisiana</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small> <span>The card, a photocopy of it, or an image of it on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The certificate or a photocopy of it has to be in the car. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident, counted from the day you get a Louisiana license.</dd></div>
-      </dl>
-      <p class="source"><a href="https://expresslane.la.gov/omv/vehicles/title-and-registration/registration-renewal/">Renew your registration</a><br>Read December 22, 2026: <a href="https://legis.la.gov/legis/LawPrint.aspx?d=88607">R.S. 32:863.1</a> · <a href="https://www.legis.la.gov/legis/Law.aspx?d=102302">R.S. 47:506</a> · <a href="https://legis.la.gov/legis/Law.aspx?d=1017802">New residents</a></p>
-    </section>
-    <section class="state" id="maine">
-      <h3>Maine</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Proof may be electronic, including an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The certificate has to be on the driver or a passenger, or easy to reach in the car. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of establishing residency.</dd></div>
-      </dl>
-      <p class="source"><a href="https://apps1.web.maine.gov/online/bmv/rapid-renewal/">Renew your registration</a><br>Read December 22, 2026: <a href="https://legislature.maine.gov/statutes/29-A/title29-Asec1601.html">29-A M.R.S. 1601</a> · <a href="https://legislature.maine.gov/legis/statutes/29-A/title29-Asec404.html">29-A M.R.S. 404</a> · <a href="https://legislature.maine.gov/statutes/29-A/title29-Asec351.html">29-A M.R.S. 351</a></p>
-    </section>
-    <section class="state" id="maryland">
-      <h3>Maryland</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show an image of it on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be in the car. The law does not mention phones. For some rentals and short leases, the rental agreement does the job.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Your old state’s registration covers the car for the first 60 days, as long as it is valid.</dd></div>
-      </dl>
-      <p class="source"><a href="https://mva.maryland.gov/title-registration/renew-registration">Renew your registration</a><br>Read December 22, 2026: <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&amp;section=17-104.2&amp;enactments=false">Transp. 17-104.2</a> · <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&amp;section=13-409&amp;enactments=false">Transp. 13-409</a> · <a href="https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&amp;section=13-402&amp;enactments=false">New residents</a></p>
-    </section>
-    <section class="state" id="michigan">
-      <h3>Michigan</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show an electronic copy of the certificate. The officer may ask you to send it.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small> <span>You may show an electronic copy. The law says a digital photo of a valid certificate is enough.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://www.michigan.gov/sos/all-services/tab-and-plate-renewal">Renew your registration</a><br>Read December 21, 2026: <a href="https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-328">MCL 257.328</a> · <a href="https://legislature.mi.gov/Laws/MCL?objectName=mcl-257-223">MCL 257.223</a></p>
-    </section>
-    <section class="state" id="mississippi">
-      <h3>Mississippi</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small> <span>You may show an electronic image of the insurance card on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The state’s driver manual says an officer will typically ask for it. We found nothing about phones.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://www.dor.ms.gov/motor-vehicle/motor-vehicle-registration-and-renewal">Renew your registration</a><br>Read December 22, 2026: <a href="https://billstatus.ls.state.ms.us/documents/2018/html/HB/0300-0399/HB0325SG.htm">Miss. Code 63-15-4 (2018 act)</a> · <a href="https://www.driverservicebureau.dps.ms.gov/sites/default/files/2025-02/1.15.2025%20Revised%20MDPS%20Driver&#x27;s%20Manual.pdf#page=76">Mississippi driver manual</a></p>
-    </section>
-    <section class="state" id="missouri">
-      <h3>Missouri</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>an image of the card counts</small> <span>Your card, or a photocopy or an image on a phone that shows the policy details.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The state’s driver guide says an officer may ask for it. We found nothing about phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dor.mo.gov/motor-vehicle/renewing-missouri-license-plates.html">Renew your registration</a><br>Read December 22, 2026: <a href="https://revisor.mo.gov/main/OneSection.aspx?section=303.024">RSMo 303.024</a> · <a href="https://dor.mo.gov/forms/Driver%20Guide.pdf">Missouri Driver Guide</a> · <a href="https://revisor.mo.gov/main/OneSection.aspx?section=301.100">New residents</a></p>
-    </section>
-    <section class="state" id="montana">
-      <h3>Montana</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may carry a device that displays the electronic proof your insurer issued.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The receipt has to be in the car or with the driver and shown on demand. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Title and register once you have lived in Montana for more than 60 days in a row.</dd></div>
-      </dl>
-      <p class="source"><a href="https://mvdmt.gov/vehicle-registration/">Renew your registration</a><br>Read December 22, 2026: <a href="https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0030/section_0020/0610-0060-0030-0020.html">MCA 61-6-302</a> · <a href="https://mca.legmt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0220/0610-0030-0030-0220.html">MCA 61-3-322</a> · <a href="https://mca.legmt.gov/bills/mca/title_0610/chapter_0030/part_0030/section_0020/0610-0030-0030-0020.html">MCA 61-3-302</a></p>
-    </section>
-    <section class="state" id="nebraska">
-      <h3>Nebraska</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show it as an electronic image on a phone or other device.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>The certificate has to be carried with the car. The law allows electronic display only for apportioned (interstate fleet) vehicles.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Title and register within 30 days of arriving in Nebraska.</dd></div>
-      </dl>
-      <p class="source"><a href="https://edmv.nebraska.gov/TAP/?link=RegRenew">Renew your registration</a><br>Read December 22, 2026: <a href="https://nebraskalegislature.gov/laws/statutes.php?statute=60-387.01">Neb. Rev. Stat. 60-387.01</a> · <a href="https://nebraskalegislature.gov/laws/statutes.php?statute=60-363">Neb. Rev. Stat. 60-363</a> · <a href="https://dmv.nebraska.gov/dvr/new-nebraska">Nebraska DMV</a></p>
-    </section>
-    <section class="state" id="nevada">
-      <h3>Nevada</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show the electronic version your insurer gives you.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>The certificate or a readable copy of it has to stay in the car. The electronic version is only for vehicles registered through the Motor Carrier Division.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.nv.gov/regrenewal.htm">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.leg.state.nv.us/NRS/NRS-690B.html#NRS690BSec023">NRS 690B.023</a> · <a href="https://www.leg.state.nv.us/NRS/NRS-485.html#NRS485Sec187">NRS 485.187</a> · <a href="https://www.leg.state.nv.us/NRS/NRS-482.html#NRS482Sec255">NRS 482.255</a></p>
-    </section>
-    <section class="state" id="new-jersey">
-      <h3>New Jersey</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or an image on a phone.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Move your title and registration within 60 days, or sooner if your old registration ends first.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.nj.gov/mvc/vehicles/regrenew.htm">Renew your registration</a><br>Read December 21, 2026: <a href="https://pub.njleg.gov/Bills/2020/PL21/258_.HTM">N.J.S.A. 39:3-29</a> · <a href="https://www.nj.gov/mvc/drivertopics/movetonj.htm">New residents</a></p>
-    </section>
-    <section class="state" id="new-york">
-      <h3>New York</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show the electronic card your insurer gives you. Temporary cards, and fleet, dealer or self-insured vehicles, still need paper.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>Keep the paper certificate in the car.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.ny.gov/registration/renew-a-registration">Renew your registration</a><br>Read December 21, 2026: <a href="https://dmv.ny.gov/book/export/html/15411">New York DMV</a> · <a href="https://dmv.ny.gov/registrations">New York DMV</a> · <a href="https://dmv.ny.gov/registration/register-an-out-of-state-vehicle">New residents</a></p>
-    </section>
-    <section class="state" id="north-carolina">
-      <h3>North Carolina</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>when the DMV asks</small> <span>Images on a phone from your insurer’s app or website count. The law says so for proof the DMV asks you to produce.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans notneeded">Not needed</span><small>if renewed since October 2026</small> <span>You don’t have to carry a card for a registration applied for since October 1, 2026. If yours is older, keep the card in the car.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://www.ncdot.gov/dmv/title-registration/registration/Pages/default.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-309.html">N.C.G.S. 20-309</a> · <a href="https://www.ncdot.gov/dmv/title-registration/registration/pages/digital-vehicle-registration.aspx">NCDMV digital registration</a> · <a href="https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-57.html">N.C.G.S. 20-57</a></p>
-    </section>
-    <section class="state" id="north-dakota">
-      <h3>North Dakota</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Written or electronic proof of insurance counts.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small> <span>You may carry the registration on a device, as the electronic registration the department provides.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register once you count as a resident, for example by working and living there, or staying 90 days.</dd></div>
-      </dl>
-      <p class="source"><a href="https://apps.nd.gov/dot/mv/mvrenewal/renewal.htm">Renew your registration</a><br>Read December 22, 2026: <a href="https://ndlegis.gov/cencode/t39c08.pdf#page=11">N.D.C.C. 39-08-20</a> · <a href="https://ndlegis.gov/cencode/t39c04.pdf#page=26">N.D.C.C. 39-04-55</a> · <a href="https://ndlegis.gov/cencode/t39c04.pdf#page=14">N.D.C.C. 39-04-18</a></p>
-    </section>
-    <section class="state" id="ohio">
-      <h3>Ohio</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show the proof your insurer sends to your phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The state’s driver guide says to present it when asked. We found nothing about phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://bmv.ohio.gov/vr-renewaldates.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://codes.ohio.gov/ohio-revised-code/section-4509.101">Ohio Rev. Code 4509.101</a> · <a href="https://codes.ohio.gov/ohio-revised-code/section-4509.103">Ohio Rev. Code 4509.103</a> · <a href="https://publicsafety.ohio.gov/who-we-are/resources/digest-of-motor-vehicle-laws/section-7-special-driving-situations">Ohio driver guide</a> · <a href="https://codes.ohio.gov/ohio-revised-code/section-4503.111">Ohio Rev. Code 4503.111</a></p>
-    </section>
-    <section class="state" id="oklahoma">
-      <h3>Oklahoma</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show the electronic form your insurer gives you.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>The certificate, an electronic version of it, or an official copy.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://oklahoma.gov/service/popular-services/vehicle-renewal.html">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.about.ok.gov/triton/modules/newsroom/newsroom_article.php?id=157&amp;article_id=13013">Oklahoma Insurance Department</a> · <a href="https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os47.pdf">47 O.S. 1112.3</a></p>
-    </section>
-    <section class="state" id="oregon">
-      <h3>Oregon</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>Proof your insurer sends electronically, if you agree to that, may be shown on a device.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be kept in or on the car; the law does not mention phones. After renewing online, DMV says an image of the receipt is proof for up to 30 days.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Your old state’s registration stops covering the car once you have been an Oregon resident for 30 days.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.oregon.gov/odot/dmv/pages/vehicle/registration.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors742.html">ORS 742.447</a> · <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors806.html">ORS 806.011</a> · <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors803.html">ORS 803.505</a> · <a href="https://www.oregon.gov/odot/dmv/pages/vehicle/registration.aspx">Oregon DMV</a> · <a href="https://www.oregonlegislature.gov/bills_laws/ors/ors803.html">ORS 803.305</a></p>
-    </section>
-    <section class="state" id="pennsylvania">
-      <h3>Pennsylvania</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show the card in electronic form.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be on you or in the car. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Apply for title and registration within 20 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.pa.gov/agencies/dmv/vehicle-services/title-and-registration/renew-registration">Renew your registration</a><br>Read December 21, 2026: <a href="https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&amp;txtType=HTM&amp;ttl=75&amp;div=0&amp;chapter=17&amp;section=86&amp;subsctn=0">75 Pa.C.S. 1786</a> · <a href="https://www.palegis.us/statutes/consolidated/view-statute?iFrame=true&amp;txtType=HTM&amp;ttl=75&amp;div=0&amp;chapter=13&amp;section=11&amp;subsctn=0">75 Pa.C.S. 1311</a> · <a href="https://www.pa.gov/agencies/dmv/resources/relocation/motor-vehicle-information-for-new-residents">New residents</a></p>
-    </section>
-    <section class="state" id="rhode-island">
-      <h3>Rhode Island</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may use a phone to show your insurer’s ID card.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The card has to be in the car or with the driver. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register once the car has been parked overnight in Rhode Island for more than 30 days in a year.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.ri.gov/DMV/registration_renewal/">Renew your registration</a><br>Read December 22, 2026: <a href="https://webserver.rilegislature.gov/Statutes/TITLE31/31-47/31-47-12.htm">R.I. Gen. Laws 31-47-12</a> · <a href="https://rules.sos.ri.gov/Regulations/part/280-30-10-2">280-RICR-30-10-2 (DMV rule)</a> · <a href="https://webserver.rilegislature.gov/Statutes/TITLE31/31-3/31-3-9.htm">R.I. Gen. Laws 31-3-9</a> · <a href="https://webserver.rilegislature.gov/Statutes/TITLE31/31-7/31-7-1.htm">R.I. Gen. Laws 31-7-1</a></p>
-    </section>
-    <section class="state" id="south-carolina">
-      <h3>South Carolina</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show it on a phone, in the format your insurer gives you.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>You have to carry the card and show it when asked. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 45 days of moving in, or right away if your old registration has run out.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.sc.gov/vehicle-owners/registration/renew-my-registration">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.scstatehouse.gov/code/t56c010.php">S.C. Code 56-10-225</a> · <a href="https://www.scstatehouse.gov/code/t56c003.php">S.C. Code 56-3-1250</a> · <a href="https://www.scstatehouse.gov/code/t56c003.php">New residents</a></p>
-    </section>
-    <section class="state" id="south-dakota">
-      <h3>South Dakota</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>If cited or in a crash, an electronic copy counts if your insurer issued it as an official electronic document.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>The registration has to be in the driver’s possession. The law does not mention phones.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Title and license the vehicle within 90 days of arriving in South Dakota.</dd></div>
-      </dl>
-      <p class="source"><a href="https://my605drive.sd.gov/TAP/eServices/_/">Renew your registration</a><br>Read December 22, 2026: <a href="https://sdlegislature.gov/api/Statutes/32-35-116.html">SDCL 32-35-116</a> · <a href="https://sdlegislature.gov/api/Statutes/32-5-91.html">SDCL 32-5-91</a> · <a href="https://dor.sd.gov/individuals/motor-vehicle/">South Dakota DOR</a></p>
-    </section>
-    <section class="state" id="tennessee">
-      <h3>Tennessee</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Proof such as your insurance card may be on paper or in electronic format.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may show an image on a phone that says the car is registered and a certificate was issued. Showing it isn’t consent to see more.</span></dd></div>
-      </dl>
-      <p class="source"><a href="https://www.tn.gov/revenue/title-and-registration/renewals.html">Renew your registration</a><br>Read December 22, 2026: <a href="https://sharetngov.tnsosfiles.com/sos/acts/109/pub/pc0511.pdf#page=8">2015 Public Chapter 511</a> · <a href="https://www.capitol.tn.gov/Bills/110/Bill/HB1263.pdf#page=1">2018 registration act (HB 1263)</a> · <a href="https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB1263&amp;GA=110">HB 1263 history</a></p>
-    </section>
-    <section class="state" id="texas">
-      <h3>Texas</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show an image from your insurer that has the coverage details.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans unsaid">Not said</span> <span>What shows is the sticker, inside the windshield, lower left. We found no general rule about carrying the receipt.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.txdmv.gov/motorists/register-your-vehicle">Renew your registration</a><br>Read December 21, 2026: <a href="https://statutes.capitol.texas.gov/Docs/TN/htm/TN.601.htm#601.053">Transp. Code 601.053</a> · <a href="https://statutes.capitol.texas.gov/Docs/TN/htm/TN.502.htm#502.059">Transp. Code 502.059</a> · <a href="https://statutes.capitol.texas.gov/Docs/TN/htm/TN.502.htm#502.040">New residents</a></p>
-    </section>
-    <section class="state" id="utah">
-      <h3>Utah</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>On paper or on a phone: a copy of your policy, its declarations page or your insurance card.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>a photo of it counts</small> <span>You may show a photo of the card on a phone.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 60 days of establishing residency.</dd></div>
-      </dl>
-      <p class="source"><a href="https://renewalexpress.utah.gov/">Renew your registration</a><br>Read December 22, 2026: <a href="https://le.utah.gov/xcode/Title41/Chapter12a/C41-12a_1800010118000101.pdf#page=4">Utah Code 41-12a-302</a> · <a href="https://le.utah.gov/xcode/Title41/Chapter1A/C41-1a-S214_2022050420220504.html">Utah Code 41-1a-214</a> · <a href="https://le.utah.gov/xcode/Title41/Chapter1a/C41-1a_1800010118000101.pdf#page=25">Utah Code 41-1a-202</a></p>
-    </section>
-    <section class="state" id="vermont">
-      <h3>Vermont</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>You may prove insurance with a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>The certificate may be carried in the car or electronically on a phone.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 60 days after moving into Vermont.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dmv.vermont.gov/registrations/renew">Renew your registration</a><br>Read December 22, 2026: <a href="https://legislature.vermont.gov/statutes/section/23/011/00800">23 V.S.A. 800</a> · <a href="https://legislature.vermont.gov/statutes/section/23/007/00307">23 V.S.A. 307</a> · <a href="https://legislature.vermont.gov/statutes/section/23/007/00301">23 V.S.A. 301</a></p>
-    </section>
-    <section class="state" id="virginia">
-      <h3>Virginia</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans unsaid">Not said</span> <span>The DMV says to keep proof of insurance in the vehicle. It does not mention phones.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans no"><svg aria-hidden="true"><use href="#i-close"/></svg>No</span> <span>The law requires the physical registration card, so keep the card with you.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>A car registered elsewhere may be driven on that registration for the first 30 days of residency.</dd></div>
-      </dl>
-      <p class="source"><a href="https://transactions.dmv.virginia.gov/apps/webtrans/Vehicle_Registration/intro.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://www.dmv.virginia.gov/vehicles/insurance-requirements">Virginia DMV insurance</a> · <a href="https://law.lis.virginia.gov/vacode/title46.2/chapter3/section46.2-104/">Va. Code 46.2-104</a> · <a href="https://law.lis.virginia.gov/vacode/title46.2/chapter6/section46.2-662/">Va. Code 46.2-662</a></p>
-    </section>
-    <section class="state" id="washington">
-      <h3>Washington</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or an image on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or an image on a phone.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of becoming a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://dol.wa.gov/vehicles-and-boats/vehicles/renew-or-replace-vehicle-tabs">Renew your registration</a><br>Read December 21, 2026: <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.030">RCW 46.30.030</a> · <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=46.30.020">RCW 46.30.020</a> · <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=46.16A.180">RCW 46.16A.180</a> · <a href="https://app.leg.wa.gov/RCW/default.aspx?cite=46.16A.140">New residents</a></p>
-    </section>
-    <section class="state" id="west-virginia">
-      <h3>West Virginia</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>You may show an image from your insurer with the details the law asks for.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>the DMV’s version</small> <span>You may show the electronic card the DMV issues. A photo of the paper card is not mentioned.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register within 30 days of moving in.</dd></div>
-      </dl>
-      <p class="source"><a href="https://apps.wv.gov/DMV/SelfService/VehicleRenewal/VerifyEligibility">Renew your registration</a><br>Read December 22, 2026: <a href="https://code.wvlegislature.gov/17D-2A-4/">W. Va. Code 17D-2A-4</a> · <a href="https://code.wvlegislature.gov/17A-3-13/">W. Va. Code 17A-3-13</a> · <a href="https://code.wvlegislature.gov/17A-3-1a/">New residents</a></p>
-    </section>
-    <section class="state" id="wisconsin">
-      <h3>Wisconsin</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>Paper or electronic, including images on a phone.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans notneeded">Not needed</span> <span>Cars don’t need to carry it, though the state recommends it. Vehicles registered by weight, such as some trucks, must.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Apply for a Wisconsin title and plates when you become a resident.</dd></div>
-      </dl>
-      <p class="source"><a href="https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/registration.aspx">Renew your registration</a><br>Read December 22, 2026: <a href="https://docs.legis.wisconsin.gov/statutes/statutes/344/vi/62">Wis. Stat. 344.62</a> · <a href="https://wisconsindot.gov/Pages/online-srvcs/title-vehicle/glossary.aspx">WisDOT glossary</a> · <a href="https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/new-res-default.aspx">New residents</a></p>
-    </section>
-    <section class="state" id="wyoming">
-      <h3>Wyoming</h3>
-      <dl>
-        <div><dt>Insurance card</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span><small>your insurer’s version</small> <span>The insurance card may be electronic if you and your insurer both agree to it.</span></dd></div>
-        <div><dt>Registration</dt><dd><span class="ans yes"><svg aria-hidden="true"><use href="#i-check"/></svg>Yes</span> <span>A paper or electronic copy of the certificate must be carried in the car and shown on demand.</span></dd></div>
-        <div><dt>Moved there?</dt><dd>Register when you become a resident, for example by working and living there or staying 120 days. A car used for work there has to be registered at once.</dd></div>
-      </dl>
-      <p class="source"><a href="https://www.dot.state.wy.us/home/titles_plates_registration.html">Renew your registration</a><br>Read December 22, 2026: <a href="https://wyoleg.gov/statutes/compress/title31.pdf#page=351">Wyo. Stat. 31-8-201</a> · <a href="https://wyoleg.gov/statutes/compress/title31.pdf#page=56">Wyo. Stat. 31-2-204</a> · <a href="https://wyoleg.gov/statutes/compress/title31.pdf#page=52">Wyo. Stat. 31-2-201</a> · <a href="https://wyoleg.gov/statutes/compress/title31.pdf#page=6">Wyo. Stat. 31-1-101</a></p>
-    </section>
-
     <p class="hint">This is general information, not legal advice. Laws change, and an officer or a court may read them differently. Last read December 22, 2026. Found a mistake? <a href="support.html">Tell us</a>.</p>
   </div>
 </main>
@@ -641,7 +233,7 @@
     </div>
     <div class="footer-bar">
       <p>Copyright © 2026 narb LLC. All rights reserved.</p>
-      <nav aria-label="Footer"><a href="states.html">State by State</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="mailto:jaiden@narb.cc">Contact</a><a href="https://narb.cc">narb</a></nav>
+      <nav aria-label="Footer"><a href="states.html">State by State</a><a href="vin.html">VIN Check</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="mailto:jaiden@narb.cc">Contact</a><a href="https://narb.cc">narb</a></nav>
     </div>
   </div>
 </footer>
