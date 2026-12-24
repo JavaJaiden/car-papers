@@ -152,11 +152,13 @@
       },
       {
        "t": "Cat litter or sand",
-       "n": "Spread it around a stuck wheel with the car stopped. Then everybody stands clear, never in line with the wheels."
+       "n": "Parking brake on, engine off, then spread it around the stuck wheel. Before you try again, everybody stands clear, never in line with the wheels.",
+       "print": "Engine off, parking brake on, spread it around the stuck wheel. Then everybody stands clear of the wheels’ path."
       },
       {
        "t": "Jumper cables",
-       "n": "Both cars’ manuals have the steps. If one of them says no, call for help."
+       "n": "Check both cars’ manuals first. If one of them says no, if the battery could be frozen or if you’re not sure, call for help.",
+       "print": "Check both cars’ manuals first. If one says no, or you’re not sure, call for help."
       },
       {
        "t": "Blanket",
@@ -282,7 +284,8 @@
       },
       {
        "t": "Jumper cables",
-       "n": "Both cars’ manuals have the steps. Read yours before you need it."
+       "n": "Both cars’ manuals have to allow it. Read yours before you need it.",
+       "print": "Both cars’ manuals have to allow it."
       },
       {
        "t": "Tire gauge",
@@ -344,8 +347,9 @@
       "n": ""
      },
      {
-      "t": "Check every light.",
-      "n": "In Park, with a helper who watches the brake lights from the side."
+      "t": "Check the lights.",
+      "n": "Headlights, taillights, turn signals and hazards. In Park, with a helper who watches the brake lights from the side.",
+      "print": "In Park, with a helper beside the car for the brake lights."
      }
     ]
    },
@@ -399,8 +403,8 @@
       },
       {
        "t": "The title",
-       "n": "The same VIN? From a private seller: does the name match their ID? Look for words such as salvage, rebuilt or flood. If there’s no title to show, a loan may not be paid off.",
-       "print": "The same VIN? Does the name match a private seller’s ID? Any words such as salvage, rebuilt or flood? No title to show can mean an open loan. Its history: vehiclehistory.bja.ojp.gov"
+       "n": "The same VIN? From a private seller: does the name match their ID? Look for words such as salvage, rebuilt or flood, and for a lender’s name (a lien): then get proof that the loan is paid off before you pay. No title to show can mean an open loan, too.",
+       "print": "The same VIN, and a private seller’s own name? Salvage, rebuilt or flood on it? A lender’s name, or no title to show, can mean an open loan. History: vehiclehistory.bja.ojp.gov"
       },
       {
        "t": "Open recalls",
@@ -442,7 +446,7 @@
     },
     {
      "h": "Can I bring the car back?",
-     "p": "Don’t count on it. Georgia’s consumer office, for one, warns that car purchases have no cooling-off period, and that “as is” means no warranty. Rules differ from state to state, so ask before you sign and get every promise in writing."
+     "p": "Don’t count on it. Georgia’s consumer office, for one, warns that car purchases have no cooling-off period, and that “as is” means no warranty from the seller. Rules differ from state to state, so ask before you sign, get every promise in writing, and ask if the maker’s own warranty still runs."
     }
    ],
    "app": "vin",
@@ -466,6 +470,11 @@
      "Texas Office of Public Insurance Counsel",
      "https://www.opic.texas.gov/news/5-things-to-do-before-buying-a-used-car/",
      "VINCheck, history report, inspection"
+    ],
+    [
+     "New York DMV: certificate of title",
+     "https://dmv.ny.gov/titles/certificate-of-title",
+     "the title lists the lenders"
     ],
     [
      "US Department of Justice",
@@ -506,18 +515,19 @@
       "print": "Stay calm."
      },
      {
-      "t": "Check for injuries. Call 911 if anyone is hurt.",
-      "n": "Also if you need the police, or a car can’t be driven."
+      "t": "Smoke or fire?",
+      "n": "Engine off, everybody out and at least 100 feet away, clear of traffic. Call 911. Don’t go back, and don’t open the hood or trunk.",
+      "print": "Engine off, everybody out, 100 feet away, clear of traffic. Call 911. Don’t open the hood."
      },
      {
-      "t": "Smoke or fire?",
-      "n": "Everybody out and at least 100 feet away, clear of traffic. Call 911. Don’t open the hood.",
-      "print": "Everybody out, 100 feet away, clear of traffic. Call 911."
+      "t": "Check for injuries. Call 911 if anyone is hurt.",
+      "n": "Do what the dispatcher says, the photos can wait. Call too if you need the police, or if a car can’t be driven.",
+      "print": "Also if you need the police, or a car can’t be driven."
      },
      {
       "t": "Get out of traffic.",
-      "n": "Nobody hurt and the cars still drive? Move them off the road, if that’s safe. Never stand in a traffic lane, not even for a photo.",
-      "print": "Nobody hurt and the cars still drive? Move them off the road, if that’s safe."
+      "n": "Nobody hurt and your car still drives? Move it off the road, if that’s safe. Never stand in a traffic lane, not even for a photo.",
+      "print": "Nobody hurt and your car still drives? Move it off the road, if that’s safe."
      },
      {
       "t": "Take the photos from a safe spot.",
@@ -525,8 +535,8 @@
      },
      {
       "t": "Trade details.",
-      "n": "You may have to show your license. Let nobody photograph it, warns DC’s transportation department.",
-      "print": "Let nobody photograph your driver’s license."
+      "n": "Show your license if the law there asks for it. They can copy what they need: let nobody photograph it, warns DC’s transportation department.",
+      "print": "Show your license if you have to, but let nobody photograph it."
      }
     ]
    },
@@ -591,7 +601,7 @@
    "more": [
     {
      "h": "And then?",
-     "p": "Call your insurer. The number should be on your insurance card. Your state may want a report from you as well, and soon. In New York, for example, you have 10 days to send one to the DMV if anyone was hurt or killed, or if the damage to one person’s property, yours included, is over $1,000. Your own state’s DMV has its rule."
+     "p": "Call your insurer. The number should be on your insurance card. Then look up the rules of the state where it happened, because some want to hear from you soon. Michigan, for example, wants the police told right away if anyone is hurt or killed, or if the damage looks like $1,000 or more. New York gives you 10 days to send a report to the DMV if anyone was hurt or killed, or if the damage to one person’s property, yours included, is over $1,000."
     }
    ],
    "app": "papers",
@@ -615,6 +625,11 @@
      "New York DMV",
      "https://dmv.ny.gov/records/file-a-motorist-accident-report",
      "what drivers there show and exchange"
+    ],
+    [
+     "Michigan Vehicle Code 257.622",
+     "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-257-622.pdf",
+     "telling the police right away"
     ],
     [
      "New York Vehicle and Traffic Law 605",
@@ -642,13 +657,13 @@
      "icon": "heat",
      "colour": "red",
      "t": "Engine too hot",
-     "n": "Pull over as soon as it’s safe, switch the engine off and get help. Until you can stop: AC off and heater on, which draws heat off the engine. Never open the radiator cap while it’s hot."
+     "n": "Pull over as soon as it’s safe, switch the engine off and get help. Until you can stop: AC off and heater on, which draws heat off the engine. Never open the radiator or coolant cap while the engine is hot."
     },
     {
      "icon": "battery",
      "colour": "red",
      "t": "Not charging",
-     "n": "Switch off what you don’t need, such as the radio, but keep the lights and wipers you need. Have it checked without delay: once the battery is drained, the engine can quit."
+     "n": "Switch off what you don’t need, such as the radio, but keep the lights and wipers you need. Stop somewhere safe and get help: once the battery is drained, the engine can quit."
     },
     {
      "icon": "brake",
@@ -666,7 +681,7 @@
      "icon": "tire",
      "colour": "yellow",
      "t": "Low tire",
-     "n": "At least one tire is much too low. Stop somewhere safe, check all four with a gauge and fill them to the pressure on the driver’s door sticker. Flat or damaged? Don’t drive on it. If the light blinks for a minute or so and then stays on, the warning system itself has a fault."
+     "n": "Steady: at least one tire is much too low. Blinking for a minute or so, then steady: the warning system itself has a fault. Either way, stop somewhere safe and check all four with a gauge. Fill low ones to the pressure on the driver’s door sticker, and check again once they’re cold. Flat or damaged? Don’t drive on it."
     }
    ],
    "picture": "dash-lights",
