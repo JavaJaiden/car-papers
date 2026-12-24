@@ -1,9 +1,10 @@
-"""Writes states.html, a page for every state in state/, their lines in sitemap.xml and 404.html from states.json.
+"""Writes states.html, a page for every state in state/, their lines in sitemap.xml and 404.html from states.json,
+and vin.html from _vin/main.html (words and script) and _vin/makers.json.
 Run it from anywhere: python3 _states/build.py
 
 The pages take their head, bar and footer from support.html, so they change with the rest of the site.
-A state belongs in states.json only after its law was read twice, on the state's own site, and only
-with what the law says. Never write that a copy kept in the app is accepted anywhere.
+A state belongs in states.json only after its law was read twice, on an official site or in a copy of the
+code that the page names, and only with what the law says. Never write that a copy kept in the app is accepted anywhere.
 """
 import html
 import json
@@ -20,6 +21,7 @@ ALL = '''Alabama|Alaska|Arizona|Arkansas|California|Colorado|Connecticut|Delawar
 SAYS = {'yes': 'yes', 'no': 'no, keep the paper', 'unsaid': 'no official yes, so keep the paper', 'notneeded': 'no need to carry the card'}
 ICON = {'yes': '<svg aria-hidden="true"><use href="#i-check"/></svg>', 'no': '<svg aria-hidden="true"><use href="#i-close"/></svg>', 'unsaid': '', 'notneeded': ''}
 STORE = 'https://apps.apple.com/app/apple-store/id6838867229?pt=128819172&amp;ct=states_page&amp;mt=8'
+STORE_VIN = STORE.replace('states_page', 'vin_page')
 # The neighbors of a state. Corners and borders across the Great Lakes are left out; Alaska has none.
 NEXT = {k: v.split() for k, v in (x.split(':') for x in """AL:FL GA MS TN|AK:|AZ:CA NV NM UT|AR:LA MS MO OK TN TX|CA:AZ NV OR|CO:KS NE NM OK UT WY|CT:MA NY RI|DE:MD NJ PA|DC:MD VA|FL:AL GA|GA:AL FL NC SC TN
 ID:MT NV OR UT WA WY|IL:IN IA KY MO WI|IN:IL KY MI OH|IA:IL MN MO NE SD WI|KS:CO MO NE OK|KY:IL IN MO OH TN VA WV|LA:AR MS TX|ME:NH|MD:DE DC PA VA WV|MI:IN OH WI|MS:AL AR LA TN|MO:AR IL IA KS KY NE OK TN
@@ -37,8 +39,8 @@ def names(codes):
     return series(sorted('DC' if c == 'DC' else NAME.get(c, c) for c in codes))
 
 
-def series(n):
-    return ', '.join(n[:-1]) + ' and ' + n[-1] if len(n) > 1 else n[0]
+def series(n, last='and'):
+    return ', '.join(n[:-1]) + f' {last} ' + n[-1] if len(n) > 1 else n[0]
 
 
 def answer(part):
@@ -153,7 +155,7 @@ def swap(pattern, new, text):
     return out
 
 
-def write(name, address, title, desc, heading, picture, main):
+def write(name, address, title, desc, heading, picture, main, store=STORE):
     """One page: support.html's head, bar and footer around `main`. Links in `main` are written as seen from the site's top folder."""
     page = (SITE / 'support.html').read_text()
     page = swap(r'<title>.*?</title>', f'<title>{title}</title>', page)
@@ -169,7 +171,7 @@ def write(name, address, title, desc, heading, picture, main):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">''', page)
     page = page.replace(' aria-current="page"', '')
-    page = swap(r'<a class="pill-small".*?</a>', f'<a class="pill-small" href="{STORE}">Get the app</a>', page)
+    page = swap(r'<a class="pill-small".*?</a>', f'<a class="pill-small" href="{store}">Get the app</a>', page)
     page = swap(r'<main .*?</main>', main, page)
     if '/' in name:
         page = re.sub(r'\b(href|src)="(?!https?:|mailto:|#|/)(?:\./)?', r'\1="../', page)
@@ -283,10 +285,22 @@ sizes = [one(s) for s in STATES]
 <a href="../states.html">State by state</a>
 </html>
 ''')
+# ---- the page that checks a VIN
+makers = json.loads((SITE / '_vin/makers.json').read_text())
+packed = lambda d: json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+NEWEST = 2027  # the newest model year on sale: raise it every summer, then a code such as W gets its second year
+code = [f'      <li id="code-{c}"><b>{c}</b>{1980 + i}' + (f' or {2010 + i}' if 2010 + i <= NEWEST else '') + '</li>' for i, c in enumerate('ABCDEFGHJKLMNPRSTVWXY123456789')]
+vin = (SITE / '_vin/main.html').read_text()
+for a, b in (('<!--codes-->', chr(10).join(code)), ('<!--store-->', STORE_VIN), ('<!--makes-->', packed({g: {series(n.split(' / '), 'or'): p for n, p in d.items()} for g, d in makers.items()}))):
+    assert vin.count(a) == 1, a
+    vin = vin.replace(a, b)
+write('vin.html', 'vin', 'VIN check digit calculator and model year chart',
+      'Type a VIN to see if its check digit fits, and which make and model year it stands for. Free, in your browser, nothing is sent. With a chart of all year codes.',
+      'Does your VIN add up?', 'og-vin.jpg', vin, STORE_VIN)
 # ---- an address that doesn't exist. GitHub Pages shows 404.html for it; the script sends /tx, /Texas and /State/Texas to the right page, because the server tells capital letters apart.
 short = {k: f'/state/{slug(s)}' for s in STATES for k in (s['code'].lower(), slug(s))}
 short.update({k: '/states#missing' for c, x in AWAY.items() for k in (c.lower(), x.lower().replace(' ', '-'))})
-short.update({'dc': short['district-of-columbia'], 'washington-dc': short['district-of-columbia'], 'states': '/states', 'state': '/states', 'links': '/links', 'link': '/links', 'support': '/support.html', 'help': '/support.html', 'privacy': '/privacy.html'})
+short.update({'dc': short['district-of-columbia'], 'washington-dc': short['district-of-columbia'], 'states': '/states', 'state': '/states', 'vin': '/vin', 'vins': '/vin', 'vin-check': '/vin', 'vincheck': '/vin', 'links': '/links', 'link': '/links', 'support': '/support.html', 'help': '/support.html', 'privacy': '/privacy.html'})
 page = (SITE / 'support.html').read_text()
 page = swap(r'<title>.*?</title>', '<title>Page not found: Car Papers</title>', page)
 page = swap(r'<meta name="description"[^>]*>\n<link rel="canonical"[^>]*>', '<meta name="robots" content="noindex">', page)

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VIN check digit calculator and model year chart</title>
+<meta name="description" content="Type a VIN to see if its check digit fits, and which make and model year it stands for. Free, in your browser, nothing is sent. With a chart of all year codes.">
+<link rel="canonical" href="https://carpapers.org/vin">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Car Papers">
+<meta property="og:url" content="https://carpapers.org/vin">
+<meta property="og:title" content="Does your VIN add up?">
+<meta property="og:description" content="Type a VIN to see if its check digit fits, and which make and model year it stands for. Free, in your browser, nothing is sent. With a chart of all year codes.">
+<meta property="og:image" content="https://carpapers.org/assets/og-vin.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="apple.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-l-front" x1="0" y1="31" x2="0" y2="55" gradientUnits="userSpaceOnUse"><stop stop-color="#2F60D4"/><stop offset="1" stop-color="#2552C4"/></linearGradient>
+    <linearGradient id="g-l-shade" x1="0" y1="27.5" x2="0" y2="31" gradientUnits="userSpaceOnUse"><stop stop-color="#0D1B3E" stop-opacity="0"/><stop offset="1" stop-color="#0D1B3E" stop-opacity=".12"/></linearGradient>
+  </defs>
+  <symbol id="logo" viewBox="0 0 64 64">
+    <path d="M6 18a5 5 0 0 1 5-5h10.6c1.7 0 3 .7 4 2.1l1.6 2.3c.9 1.3 2.1 2.1 3.8 2.1H53a5 5 0 0 1 5 5V50a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5Z" fill="#1D3F8F"/>
+    <rect x="19" y="7" width="33" height="40" rx="3.5" fill="#fff" stroke="#C9D3E3" stroke-width="1.2"/>
+    <rect x="24.5" y="13" width="21" height="3.4" rx="1.7" fill="#EEF2F8"/>
+    <rect x="24.5" y="19.5" width="15" height="3.4" rx="1.7" fill="#EEF2F8"/>
+    <rect x="19" y="27.5" width="33" height="3.5" fill="url(#g-l-shade)"/>
+    <path d="M5.75 43 4.902 34.863A3.5 3.5 0 0 1 8.384 31h47.232a3.5 3.5 0 0 1 3.482 3.863L57.467 50.518A5 5 0 0 1 52.494 55H11.506a5 5 0 0 1-4.973-4.482Z" fill="url(#g-l-front)"/>
+    <rect x="8.5" y="31" width="47" height=".5" fill="#fff" fill-opacity=".35"/>
+    <circle cx="47" cy="33" r="10" fill="#fff"/>
+    <circle cx="47" cy="33" r="8" fill="#2E8B57"/>
+    <path d="M43 33.2 45.8 36 51 30.2" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="seal" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="12" fill="#fff"/>
+    <circle cx="12" cy="12" r="9.6" fill="#2E8B57"/>
+    <path d="M7.4 12.3 10.6 15.5 16.6 8.8" fill="none" stroke="#fff" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9.5 6 15.5 12 9.5 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 6 8.5 12 14.5 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.6v12.8a1 1 0 0 0 1.5.86l10.4-6.4a1 1 0 0 0 0-1.72L9.5 4.74A1 1 0 0 0 8 5.6Z" fill="currentColor"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5 17.5 17.5M17.5 6.5 6.5 17.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><g fill="currentColor"><path d="M10 6Q11.3 12.2 17.5 13.5 11.3 14.8 10 21 8.7 14.8 2.5 13.5 8.7 12.2 10 6Z"/><path d="M18 2.4Q18.7 5.3 21.6 6 18.7 6.7 18 9.6 17.3 6.7 14.4 6 17.3 5.3 18 2.4Z"/><path d="M19.5 15.3Q19.95 17.05 21.7 17.5 19.95 17.95 19.5 19.7 19.05 17.95 17.3 17.5 19.05 17.05 19.5 15.3Z"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.6"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.8"/><path d="M10.6 5.6h2.8"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 9.6 17.1 19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="8.6" r="4.1"/><path d="M4.4 20.5c.8-4.1 3.8-6.6 7.6-6.6s6.8 2.5 7.6 6.6Z"/></g></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.6 6.9 8a2.3 2.3 0 0 1 2.1-1.4h6a2.3 2.3 0 0 1 2.1 1.4l1.9 4.6"/><rect x="3.5" y="12.6" width="17" height="5.4" rx="1.8"/><path d="M6.4 18v1.7M17.6 18v1.7M7 15.3h1.6M15.4 15.3H17"/></g></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<nav class="localnav" aria-label="Car Papers">
+  <div class="localnav-inner">
+    <a class="localnav-title" href="./"><svg aria-hidden="true"><use href="#logo"/></svg>Car Papers</a>
+    <div class="localnav-menu">
+      <a class="hide-sm" href="./#how">How it works</a>
+      <a class="hide-sm" href="./#privacy">Privacy</a>
+      <a class="hide-sm" href="./#questions">Questions</a>
+      <a class="hide-sm" href="support.html">Support</a>
+      <a class="pill-small" href="https://apps.apple.com/app/apple-store/id6838867229?pt=128819172&amp;ct=vin_page&amp;mt=8">Get the app</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="doc vin">
+  <div class="doc-head">
+    <h1>Does your VIN add&nbsp;up?</h1>
+    <p class="meta">Type the 17 characters to see if they pass the built-in typo check, and which make and model year they stand for.</p>
+  </div>
+  <div class="doc-body">
+    <div class="tool">
+      <div class="line"><label for="vin">Your VIN</label><button id="vin-try" type="button">Try a sample</button></div>
+      <input id="vin" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" aria-describedby="vin-hint vin-stays">
+      <p class="say" id="vin-hint">Spaces and hyphens are fine.</p>
+      <div id="vin-out" role="status"></div>
+      <p class="stays" id="vin-stays"><svg aria-hidden="true"><use href="#i-lock"/></svg>The check runs in your browser. What you type isn’t sent or saved.</p>
+      <noscript><p class="say">The check needs JavaScript. The table of year codes below works without it.</p></noscript>
+    </div>
+
+    <h2>Why doesn’t my VIN pass?</h2>
+    <ul>
+      <li><b>A typo.</b> S looks like 5, B like 8 and Z like 2. The letters I, O and Q are never in a VIN.</li>
+      <li><b>An old car.</b> Before model year 1981 a VIN could be shorter, without this check.</li>
+      <li><b>A car built for another country.</b> An import keeps the number its maker gave it, and that one doesn’t have to follow the U.S. rule.</li>
+      <li><b>A changed number.</b> The plate on the dash should sit tight, without loose rivets, says the <a href="https://www.austintexas.gov/police/buying-used-vehicle">Austin Police Department</a>. Clear up any doubt before you pay.</li>
+    </ul>
+
+    <h2>Where can I find my VIN?</h2>
+    <div class="places">
+      <figure><img src="assets/vin/dash.webp" width="900" height="675" loading="lazy" alt="Drawing: a VIN plate on the dash, seen through the windshield on the driver’s side."><figcaption><b>On the dash.</b> Stand outside on the driver’s side and look at the corner where the dash meets the windshield.</figcaption></figure>
+      <figure><img src="assets/vin/door.webp" width="900" height="675" loading="lazy" alt="Drawing: a sticker with the VIN on the frame of the driver’s door."><figcaption><b>On the driver’s door.</b> Usually on a sticker on the door or its frame.</figcaption></figure>
+      <figure><img src="assets/vin/title.webp" width="900" height="675" loading="lazy" alt="Drawing: a sample title with the VIN in the first line."><figcaption><b>On your papers.</b> On the title and the registration. The insurance card may show it, too.</figcaption></figure>
+    </div>
+    <p>Buying a used car? The VIN on the dash must match the registration, the title and the federal safety sticker on the driver’s door or its frame.</p>
+
+    <h2 id="year">What year is my car by its VIN?</h2>
+    <p>The 10th character is the model year. The same codes are used for 1980 to 2009 and again for 2010 to 2039. The 7th character tells the two apart: a number means 1980 to 2009, a letter means 2010 or later. That goes for cars, and for SUVs, vans and pickups rated up to 10,000 pounds.</p>
+    <ul class="codes">
+      <li id="code-A"><b>A</b>1980 or 2010</li>
+      <li id="code-B"><b>B</b>1981 or 2011</li>
+      <li id="code-C"><b>C</b>1982 or 2012</li>
+      <li id="code-D"><b>D</b>1983 or 2013</li>
+      <li id="code-E"><b>E</b>1984 or 2014</li>
+      <li id="code-F"><b>F</b>1985 or 2015</li>
+      <li id="code-G"><b>G</b>1986 or 2016</li>
+      <li id="code-H"><b>H</b>1987 or 2017</li>
+      <li id="code-J"><b>J</b>1988 or 2018</li>
+      <li id="code-K"><b>K</b>1989 or 2019</li>
+      <li id="code-L"><b>L</b>1990 or 2020</li>
+      <li id="code-M"><b>M</b>1991 or 2021</li>
+      <li id="code-N"><b>N</b>1992 or 2022</li>
+      <li id="code-P"><b>P</b>1993 or 2023</li>
+      <li id="code-R"><b>R</b>1994 or 2024</li>
+      <li id="code-S"><b>S</b>1995 or 2025</li>
+      <li id="code-T"><b>T</b>1996 or 2026</li>
+      <li id="code-V"><b>V</b>1997 or 2027</li>
+      <li id="code-W"><b>W</b>1998</li>
+      <li id="code-X"><b>X</b>1999</li>
+      <li id="code-Y"><b>Y</b>2000</li>
+      <li id="code-1"><b>1</b>2001</li>
+      <li id="code-2"><b>2</b>2002</li>
+      <li id="code-3"><b>3</b>2003</li>
+      <li id="code-4"><b>4</b>2004</li>
+      <li id="code-5"><b>5</b>2005</li>
+      <li id="code-6"><b>6</b>2006</li>
+      <li id="code-7"><b>7</b>2007</li>
+      <li id="code-8"><b>8</b>2008</li>
+      <li id="code-9"><b>9</b>2009</li>
+    </ul>
+    <p>I, O and Q are never in a VIN, and U, Z and 0 are never the year.</p>
+
+    <h2>How is the check digit calculated?</h2>
+    <p>The 9th character, the check digit, is there to catch typos. Each letter stands for a number and each place has a weight. Multiply, add everything up and divide by 11: what’s left over has to be the 9th character. A 10 is written as X.</p>
+    <p>In our sample, 1HGCM82633A004352, the sum is 311. Divided by 11 that leaves 3, and the 9th character is a 3. Change one number to another and it no longer fits. Some mix-ups still pass, such as a J typed as an A.</p>
+
+    <h2>Does a VIN that passes mean the car is fine?</h2>
+    <p>No. The check knows nothing about the car, and a VIN copied from another car passes, too. Before you buy, look these up and have a mechanic look at the car:</p>
+    <ul>
+      <li><b>Open recalls:</b> <a href="https://www.nhtsa.gov/recalls">NHTSA’s recall search</a>, free.</li>
+      <li><b>Theft and salvage:</b> <a href="https://www.nicb.org/vincheck">NICB’s VINCheck</a>, free. It searches what participating insurers reported, so a clear result doesn’t rule out theft or damage.</li>
+      <li><b>Title history:</b> a report from <a href="https://vehiclehistory.bja.ojp.gov/nmvtis_vehiclehistory">a company approved for the national title database</a>. They charge a fee.</li>
+    </ul>
+
+    <aside class="states-app">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <div>
+        <h2>Scan a VIN with your&nbsp;iPhone</h2>
+        <p>Car Papers reads it with the camera and checks it on your iPhone. If you tap for it, NHTSA adds a model estimate, with recalls and crash ratings for that model. Checking a VIN is free. Free to download.</p>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6838867229?pt=128819172&amp;ct=vin_page&amp;mt=8"><img src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+      </div>
+    </aside>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.15">49 CFR 565.15</a>, the parts of a VIN, the check digit and the year codes, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.13">49 CFR 565.13</a>, 17 characters without I, O and Q, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.12">49 CFR 565.12</a>, what a small maker is, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.14">49 CFR 565.14</a>, imported cars, read December 24, 2026</li>
+      <li><a href="https://www.govinfo.gov/content/pkg/FR-2008-04-30/html/08-1197.htm">Federal Register, April 30, 2008</a>, 17 characters since model year 1981, read December 23, 2026</li>
+      <li><a href="https://www.txdmv.gov/motorists/how-to-find-the-vin">Texas DMV</a>, where to find the VIN, read December 24, 2026</li>
+      <li><a href="https://www.austintexas.gov/police/buying-used-vehicle">Austin Police Department</a>, buying a used vehicle, read December 24, 2026</li>
+      <li><a href="https://vpic.nhtsa.dot.gov/decoder/">NHTSA’s VIN decoder</a>, the makes behind the first three characters, read December 24, 2026</li>
+    </ul>
+    <p class="hint">Car Papers is not a government site, and this is not a vehicle history report. Found a mistake? <a href="support.html">Tell us</a>.</p>
+  </div>
+  <script>
+(function () {
+  var makes = {"cars":{"Acura":"19U 19V 2HN 5J8 JH4","Alfa Romeo":"ZAR","Aston Martin":"SCF","Audi":"TRU WA1 WAU WUA","Bentley":"SCB","BMW":"3MF 3MW 4US 5UM 5UX 5YM WB5 WBA WBS WBX WBY","Buick":"1G4 2G4 3G5 5GA KL4","Cadillac":"1G6 1GY 3GY","Chevrolet":"1G1 1GN 2G1 3G1 3GN KL1 KL7 KL8","Chrysler":"2A3 2A4 2A8 3A4 3A8","Chrysler or Dodge":"1C3 2C3 2C4","Chrysler, Dodge or Fiat":"3C3","Chrysler, Dodge or Jeep":"1C4 3C4","DeLorean":"SCE","Dodge":"1B3 1B4 1D4 1D8 2B3 2D4 2D8 3D4 JB3","Ferrari":"ZFF","Fiat":"ZFA","Fiat or Ram":"ZFB","Ford":"1FA 1FM 1ZV 2FA 2FM 3FA 3FM KNJ MAJ WF0","Genesis":"KMT","GMC":"1GK 3GK","Honda":"19X 1HG 2HG 2HK 3CZ 3HG 4S6 5FN 5J6 5KB 7FA JHL JHM SHH","Hummer":"5GR 5GT","Hyundai":"5NP 7YA KM8","Hyundai or Genesis":"5NM KMH KMU","Infiniti":"5N3 JNK JNR","Jaguar":"SAD SAJ","Jeep":"1J4 1J8","Jeep or Dodge":"ZAC","Kia":"5XX KNA","Kia or Hyundai":"3KP 5XY KND","Lamborghini":"ZHW","Land Rover":"SAL","Lexus":"2T2 58A JT6 JT8 JTH JTJ","Lincoln":"1LN 2LM 3LN 5L1 5LM","Lotus":"SCC","Lucid":"50E 7UU","Maserati":"ZAM ZN6","Mazda":"1YV 3MV 3MZ 4F2 7MM JM1 JM3","McLaren":"SBM","Mercedes-Benz":"4JG 55S W1K W1N W1W WDC WDD","Mercedes-Benz or Maybach":"WDB","Mercury":"1ME 2ME 4M2","MINI":"WMW WMZ","Mitsubishi":"4A3 4A4 6MM JA3 JA4 ML3","Nissan":"1N4 3N1 3N8 KNM","Nissan or Infiniti":"5N1 JN1 JN8","Oldsmobile":"1G3","Plymouth":"1P3 1P4","Polestar":"LPS YSM","Pontiac":"1G2 2G2 3G7 5Y2 6G2","Porsche":"WP0 WP1","Rivian":"7PD","Rolls-Royce":"SCA","Saturn":"1G8 5GZ","smart":"WME","Subaru":"4S3 4S4 JF2","Subaru or Toyota":"JF1","Suzuki":"JS2 JS3","Tesla":"5YJ 7SA","Toyota":"1NX 2T1 2T3 4T1 4T3 4T4 5YF 7MU JT2 JT3 JT5 JTD JTK JTL JTN NMT","Toyota or Lexus":"5TD JTE JTM","Volkswagen":"1V2 1VW 3VV 3VW 9BW WV2 WVG WVW","Volvo":"7JR LVY LYV YV1 YV4"},"trucks":{"Chevrolet":"1GB 1GC 3GC","Dodge":"1B7 1D3 1D7 2D3 3B7 3D3 3D7","Ford":"1FB 1FC 1FD 1FT 2FT 3FT NM0","GMC":"1GT 2GT 3GT","Honda":"2HJ","Infiniti":"JNX","Isuzu":"4GT JAA","Mazda":"4F4","Mercedes-Benz":"W1X W1Y WD3","Nissan":"1N6 3N6","Ram":"3C6 3C7","Ram or Jeep":"1C6","Rivian":"7FC","Suzuki":"JS4","Tesla":"7G2","Toyota":"3TM 3TY 5TB 5TE 5TF JT4","Volkswagen":"WV1","Volvo":"YV5"},"others":{"BMW":"WB1 WB3 WB4","Ducati":"ZDM","Freightliner":"1FU 1FV","Harley-Davidson":"1HD 5HD","Honda":"JH2","Kawasaki":"JKA JKB","Kenworth":"1XK","Mack":"1M1 1M2","Peterbilt":"1XP 2NP","Suzuki":"JS1","Triumph":"SMT","Volvo Trucks":"4V4","Yamaha":"JY4 JYA"}};
+  var CODES = 'ABCDEFGHJKLMNPRSTVWXY123456789', WORTH = ['0', '1AJ', '2BKS', '3CLT', '4DMU', '5ENV', '6FW', '7GPX', '8HY', '9RZ'];
+  var WEIGHT = [8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2], SAMPLE = '1HGCM82633A004352', EMPTY = 'Spaces and hyphens are fine.';
+  var field = document.getElementById('vin'), hint = document.getElementById('vin-hint'), out = document.getElementById('vin-out'), sample = document.getElementById('vin-try'), before = '';
+
+  // Only a to z: toUpperCase() alone would turn a German sharp s into SS.
+  function clean(text) { return text.replace(/[\s-]/g, '').replace(/[a-z]/g, function (c) { return c.toUpperCase(); }); }
+  function find(code) {
+    for (var kind in makes) for (var name in makes[kind])
+      if ((' ' + makes[kind][name] + ' ').indexOf(' ' + code + ' ') >= 0) return { name: name, kind: kind };
+    return { name: '', kind: '' };
+  }
+  function wrong(vin) {
+    var sum = 0;
+    if (!/[0-9X]/.test(vin[8])) return 'The 9th character has to be a number or an X.';
+    if (CODES.indexOf(vin[9]) < 0) return 'The 10th character is not a year code.';
+    if (!/^\d{4}$/.test(vin.slice(13))) return 'The last four characters have to be numbers.';
+    for (var i = 0; i < 17; i++) for (var n = 0; n < 10; n++) if (WORTH[n].indexOf(vin[i]) >= 0) sum += n * WEIGHT[i];
+    return '0123456789X'[sum % 11] === vin[8] ? '' : 'The 9th character doesn’t fit the other 16.';
+  }
+  // The model year and a remark. A number in 7th place means 1980 to 2009, a letter 2010 to 2039, on cars and light trucks only.
+  function year(vin, kind) {
+    var at = CODES.indexOf(vin[9]), last = new Date().getFullYear() + 1, old = 1980 + at, young = 2010 + at, digit = /\d/.test(vin[6]), likely = digit ? old : young, other = digit ? young : old;
+    if (at < 0) return ['Not a year code', ''];
+    if (kind === 'cars' || kind === 'trucks') {
+      if (likely > last) return ['' + likely, 'That’s ahead of time. Look at the 7th and 10th characters again.'];
+      return ['' + likely, kind === 'trucks' && other <= last ? 'On a truck rated over 10,000 pounds it could also mean ' + other + '.' : ''];
+    }
+    if (young > last) return ['' + old, ''];
+    return [old + ' or ' + young, kind === 'others' ? '' : (digit ? 'A number in 7th place: ' : 'A letter in 7th place: ') + likely + ', if it’s a car or light truck.'];
+  }
+  function make(tag, text, name) {
+    var x = document.createElement(tag);
+    if (text) x.textContent = text;
+    if (name) x.className = name;
+    return x;
+  }
+  function row(list, part, colour, label, value, more) {
+    var li = make('li'), p = make('p');
+    li.appendChild(make('b', part, colour)); p.appendChild(make('span', label)); p.appendChild(make('strong', value));
+    if (more) p.appendChild(typeof more === 'string' ? make('small', more) : more);
+    li.appendChild(p); list.appendChild(li);
+  }
+  function show(vin) {
+    var why = wrong(vin), small = vin[2] === '9', m = find(vin.slice(0, 3)), y = year(vin, m.kind), list = make('ul', '', 'parts'), more = '', a;
+    out.textContent = '';
+    out.appendChild(make('p', why ? 'This VIN doesn’t add\u00a0up.' : 'This VIN adds\u00a0up.', 'verdict ' + (why ? 'no' : 'yes')));
+    out.appendChild(make('p', why ? why + ' First compare all 17 with the car. If they’re the same, the car may have been built for another country, or the number was changed.'
+      : 'The 9th character fits the other 16. Some typos still slip through, and a copied VIN passes, too. So compare all 17 with the car and its papers.', 'why'));
+    if (!m.name && !small) { more = make('small', 'Try '); a = make('a', 'NHTSA’s VIN decoder'); a.href = 'https://vpic.nhtsa.dot.gov/decoder/'; more.appendChild(a); more.appendChild(document.createTextNode('.')); }
+    row(list, vin.slice(0, 3), 'c1', 'Make', m.name || (small ? 'A small maker' : 'Not in our list'), small && !m.name ? 'Fewer than 1,000 vehicles of a type a year' : more);
+    row(list, vin.slice(3, 8), 'c2', 'Vehicle details', 'The maker’s own code', 'For features such as body and engine');
+    row(list, vin[8], 'c3', 'Check digit', why ? (/9th/.test(why) ? 'Doesn’t fit' : 'Not checked') : 'Fits the other 16');
+    row(list, vin[9], 'c4', 'Model year', y[0], y[1]);
+    row(list, vin[10], 'c5', 'Factory', 'The maker’s own code');
+    if (small) row(list, vin.slice(11), 'c6', 'Maker and its own number', vin.slice(11, 14) + ' is the maker, ' + vin.slice(14) + ' the vehicle');
+    else row(list, vin.slice(11), 'c6', 'Its own number', 'Counted up as they’re built');
+    out.appendChild(list);
+  }
+  function tell(text, bad) { hint.textContent = text; hint.className = bad ? 'say wrong' : 'say'; }
+  function look() {
+    var vin = clean(field.value), bad = vin.match(/[^A-HJ-NPR-Z0-9]/), on, i;
+    sample.textContent = vin ? 'Clear' : 'Try a sample';
+    if (!vin) tell(EMPTY);
+    else if (bad) tell(/[IOQ]/.test(bad[0]) ? 'A VIN has no I, O or Q. Look again: is it a 1 or a 0?' : 'Only the letters A to Z and numbers.', true);
+    else if (vin.length > 17) tell('That’s ' + vin.length + ' characters. A VIN has 17.', true);
+    else tell(vin.length < 17 ? vin.length + ' of 17' : '');
+    if (vin === before) return;
+    before = vin;
+    for (on = document.querySelectorAll('.codes .on'), i = 0; i < on.length; i++) on[i].className = '';
+    if (bad || vin.length !== 17) { out.textContent = ''; return; }
+    show(vin);
+    on = document.getElementById('code-' + vin[9]);
+    if (on) on.className = 'on';
+  }
+  field.addEventListener('input', look);
+  field.addEventListener('keydown', function (e) { if (e.key === 'Enter') field.blur(); });
+  field.addEventListener('blur', function () {
+    var vin = clean(field.value);
+    if (vin && vin.length < 17 && !/[^A-HJ-NPR-Z0-9]/.test(vin)) tell(vin.length + ' of 17. Before model year 1981 a VIN could be shorter.');
+  });
+  // Pasted from a message or an ad: take the one VIN in it. With none or several, paste as usual.
+  field.addEventListener('paste', function (e) {
+    var t = e.clipboardData && e.clipboardData.getData('text') || '', all = [], m, re = /(^|[^A-Za-z0-9-])([A-HJ-NPR-Za-hj-npr-z0-9]{17})(?![A-Za-z0-9]|-[A-Za-z0-9])/g;
+    while ((m = re.exec(t))) if (all.indexOf(clean(m[2])) < 0) all.push(clean(m[2]));
+    if (all.length > 1) { e.preventDefault(); field.value = ''; look(); tell('That’s more than one VIN. Paste just one.', true); return; }
+    if (!all.length) { m = t.replace(/^\s*vin\b\s*(number|no\.?)?\s*[:#]?\s*/i, ''); if (m === t || clean(m).length !== 17) return; all = [clean(m)]; }
+    e.preventDefault(); field.value = all[0]; look();
+  });
+  sample.addEventListener('click', function () { field.value = clean(field.value) ? '' : SAMPLE; look(); if (!field.value) field.focus(); });
+  look();
+}());
+  </script>
+</main>
+
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footnotes">
+      <p><b>Good to know.</b> Car Papers is not a government app. A photo of your driver's license is a backup copy for your records, not a legal ID, so keep carrying your real license. Rules for showing registration and insurance on a phone differ from state to state. <a href="states.html">Check what your state accepts</a>.</p>
+      <p>Requires iOS 17 or later. Filling in your insurer and policy number, and Ask, need an iPhone with Apple Intelligence. Screens show made-up sample documents.</p>
+    </div>
+    <div class="footer-bar">
+      <p>Copyright © 2026 narb LLC. All rights reserved.</p>
+      <nav aria-label="Footer"><a href="states.html">State by State</a><a href="vin.html">VIN Check</a><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="mailto:jaiden@narb.cc">Contact</a><a href="https://narb.cc">narb</a></nav>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

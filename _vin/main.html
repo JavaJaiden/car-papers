@@ -1,0 +1,168 @@
+<main id="main" class="doc vin">
+  <div class="doc-head">
+    <h1>Does your VIN add&nbsp;up?</h1>
+    <p class="meta">Type the 17 characters to see if they pass the built-in typo check, and which make and model year they stand for.</p>
+  </div>
+  <div class="doc-body">
+    <div class="tool">
+      <div class="line"><label for="vin">Your VIN</label><button id="vin-try" type="button">Try a sample</button></div>
+      <input id="vin" type="text" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done" aria-describedby="vin-hint vin-stays">
+      <p class="say" id="vin-hint">Spaces and hyphens are fine.</p>
+      <div id="vin-out" role="status"></div>
+      <p class="stays" id="vin-stays"><svg aria-hidden="true"><use href="#i-lock"/></svg>The check runs in your browser. What you type isn’t sent or saved.</p>
+      <noscript><p class="say">The check needs JavaScript. The table of year codes below works without it.</p></noscript>
+    </div>
+
+    <h2>Why doesn’t my VIN pass?</h2>
+    <ul>
+      <li><b>A typo.</b> S looks like 5, B like 8 and Z like 2. The letters I, O and Q are never in a VIN.</li>
+      <li><b>An old car.</b> Before model year 1981 a VIN could be shorter, without this check.</li>
+      <li><b>A car built for another country.</b> An import keeps the number its maker gave it, and that one doesn’t have to follow the U.S. rule.</li>
+      <li><b>A changed number.</b> The plate on the dash should sit tight, without loose rivets, says the <a href="https://www.austintexas.gov/police/buying-used-vehicle">Austin Police Department</a>. Clear up any doubt before you pay.</li>
+    </ul>
+
+    <h2>Where can I find my VIN?</h2>
+    <div class="places">
+      <figure><img src="assets/vin/dash.webp" width="900" height="675" loading="lazy" alt="Drawing: a VIN plate on the dash, seen through the windshield on the driver’s side."><figcaption><b>On the dash.</b> Stand outside on the driver’s side and look at the corner where the dash meets the windshield.</figcaption></figure>
+      <figure><img src="assets/vin/door.webp" width="900" height="675" loading="lazy" alt="Drawing: a sticker with the VIN on the frame of the driver’s door."><figcaption><b>On the driver’s door.</b> Usually on a sticker on the door or its frame.</figcaption></figure>
+      <figure><img src="assets/vin/title.webp" width="900" height="675" loading="lazy" alt="Drawing: a sample title with the VIN in the first line."><figcaption><b>On your papers.</b> On the title and the registration. The insurance card may show it, too.</figcaption></figure>
+    </div>
+    <p>Buying a used car? The VIN on the dash must match the registration, the title and the federal safety sticker on the driver’s door or its frame.</p>
+
+    <h2 id="year">What year is my car by its VIN?</h2>
+    <p>The 10th character is the model year. The same codes are used for 1980 to 2009 and again for 2010 to 2039. The 7th character tells the two apart: a number means 1980 to 2009, a letter means 2010 or later. That goes for cars, and for SUVs, vans and pickups rated up to 10,000 pounds.</p>
+    <ul class="codes">
+<!--codes-->
+    </ul>
+    <p>I, O and Q are never in a VIN, and U, Z and 0 are never the year.</p>
+
+    <h2>How is the check digit calculated?</h2>
+    <p>The 9th character, the check digit, is there to catch typos. Each letter stands for a number and each place has a weight. Multiply, add everything up and divide by 11: what’s left over has to be the 9th character. A 10 is written as X.</p>
+    <p>In our sample, 1HGCM82633A004352, the sum is 311. Divided by 11 that leaves 3, and the 9th character is a 3. Change one number to another and it no longer fits. Some mix-ups still pass, such as a J typed as an A.</p>
+
+    <h2>Does a VIN that passes mean the car is fine?</h2>
+    <p>No. The check knows nothing about the car, and a VIN copied from another car passes, too. Before you buy, look these up and have a mechanic look at the car:</p>
+    <ul>
+      <li><b>Open recalls:</b> <a href="https://www.nhtsa.gov/recalls">NHTSA’s recall search</a>, free.</li>
+      <li><b>Theft and salvage:</b> <a href="https://www.nicb.org/vincheck">NICB’s VINCheck</a>, free. It searches what participating insurers reported, so a clear result doesn’t rule out theft or damage.</li>
+      <li><b>Title history:</b> a report from <a href="https://vehiclehistory.bja.ojp.gov/nmvtis_vehiclehistory">a company approved for the national title database</a>. They charge a fee.</li>
+    </ul>
+
+    <aside class="states-app">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <div>
+        <h2>Scan a VIN with your&nbsp;iPhone</h2>
+        <p>Car Papers reads it with the camera and checks it on your iPhone. If you tap for it, NHTSA adds a model estimate, with recalls and crash ratings for that model. Checking a VIN is free. Free to download.</p>
+        <a class="badge" href="<!--store-->"><img src="assets/app-store-badge.svg" width="150" height="50" alt="Download on the App Store"></a>
+      </div>
+    </aside>
+
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.15">49 CFR 565.15</a>, the parts of a VIN, the check digit and the year codes, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.13">49 CFR 565.13</a>, 17 characters without I, O and Q, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.12">49 CFR 565.12</a>, what a small maker is, read December 24, 2026</li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.14">49 CFR 565.14</a>, imported cars, read December 24, 2026</li>
+      <li><a href="https://www.govinfo.gov/content/pkg/FR-2008-04-30/html/08-1197.htm">Federal Register, April 30, 2008</a>, 17 characters since model year 1981, read December 23, 2026</li>
+      <li><a href="https://www.txdmv.gov/motorists/how-to-find-the-vin">Texas DMV</a>, where to find the VIN, read December 24, 2026</li>
+      <li><a href="https://www.austintexas.gov/police/buying-used-vehicle">Austin Police Department</a>, buying a used vehicle, read December 24, 2026</li>
+      <li><a href="https://vpic.nhtsa.dot.gov/decoder/">NHTSA’s VIN decoder</a>, the makes behind the first three characters, read December 24, 2026</li>
+    </ul>
+    <p class="hint">Car Papers is not a government site, and this is not a vehicle history report. Found a mistake? <a href="support.html">Tell us</a>.</p>
+  </div>
+  <script>
+(function () {
+  var makes = <!--makes-->;
+  var CODES = 'ABCDEFGHJKLMNPRSTVWXY123456789', WORTH = ['0', '1AJ', '2BKS', '3CLT', '4DMU', '5ENV', '6FW', '7GPX', '8HY', '9RZ'];
+  var WEIGHT = [8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2], SAMPLE = '1HGCM82633A004352', EMPTY = 'Spaces and hyphens are fine.';
+  var field = document.getElementById('vin'), hint = document.getElementById('vin-hint'), out = document.getElementById('vin-out'), sample = document.getElementById('vin-try'), before = '';
+
+  // Only a to z: toUpperCase() alone would turn a German sharp s into SS.
+  function clean(text) { return text.replace(/[\s-]/g, '').replace(/[a-z]/g, function (c) { return c.toUpperCase(); }); }
+  function find(code) {
+    for (var kind in makes) for (var name in makes[kind])
+      if ((' ' + makes[kind][name] + ' ').indexOf(' ' + code + ' ') >= 0) return { name: name, kind: kind };
+    return { name: '', kind: '' };
+  }
+  function wrong(vin) {
+    var sum = 0;
+    if (!/[0-9X]/.test(vin[8])) return 'The 9th character has to be a number or an X.';
+    if (CODES.indexOf(vin[9]) < 0) return 'The 10th character is not a year code.';
+    if (!/^\d{4}$/.test(vin.slice(13))) return 'The last four characters have to be numbers.';
+    for (var i = 0; i < 17; i++) for (var n = 0; n < 10; n++) if (WORTH[n].indexOf(vin[i]) >= 0) sum += n * WEIGHT[i];
+    return '0123456789X'[sum % 11] === vin[8] ? '' : 'The 9th character doesn’t fit the other 16.';
+  }
+  // The model year and a remark. A number in 7th place means 1980 to 2009, a letter 2010 to 2039, on cars and light trucks only.
+  function year(vin, kind) {
+    var at = CODES.indexOf(vin[9]), last = new Date().getFullYear() + 1, old = 1980 + at, young = 2010 + at, digit = /\d/.test(vin[6]), likely = digit ? old : young, other = digit ? young : old;
+    if (at < 0) return ['Not a year code', ''];
+    if (kind === 'cars' || kind === 'trucks') {
+      if (likely > last) return ['' + likely, 'That’s ahead of time. Look at the 7th and 10th characters again.'];
+      return ['' + likely, kind === 'trucks' && other <= last ? 'On a truck rated over 10,000 pounds it could also mean ' + other + '.' : ''];
+    }
+    if (young > last) return ['' + old, ''];
+    return [old + ' or ' + young, kind === 'others' ? '' : (digit ? 'A number in 7th place: ' : 'A letter in 7th place: ') + likely + ', if it’s a car or light truck.'];
+  }
+  function make(tag, text, name) {
+    var x = document.createElement(tag);
+    if (text) x.textContent = text;
+    if (name) x.className = name;
+    return x;
+  }
+  function row(list, part, colour, label, value, more) {
+    var li = make('li'), p = make('p');
+    li.appendChild(make('b', part, colour)); p.appendChild(make('span', label)); p.appendChild(make('strong', value));
+    if (more) p.appendChild(typeof more === 'string' ? make('small', more) : more);
+    li.appendChild(p); list.appendChild(li);
+  }
+  function show(vin) {
+    var why = wrong(vin), small = vin[2] === '9', m = find(vin.slice(0, 3)), y = year(vin, m.kind), list = make('ul', '', 'parts'), more = '', a;
+    out.textContent = '';
+    out.appendChild(make('p', why ? 'This VIN doesn’t add\u00a0up.' : 'This VIN adds\u00a0up.', 'verdict ' + (why ? 'no' : 'yes')));
+    out.appendChild(make('p', why ? why + ' First compare all 17 with the car. If they’re the same, the car may have been built for another country, or the number was changed.'
+      : 'The 9th character fits the other 16. Some typos still slip through, and a copied VIN passes, too. So compare all 17 with the car and its papers.', 'why'));
+    if (!m.name && !small) { more = make('small', 'Try '); a = make('a', 'NHTSA’s VIN decoder'); a.href = 'https://vpic.nhtsa.dot.gov/decoder/'; more.appendChild(a); more.appendChild(document.createTextNode('.')); }
+    row(list, vin.slice(0, 3), 'c1', 'Make', m.name || (small ? 'A small maker' : 'Not in our list'), small && !m.name ? 'Fewer than 1,000 vehicles of a type a year' : more);
+    row(list, vin.slice(3, 8), 'c2', 'Vehicle details', 'The maker’s own code', 'For features such as body and engine');
+    row(list, vin[8], 'c3', 'Check digit', why ? (/9th/.test(why) ? 'Doesn’t fit' : 'Not checked') : 'Fits the other 16');
+    row(list, vin[9], 'c4', 'Model year', y[0], y[1]);
+    row(list, vin[10], 'c5', 'Factory', 'The maker’s own code');
+    if (small) row(list, vin.slice(11), 'c6', 'Maker and its own number', vin.slice(11, 14) + ' is the maker, ' + vin.slice(14) + ' the vehicle');
+    else row(list, vin.slice(11), 'c6', 'Its own number', 'Counted up as they’re built');
+    out.appendChild(list);
+  }
+  function tell(text, bad) { hint.textContent = text; hint.className = bad ? 'say wrong' : 'say'; }
+  function look() {
+    var vin = clean(field.value), bad = vin.match(/[^A-HJ-NPR-Z0-9]/), on, i;
+    sample.textContent = vin ? 'Clear' : 'Try a sample';
+    if (!vin) tell(EMPTY);
+    else if (bad) tell(/[IOQ]/.test(bad[0]) ? 'A VIN has no I, O or Q. Look again: is it a 1 or a 0?' : 'Only the letters A to Z and numbers.', true);
+    else if (vin.length > 17) tell('That’s ' + vin.length + ' characters. A VIN has 17.', true);
+    else tell(vin.length < 17 ? vin.length + ' of 17' : '');
+    if (vin === before) return;
+    before = vin;
+    for (on = document.querySelectorAll('.codes .on'), i = 0; i < on.length; i++) on[i].className = '';
+    if (bad || vin.length !== 17) { out.textContent = ''; return; }
+    show(vin);
+    on = document.getElementById('code-' + vin[9]);
+    if (on) on.className = 'on';
+  }
+  field.addEventListener('input', look);
+  field.addEventListener('keydown', function (e) { if (e.key === 'Enter') field.blur(); });
+  field.addEventListener('blur', function () {
+    var vin = clean(field.value);
+    if (vin && vin.length < 17 && !/[^A-HJ-NPR-Z0-9]/.test(vin)) tell(vin.length + ' of 17. Before model year 1981 a VIN could be shorter.');
+  });
+  // Pasted from a message or an ad: take the one VIN in it. With none or several, paste as usual.
+  field.addEventListener('paste', function (e) {
+    var t = e.clipboardData && e.clipboardData.getData('text') || '', all = [], m, re = /(^|[^A-Za-z0-9-])([A-HJ-NPR-Za-hj-npr-z0-9]{17})(?![A-Za-z0-9]|-[A-Za-z0-9])/g;
+    while ((m = re.exec(t))) if (all.indexOf(clean(m[2])) < 0) all.push(clean(m[2]));
+    if (all.length > 1) { e.preventDefault(); field.value = ''; look(); tell('That’s more than one VIN. Paste just one.', true); return; }
+    if (!all.length) { m = t.replace(/^\s*vin\b\s*(number|no\.?)?\s*[:#]?\s*/i, ''); if (m === t || clean(m).length !== 17) return; all = [clean(m)]; }
+    e.preventDefault(); field.value = all[0]; look();
+  });
+  sample.addEventListener('click', function () { field.value = clean(field.value) ? '' : SAMPLE; look(); if (!field.value) field.focus(); });
+  look();
+}());
+  </script>
+</main>
