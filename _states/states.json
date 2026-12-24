@@ -496,7 +496,7 @@
    "registration": {
     "answer": "notneeded",
     "note": "",
-    "text": "The rule to carry it covers only trucks and other second-division vehicles over 8,000 pounds or towing a trailer."
+    "text": "Cars don’t need to carry it, though the state recommends it. Trucks and other second-division vehicles over 8,000 pounds, or towing a trailer, must."
    },
    "moving": "Register within 30 days of establishing residency, if the car is properly registered elsewhere.",
    "sources": [
@@ -507,6 +507,10 @@
     [
      "625 ILCS 5/3-411",
      "https://www.ilga.gov/Documents/legislation/ilcs/documents/062500050K3-411.htm"
+    ],
+    [
+     "Illinois Secretary of State: registration ID cards",
+     "https://www.ilsos.gov/departments/vehicles/title-and-registration/regid.html"
     ],
     [
      "625 ILCS 5/3-801",

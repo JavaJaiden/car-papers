@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://carpapers.org/</loc></url>
   <url><loc>https://carpapers.org/vin</loc></url>
+  <url><loc>https://carpapers.org/checklists</loc></url>
+  <url><loc>https://carpapers.org/checklist/glove-box</loc></url>
+  <url><loc>https://carpapers.org/checklist/winter</loc></url>
+  <url><loc>https://carpapers.org/checklist/new-driver</loc></url>
+  <url><loc>https://carpapers.org/checklist/used-car</loc></url>
+  <url><loc>https://carpapers.org/checklist/crash</loc></url>
+  <url><loc>https://carpapers.org/checklist/dashboard-lights</loc></url>
   <url><loc>https://carpapers.org/states</loc></url>
   <url><loc>https://carpapers.org/state/alabama</loc></url>
   <url><loc>https://carpapers.org/state/alaska</loc></url>
