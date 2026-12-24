@@ -738,7 +738,7 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
   .device-stage { padding-bottom: 88px; }
 }
 
-/* ---------- State by state (states.html, written by _states/build.py) ---------- */
+/* ---------- State by state (states.html and state/*.html, written by _states/build.py) ---------- */
 
 .states .pick { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
 .states .pick[hidden] { display: none; }
@@ -762,18 +762,28 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
 .states .ans.yes { color: #1f7a48; }
 .states .ans.no { color: #b3261e; }
 .states .ans.unsaid { color: var(--text-2); }
+.states .ans.notneeded { white-space: normal; }
 .states .hint { margin-top: 16px; font-size: 14px; line-height: 1.43; color: var(--text-2); }
 .states h2[id] { scroll-margin-top: 80px; }
-.states .state { padding: 26px 0 22px; border-top: 1px solid var(--line); scroll-margin-top: 52px; }
-.states .state:target h3 { color: var(--blue); }
-.states .state h3 { font-size: 21px; line-height: 1.2; font-weight: 600; letter-spacing: .009em; }
-.states dl { margin: 12px 0 0; }
-.states dl div { display: grid; grid-template-columns: 9.5em 1fr; gap: 4px 16px; padding: 5px 0; }
-.states dt { color: var(--text-2); }
-.states dd { margin: 0; color: #333336; }
-.states dd small { display: none; }
-.states dd .ans { margin-right: 4px; }
-.states .source { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
+.states .back { margin: 0 0 20px; font-size: 17px; }
+.states .back a { color: var(--link); text-decoration: none; }
+.states .back a:hover { text-decoration: underline; }
+.states .back svg { display: inline-block; width: 20px; height: 20px; margin: 0 1px 0 -6px; vertical-align: -5px; }
+.states .answers { margin: 28px 0 44px; }
+.states .answers p { font-size: 17px; line-height: 1.45; color: #333336; }
+.states .answers span { display: block; margin-bottom: 4px; font-weight: 600; color: var(--text); }
+.states .answers b { margin-bottom: 10px; color: var(--text); }
+.states .answers b.yes { color: #1f7a48; }
+.states .answers b.no { color: #b3261e; }
+.states .answers b.unsaid { color: var(--text-2); }
+.states .answers small { margin: -4px 0 10px; font-size: 15px; }
+.states .answers strong { display: block; margin-top: 10px; font-weight: 600; color: var(--text); }
+.states .type { font-weight: 600; overflow-wrap: anywhere; }
+.states .doc-body table { margin-top: 44px; }
+.states .doc-body ul { font-size: 15px; line-height: 1.5; }
+.states .doc-body .months { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 16px 0; padding: 0; list-style: none; font-size: 17px; }
+.states .doc-body .months li { margin: 0; padding: 10px 14px 12px; border-radius: 14px; background: var(--bg-2); font-weight: 600; }
+.states .months b { display: block; font-size: 14px; font-weight: 400; color: var(--text-2); }
 .states-app { display: flex; gap: 22px; margin: 56px 0 24px; padding: 28px; border-radius: 22px; background: var(--bg-2); }
 .states-app > svg { flex: none; width: 60px; height: 60px; }
 .doc-body .states-app h2 { margin: 0 0 6px; }
@@ -786,7 +796,5 @@ dialog.film[open] .film-inner { animation: film-in .5s var(--ease); }
   .states .score { grid-template-columns: 1fr; gap: 12px; }
   .states .score p { padding: 22px; }
   .states table { font-size: 16px; }
-  .states dl div { grid-template-columns: 1fr; gap: 0; padding: 7px 0; }
-  .states dt { font-size: 14px; }
   .states-app { flex-direction: column; gap: 14px; padding: 24px 22px 26px; }
 }

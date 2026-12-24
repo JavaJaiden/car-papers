@@ -11,7 +11,7 @@
    "registration": {
     "answer": "yes",
     "note": "",
-    "text": "You may show the receipt on paper or on a phone."
+    "text": "You may show the receipt on paper or on a phone. It has to be with the car."
    },
    "moving": "Register within 30 days of moving in.",
    "sources": [
@@ -29,7 +29,70 @@
     ]
    ],
    "renew": "https://www.revenue.alabama.gov/motor-vehicle/vehicle-licensing-offices/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "revenue.alabama.gov/motor-vehicle",
+   "type_note": "You renew with your county.",
+   "when": {
+    "text": "For a car you own and use privately, the first letter of your last name picks the month:",
+    "months": [
+     [
+      "January",
+      "A D"
+     ],
+     [
+      "February",
+      "B"
+     ],
+     [
+      "March",
+      "C E"
+     ],
+     [
+      "April",
+      "F G N"
+     ],
+     [
+      "May",
+      "H O"
+     ],
+     [
+      "June",
+      "I M"
+     ],
+     [
+      "July",
+      "L P"
+     ],
+     [
+      "August",
+      "J K R"
+     ],
+     [
+      "September",
+      "Q S T"
+     ],
+     [
+      "October",
+      "U to Z"
+     ]
+    ],
+    "after": "The registration runs out on the last day of that month. Leased, commercial and fleet vehicles run out on November 30, and National Guard plates are renewed in November.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Alabama Department of Revenue",
+      "https://www.revenue.alabama.gov/faqs/in-what-months-are-license-plates-renewed/"
+     ],
+     [
+      "Rule 810-5-1-.484",
+      "https://admincode.legislature.state.al.us/api/rule/810-5-1-.484"
+     ],
+     [
+      "Shelby County",
+      "https://shelbyal.com/601/Tag-Renewal-Schedule"
+     ]
+    ]
+   }
   },
   {
    "code": "AK",
@@ -60,7 +123,9 @@
     ]
    ],
    "renew": "https://dmv.alaska.gov/vehicle-services/renew-vehicle-registration/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.alaska.gov",
+   "type_note": ""
   },
   {
    "code": "AZ",
@@ -87,7 +152,9 @@
     ]
    ],
    "renew": "https://azmvdnow.gov/",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "azmvdnow.gov",
+   "type_note": ""
   },
   {
    "code": "AR",
@@ -95,7 +162,7 @@
    "insurance": {
     "answer": "yes",
     "note": "",
-    "text": "You may show your insurer’s card as an image on a phone."
+    "text": "You may show your insurer’s card as a clearly readable image on a phone."
    },
    "registration": {
     "answer": "unsaid",
@@ -114,7 +181,9 @@
     ]
    ],
    "renew": "https://www.dfa.arkansas.gov/office/motor-vehicle/vehicle-tag-renewal/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dfa.arkansas.gov/motor-vehicle",
+   "type_note": "The renewal link there leads to arstar.com."
   },
   {
    "code": "CA",
@@ -153,7 +222,9 @@
     ]
    ],
    "renew": "https://www.dmv.ca.gov/portal/vehicle-registration/vehicle-registration-renewal/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.ca.gov",
+   "type_note": ""
   },
   {
    "code": "CO",
@@ -188,7 +259,9 @@
     ]
    ],
    "renew": "https://mydmv.colorado.gov/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "mydmv.colorado.gov",
+   "type_note": ""
   },
   {
    "code": "CT",
@@ -219,15 +292,17 @@
     ]
    ],
    "renew": "https://portal.ct.gov/dmv/vehicle-services/renew-vehicle-registration",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "ct.gov/dmv",
+   "type_note": ""
   },
   {
    "code": "DE",
    "name": "Delaware",
    "insurance": {
     "answer": "yes",
-    "note": "your insurer’s version",
-    "text": "An electronic card on a phone counts if you and your insurer both agree to it. The officer may ask you to forward it."
+    "note": "if you and your insurer agree to it",
+    "text": "An electronic card on a phone counts if you and your insurer both agree to it. The officer may require you to forward it."
    },
    "registration": {
     "answer": "unsaid",
@@ -250,7 +325,9 @@
     ]
    ],
    "renew": "https://dmv.de.gov/VehicleServices/registration/index.shtml",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.de.gov",
+   "type_note": ""
   },
   {
    "code": "DC",
@@ -281,7 +358,9 @@
     ]
    ],
    "renew": "https://dmv.dc.gov/service/vehicle-registration-renewals",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.dc.gov",
+   "type_note": ""
   },
   {
    "code": "FL",
@@ -294,7 +373,7 @@
    "registration": {
     "answer": "no",
     "note": "",
-    "text": "The certificate, an official copy, or the receipt you print after renewing online. Only papers for a rental or leased car may be electronic."
+    "text": "The certificate, an official copy, or the receipt you print after renewing online. Only rental or lease papers may be electronic."
    },
    "moving": "Register within 10 days of taking a job, putting children in public school or becoming a resident.",
    "sources": [
@@ -312,14 +391,30 @@
     ]
    ],
    "renew": "https://mydmvportal.flhsmv.gov/",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "mydmvportal.flhsmv.gov",
+   "type_note": "",
+   "when": {
+    "text": "If a person owns the car, the registration runs out at midnight on the owner’s birthday. With several owners, the first one listed counts.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Fla. Stat. 320.07",
+      "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0320/Sections/0320.07.html"
+     ],
+     [
+      "Fla. Stat. 320.055",
+      "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0320/Sections/0320.055.html"
+     ]
+    ]
+   }
   },
   {
    "code": "GA",
    "name": "Georgia",
    "insurance": {
     "answer": "yes",
-    "note": "",
+    "note": "the state’s records decide",
     "text": "Paper or an image on a phone. For personal policies, a card alone is not sufficient proof; the state’s records count."
    },
    "registration": {
@@ -343,7 +438,19 @@
     ]
    ],
    "renew": "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/renew-vehicle-registration",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dor.georgia.gov/motor-vehicles",
+   "type_note": "",
+   "when": {
+    "text": "In most counties the registration runs out at midnight on the birthday of the first person listed. In Calhoun, Clay, Turner and Stewart counties everybody renews from January 1 to April 30. In Talbot County the quarter you were born in picks one of those four months.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Georgia Department of Revenue",
+      "https://dor.georgia.gov/georgia-county-registration-renewal-periods-vary"
+     ]
+    ]
+   }
   },
   {
    "code": "ID",
@@ -374,7 +481,9 @@
     ]
    ],
    "renew": "https://itd.idaho.gov/dmv/registrations-plates-titles/vehicle-registrations/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.idaho.gov",
+   "type_note": ""
   },
   {
    "code": "IL",
@@ -405,7 +514,9 @@
     ]
    ],
    "renew": "https://www.ilsos.gov/departments/vehicles/onlinerenewals.html",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "ilsos.gov",
+   "type_note": ""
   },
   {
    "code": "IN",
@@ -436,7 +547,19 @@
     ]
    ],
    "renew": "https://www.in.gov/bmv/registration-plates/vehicle-registrations/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "in.gov/bmv",
+   "type_note": "",
+   "when": {
+    "text": "For a car a person owns, the first four letters of the last name pick the date, always the 7th, 14th, 21st or 28th of a month. For a Smith it’s October 21. Company cars run out on January 31, rental cars on February 28.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "BMV schedule",
+      "https://www.in.gov/bmv/files/Registration_Expiration_Schedule.pdf"
+     ]
+    ]
+   }
   },
   {
    "code": "IA",
@@ -467,7 +590,23 @@
     ]
    ],
    "renew": "https://www.iowatreasurers.org/tagsearch.php",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "iowatreasurers.org",
+   "type_note": "That’s the real address, even without .gov.",
+   "when": {
+    "text": "The registration runs out at the end of the owner’s birth month. For one more month the law doesn’t treat you as driving with an expired one.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Iowa Code 321.1(60)",
+      "https://www.legis.iowa.gov/docs/code/321.1.pdf"
+     ],
+     [
+      "Iowa Code 321.39",
+      "https://www.legis.iowa.gov/docs/code/321.39.pdf"
+     ]
+    ]
+   }
   },
   {
    "code": "KS",
@@ -498,7 +637,70 @@
     ]
    ],
    "renew": "https://ikan.ks.gov/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "ikan.ks.gov",
+   "type_note": "",
+   "when": {
+    "text": "The first letter of the owner’s last name picks the month:",
+    "months": [
+     [
+      "February",
+      "A"
+     ],
+     [
+      "March",
+      "B"
+     ],
+     [
+      "April",
+      "C D"
+     ],
+     [
+      "May",
+      "E F G"
+     ],
+     [
+      "June",
+      "H I"
+     ],
+     [
+      "July",
+      "J K L"
+     ],
+     [
+      "August",
+      "M N O"
+     ],
+     [
+      "September",
+      "P Q R"
+     ],
+     [
+      "October",
+      "S"
+     ],
+     [
+      "November",
+      "T V W"
+     ],
+     [
+      "December",
+      "U X Y Z"
+     ]
+    ],
+    "after": "The registration runs out on the last day of that month.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Kansas Highway Patrol",
+      "https://kansashighwaypatrol.gov/?p=6002"
+     ],
+     [
+      "Johnson County",
+      "https://jocogov.org/department/treasury-taxation-and-vehicles/vehicle-registrations-and-titling/renew-your-vehicle-registration"
+     ]
+    ]
+   }
   },
   {
    "code": "KY",
@@ -506,7 +708,7 @@
    "insurance": {
     "answer": "yes",
     "note": "your insurer’s version",
-    "text": "An electronic card sent by your insurer or agent. A photo of the paper card does not count."
+    "text": "An electronic card you download from your insurer or agent, or one they send you. A photo of the paper card does not count."
    },
    "registration": {
     "answer": "unsaid",
@@ -533,7 +735,19 @@
     ]
    ],
    "renew": "https://drive.ky.gov/Vehicles/Pages/Vehicle-Registration-Renewals.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "drive.ky.gov",
+   "type_note": "",
+   "when": {
+    "text": "The registration runs out on the last day of the owner’s birth month. With several owners, the one named as the designated owner counts.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "KRS 186A.035",
+      "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=57811"
+     ]
+    ]
+   }
   },
   {
    "code": "LA",
@@ -564,7 +778,9 @@
     ]
    ],
    "renew": "https://expresslane.la.gov/omv/vehicles/title-and-registration/registration-renewal/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "expresslane.la.gov",
+   "type_note": ""
   },
   {
    "code": "ME",
@@ -595,7 +811,9 @@
     ]
    ],
    "renew": "https://apps1.web.maine.gov/online/bmv/rapid-renewal/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "maine.gov/sos/bmv",
+   "type_note": ""
   },
   {
    "code": "MD",
@@ -626,7 +844,9 @@
     ]
    ],
    "renew": "https://mva.maryland.gov/title-registration/renew-registration",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "mva.maryland.gov",
+   "type_note": ""
   },
   {
    "code": "MI",
@@ -653,7 +873,19 @@
     ]
    ],
    "renew": "https://www.michigan.gov/sos/all-services/tab-and-plate-renewal",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "michigan.gov/sos",
+   "type_note": "",
+   "when": {
+    "text": "It usually runs out on the owner’s birthday.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "MCL 257.226",
+      "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-226"
+     ]
+    ]
+   }
   },
   {
    "code": "MS",
@@ -680,7 +912,9 @@
     ]
    ],
    "renew": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-registration-and-renewal",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dor.ms.gov",
+   "type_note": ""
   },
   {
    "code": "MO",
@@ -711,7 +945,9 @@
     ]
    ],
    "renew": "https://dor.mo.gov/motor-vehicle/renewing-missouri-license-plates.html",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dor.mo.gov/motor-vehicle",
+   "type_note": ""
   },
   {
    "code": "MT",
@@ -742,7 +978,9 @@
     ]
    ],
    "renew": "https://mvdmt.gov/vehicle-registration/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "mvdmt.gov",
+   "type_note": ""
   },
   {
    "code": "NE",
@@ -773,7 +1011,9 @@
     ]
    ],
    "renew": "https://edmv.nebraska.gov/TAP/?link=RegRenew",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.nebraska.gov",
+   "type_note": ""
   },
   {
    "code": "NV",
@@ -804,7 +1044,9 @@
     ]
    ],
    "renew": "https://dmv.nv.gov/regrenewal.htm",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.nv.gov",
+   "type_note": ""
   },
   {
    "code": "NJ",
@@ -831,7 +1073,9 @@
     ]
    ],
    "renew": "https://www.nj.gov/mvc/vehicles/regrenew.htm",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "nj.gov/mvc",
+   "type_note": "The renewal link there leads to mymvc.state.nj.us."
   },
   {
    "code": "NY",
@@ -862,7 +1106,9 @@
     ]
    ],
    "renew": "https://dmv.ny.gov/registration/renew-a-registration",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "dmv.ny.gov",
+   "type_note": ""
   },
   {
    "code": "NC",
@@ -875,7 +1121,7 @@
    },
    "registration": {
     "answer": "notneeded",
-    "note": "if renewed since October 2026",
+    "note": "if applied for since Oct 1, 2026",
     "text": "You don’t have to carry a card for a registration applied for since October 1, 2026. If yours is older, keep the card in the car."
    },
    "moving": null,
@@ -894,7 +1140,9 @@
     ]
    ],
    "renew": "https://www.ncdot.gov/dmv/title-registration/registration/Pages/default.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "ncdot.gov/dmv",
+   "type_note": ""
   },
   {
    "code": "ND",
@@ -925,7 +1173,9 @@
     ]
    ],
    "renew": "https://apps.nd.gov/dot/mv/mvrenewal/renewal.htm",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dot.nd.gov",
+   "type_note": ""
   },
   {
    "code": "OH",
@@ -960,7 +1210,19 @@
     ]
    ],
    "renew": "https://bmv.ohio.gov/vr-renewaldates.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "bmv.ohio.gov",
+   "type_note": "",
+   "when": {
+    "text": "A passenger car’s first registration usually runs out on the owner’s birthday. Other dates are possible, so look at yours.",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "Ohio BMV",
+      "https://bmv.ohio.gov/vr-renewaldates.aspx"
+     ]
+    ]
+   }
   },
   {
    "code": "OK",
@@ -987,7 +1249,9 @@
     ]
    ],
    "renew": "https://oklahoma.gov/service/popular-services/vehicle-renewal.html",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "oklahoma.gov/service",
+   "type_note": ""
   },
   {
    "code": "OR",
@@ -1000,7 +1264,7 @@
    "registration": {
     "answer": "unsaid",
     "note": "",
-    "text": "The card has to be kept in or on the car; the law does not mention phones. After renewing online, DMV says an image of the receipt is proof for up to 30 days."
+    "text": "The card has to be kept in or on the car; the law does not mention phones. If it has expired and you renew online, the DMV says the receipt, printed or as an image, is your proof for up to 30 days."
    },
    "moving": "Your old state’s registration stops covering the car once you have been an Oregon resident for 30 days.",
    "sources": [
@@ -1026,7 +1290,9 @@
     ]
    ],
    "renew": "https://www.oregon.gov/odot/dmv/pages/vehicle/registration.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "oregon.gov/odot/dmv",
+   "type_note": ""
   },
   {
    "code": "PA",
@@ -1057,7 +1323,9 @@
     ]
    ],
    "renew": "https://www.pa.gov/agencies/dmv/vehicle-services/title-and-registration/renew-registration",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "pa.gov/dmv",
+   "type_note": ""
   },
   {
    "code": "RI",
@@ -1092,7 +1360,9 @@
     ]
    ],
    "renew": "https://www.ri.gov/DMV/registration_renewal/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.ri.gov",
+   "type_note": ""
   },
   {
    "code": "SC",
@@ -1123,14 +1393,16 @@
     ]
    ],
    "renew": "https://dmv.sc.gov/vehicle-owners/registration/renew-my-registration",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.sc.gov",
+   "type_note": "The renewal link there leads to scdmvonline.com."
   },
   {
    "code": "SD",
    "name": "South Dakota",
    "insurance": {
     "answer": "yes",
-    "note": "your insurer’s version",
+    "note": "your insurer’s official version",
     "text": "If cited or in a crash, an electronic copy counts if your insurer issued it as an official electronic document."
    },
    "registration": {
@@ -1154,7 +1426,59 @@
     ]
    ],
    "renew": "https://my605drive.sd.gov/TAP/eServices/_/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "my605drive.sd.gov",
+   "type_note": "",
+   "when": {
+    "text": "The first letter of your last name picks the month:",
+    "months": [
+     [
+      "January",
+      "A B"
+     ],
+     [
+      "February",
+      "C D E"
+     ],
+     [
+      "March",
+      "F G J"
+     ],
+     [
+      "May",
+      "H I O"
+     ],
+     [
+      "June",
+      "K L"
+     ],
+     [
+      "July",
+      "M N"
+     ],
+     [
+      "August",
+      "P Q R"
+     ],
+     [
+      "September",
+      "S"
+     ],
+     [
+      "November",
+      "T to Z"
+     ]
+    ],
+    "after": "",
+    "read": "2026-12-23",
+    "sources": [
+     [
+      "South Dakota Department of Revenue",
+      "https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/"
+     ]
+    ],
+    "title": "When do you renew your plates?"
+   }
   },
   {
    "code": "TN",
@@ -1185,7 +1509,9 @@
     ]
    ],
    "renew": "https://www.tn.gov/revenue/title-and-registration/renewals.html",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "tn.gov/revenue",
+   "type_note": "To renew online, it links to tncountyclerk.com."
   },
   {
    "code": "TX",
@@ -1216,7 +1542,9 @@
     ]
    ],
    "renew": "https://www.txdmv.gov/motorists/register-your-vehicle",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "www.txdmv.gov",
+   "type_note": ""
   },
   {
    "code": "UT",
@@ -1247,7 +1575,9 @@
     ]
    ],
    "renew": "https://renewalexpress.utah.gov/",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "renewalexpress.utah.gov",
+   "type_note": ""
   },
   {
    "code": "VT",
@@ -1278,7 +1608,9 @@
     ]
    ],
    "renew": "https://dmv.vermont.gov/registrations/renew",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.vermont.gov",
+   "type_note": ""
   },
   {
    "code": "VA",
@@ -1309,7 +1641,9 @@
     ]
    ],
    "renew": "https://transactions.dmv.virginia.gov/apps/webtrans/Vehicle_Registration/intro.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.virginia.gov",
+   "type_note": ""
   },
   {
    "code": "WA",
@@ -1344,7 +1678,9 @@
     ]
    ],
    "renew": "https://dol.wa.gov/vehicles-and-boats/vehicles/renew-or-replace-vehicle-tabs",
-   "read": "2026-12-21"
+   "read": "2026-12-21",
+   "type_in": "dol.wa.gov",
+   "type_note": ""
   },
   {
    "code": "WV",
@@ -1375,7 +1711,9 @@
     ]
    ],
    "renew": "https://apps.wv.gov/DMV/SelfService/VehicleRenewal/VerifyEligibility",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dmv.wv.gov",
+   "type_note": ""
   },
   {
    "code": "WI",
@@ -1406,14 +1744,16 @@
     ]
    ],
    "renew": "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/registration.aspx",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "wisconsindmv.gov",
+   "type_note": ""
   },
   {
    "code": "WY",
    "name": "Wyoming",
    "insurance": {
     "answer": "yes",
-    "note": "your insurer’s version",
+    "note": "if you and your insurer agree to it",
     "text": "The insurance card may be electronic if you and your insurer both agree to it."
    },
    "registration": {
@@ -1421,7 +1761,7 @@
     "note": "",
     "text": "A paper or electronic copy of the certificate must be carried in the car and shown on demand."
    },
-   "moving": "Register when you become a resident, for example by working and living there or staying 120 days. A car used for work there has to be registered at once.",
+   "moving": "Register when you become a resident, for example by working and living there or staying 120 days. If you’re not from Wyoming but drive the car there to work or for work, register it at once.",
    "sources": [
     [
      "Wyo. Stat. 31-8-201",
@@ -1441,7 +1781,9 @@
     ]
    ],
    "renew": "https://www.dot.state.wy.us/home/titles_plates_registration.html",
-   "read": "2026-12-22"
+   "read": "2026-12-22",
+   "type_in": "dot.state.wy.us",
+   "type_note": "That’s the real address, even without .gov. The county treasurer registers cars."
   }
  ],
  "rest_of_the_phone": {
