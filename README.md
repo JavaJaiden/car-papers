@@ -48,7 +48,7 @@ Looping animations pause while they are off screen. Without the script every sec
 ## Wording rules
 
 - Never say "digital license", "digital ID", "official", "legal in all 50 states" or "never get a ticket", or suggest any tie to a DMV or a government. The license photo is always "a backup copy". Keep the "Good to know" paragraph.
-- The app is free for now. Say "Free", but never that it will always be free.
+- The app is free to download, and Car Papers Plus is sold inside it since version 1.2.1. Say "Free to download", never plain "Free", and never show the price. Say "Your papers stay on your phone", never "Nothing leaves your phone": a VIN check asks NHTSA.
 - The Android version is only ever "in development" or a "preview": no store badge, no date.
 
 ## The App Store link

@@ -4,6 +4,8 @@
 
 Nothing in this folder is published: GitHub Pages runs Jekyll, which skips folders whose names start with `_`.
 
+**Out of date since 22 Dec 2026. Do not render or show this film again as it is.** It says "Free." and "Nothing leaves your iPhone." Both lines are no longer allowed (see the wording rules in the main README): they have to become "Free to download" and "Your papers stay on your phone" first. The home page now shows the version 1.3 film instead.
+
 | From | On screen | Spoken |
 | --- | --- | --- |
 | 0:00 | "Your registration." "Your insurance card." "Where are they when you need them?" | the same |
